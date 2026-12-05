@@ -1,0 +1,128 @@
+{
+  "acceptance_refs": [],
+  "authorized_scope": [
+    "Sprint 000 discovery, bounded benchmark, architecture, acceptance criteria, planning, local validation and context persistence only."
+  ],
+  "blockers": [
+    {
+      "id": "CON-001",
+      "owner": "Product Owner",
+      "recovery": "Resolve intended visibility before any push or publication; no visibility change is authorized.",
+      "summary": "GitHub repository is public while the brief requests private visibility."
+    }
+  ],
+  "changes": [
+    {
+      "path": "docs/planning/sprint-000.md",
+      "summary": "Recorded discovery, readiness, MVP scope, acceptance criteria, risks and roadmap."
+    },
+    {
+      "path": "docs/architecture/overview.md",
+      "summary": "Recorded proposed Python architecture, trust boundaries, costs and skill distribution."
+    },
+    {
+      "path": ".specforge",
+      "summary": "Added versioned Discovery, manifest, specifications, acceptance catalog and Sprint 000 scope."
+    }
+  ],
+  "checkpoint_id": "chk-36c7ddd23b42",
+  "constraints": [
+    "No spend beyond USD 0.",
+    "No push, merge, Actions run, deployment, infrastructure, runner installation, or visibility change.",
+    "Sprint 001 and later are not authorized.",
+    "Keep default behavior read-only."
+  ],
+  "created_at": "2026-12-05T02:37:14Z",
+  "decision_refs": [],
+  "evidence": [
+    {
+      "kind": "command",
+      "path": "docs/planning/sprint-000.md",
+      "result": "passed",
+      "summary": "SpecForge Core v0.1.0 executed from verified tag commit in a temporary Python 3.12 environment."
+    },
+    {
+      "kind": "command",
+      "path": "docs/planning/sprint-000.md",
+      "result": "informational",
+      "summary": "SpecForge validates the manifest and S000 plan; discovery G0 is blocked by the visibility mismatch; G1 is ready without authorization; draft specifications need review."
+    },
+    {
+      "kind": "review",
+      "path": "docs/planning/sprint-000.md",
+      "result": "informational",
+      "summary": "GitHub API reports the remote repository public and no remote refs/HEAD; no push or visibility change occurred."
+    }
+  ],
+  "git": {
+    "branch": "main",
+    "context_commit": "ead06c8f7dd8e2a540ccaad61cf19aead4c68d0e",
+    "detached": false,
+    "unpersisted_paths": [],
+    "working_tree": "clean"
+  },
+  "next_action": "Review Sprint 000 artifacts, resolve repository visibility, and separately authorize Sprint 001 if desired.",
+  "non_persisted_information": [],
+  "objective": "Finish and persist PipelineForge Sprint 000 discovery and architecture.",
+  "pending": [
+    {
+      "owner": "Product Owner",
+      "phase": "Before any push or publication",
+      "summary": "Confirm desired GitHub repository visibility."
+    },
+    {
+      "owner": "Product Owner",
+      "phase": "After Sprint 000 review",
+      "summary": "Authorize or defer Sprint 001 explicitly."
+    },
+    {
+      "owner": "Product Owner",
+      "phase": "Project-specific DISCOVER/OPTIMIZE",
+      "summary": "Resolve per-target-project context and authorized historical metrics only when an estimate requires them."
+    }
+  ],
+  "persistence": {
+    "revision": 1,
+    "state": "local"
+  },
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "references": [
+    {
+      "path": "docs/planning/sprint-000.md",
+      "purpose": "Discovery, gates, MVP, acceptance, risks and roadmap",
+      "sha256": "3021740c96f84948b0cd55fdc2104d41d5df736e62d0810889d65b1cb2b71719"
+    },
+    {
+      "path": "docs/architecture/overview.md",
+      "purpose": "Proposed technical architecture and trade-offs",
+      "sha256": "1d742ae8925b27328bd644c87b86ff107f6bb78f9340c9ae660b40eea89b3d25"
+    },
+    {
+      "path": "docs/research/benchmark-and-pricing.md",
+      "purpose": "Bounded official-source research and pricing limits",
+      "sha256": "627fc6a52716d105a5206fc510bbf93f69325d75af15cc63e0e8ff4016d8c8cc"
+    },
+    {
+      "path": ".specforge/discovery.json",
+      "purpose": "Canonical Discovery record",
+      "sha256": "30f20a6071d351bc7899459cdbda2cdb0ef142730754a67f3bfe36c96f0be65d"
+    },
+    {
+      "path": ".specforge/manifest.json",
+      "purpose": "Canonical project manifest",
+      "sha256": "bab82b69bc55a136a3bb0c0c4e53f44362887340a39957c44b4d16d77d80cf1c"
+    }
+  ],
+  "schema_version": "1.0",
+  "session": {
+    "actor_role": "implementer",
+    "session_id": "pipelineforge-sprint-000"
+  },
+  "sprint": {
+    "id": "S000",
+    "task_id": null
+  }
+}
