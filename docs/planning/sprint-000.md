@@ -22,8 +22,8 @@ El producto debe operar sobre repositorios locales de cualquier lenguaje. v0.1.0
 
 | Gate | Estado | Evidencia / condición |
 |---|---|---|
-| G0 Discovery | `NEEDS_REVIEW` | Brief y alcance documentados. Resolver discrepancia de visibilidad antes de cualquier publicación o sincronización. |
-| G1 Arquitectura | `NEEDS_REVIEW` | Arquitectura y manifiesto propuestos; aceptación de decisiones por el responsable del proyecto pendiente. |
+| G0 Discovery | `BLOCKED` | SpecForge encontró la discrepancia explícita de visibilidad privada solicitada frente a la pública observada. Resolverla antes de cualquier publicación o sincronización. |
+| G1 Arquitectura | `READY` | SpecForge valida identidad, perfil, estado y manifiesto. Esto solo indica que la entrada arquitectónica es consistente; no aprueba implementación ni concede permisos. |
 | G2 Implementación | `BLOCKED` | Sprint 001 aún no está autorizado. No se inició implementación. |
 | Readiness general | No listo para publicar | No hay HEAD inicial ni visibilidad alineada. |
 
