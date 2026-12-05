@@ -1,0 +1,69 @@
+{
+  "allowed_operations": [],
+  "authorized_scope": [
+    "Sprint 000 discovery, bounded benchmark, architecture, acceptance criteria, planning, local validation and context persistence only."
+  ],
+  "blockers": [
+    "CON-001: GitHub repository public vs requested private; do not push or publish."
+  ],
+  "completed": [
+    "Prepared discovery, architecture, bounded pricing/skill research, acceptance criteria and roadmap.",
+    "Stored canonical discovery, manifest, acceptance, specifications and proposed S000 plan.",
+    "SpecForge validated the plan and derived proposed sprint/task state; no formal acceptance transition was recorded.",
+    "Persisted final checkpoint chk-b63e743bea34."
+  ],
+  "constraints": [
+    "No push, merge, Actions run, deployment, infrastructure, runner installation, visibility change or spend.",
+    "Do not start Sprint 001 or later without separate authorization.",
+    "Handoff is informational and grants no permission."
+  ],
+  "created_at": "2026-12-05T02:42:17Z",
+  "evidence": [
+    {
+      "reference": ".specforge/records/sprints/S000-r1.json",
+      "summary": "SpecForge S000 status is VALID, with sprint and tasks proposed and authorization_granted false."
+    },
+    {
+      "reference": "docs/planning/sprint-000.md",
+      "summary": "G0 blocked by CON-001; G1 ready; specifications require review because they are draft."
+    },
+    {
+      "reference": "docs/research/benchmark-and-pricing.md",
+      "summary": "Billing rates and skill formats linked to official sources and timestamped."
+    }
+  ],
+  "expires_at": null,
+  "git": {
+    "branch": "main",
+    "context_commit": "9ab73b3f23b7d347535e8b450967d916ded138d4"
+  },
+  "handoff_id": "hof-e2017125639f",
+  "integrity": {
+    "algorithm": "sha256",
+    "digest": "812a91b098da5661df733b6d68c4869cd37fbc0ea5755779379fc8dde3e6c00f"
+  },
+  "next_action": "Review Sprint 000, resolve intended visibility and explicitly authorize or defer Sprint 001.",
+  "pending": [
+    "Resolve visibility mismatch: remote GitHub repo is public; the brief requested private.",
+    "Review/accept the draft Sprint 000 records; they are not formally accepted or closed.",
+    "Authorize or defer Sprint 001 explicitly."
+  ],
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "recipient": {
+    "logical_id": "Product-Owner",
+    "role": "product_owner"
+  },
+  "schema_version": "1.1",
+  "sender": {
+    "logical_id": "Codex-S000",
+    "role": "implementer"
+  },
+  "source_checkpoint": {
+    "checkpoint_id": "chk-b63e743bea34",
+    "sha256": "465a848f598f968dd8fcdfd7bb2a8421fcb7d3b643108cd1a6c8860813763845"
+  },
+  "task": "Review PipelineForge Sprint 000 and decide the next authorized scope."
+}

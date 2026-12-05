@@ -4,19 +4,19 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Identity and Git
 
-- Checkpoint: `chk-36c7ddd23b42` (schema 1.0).
-- Created (UTC): `2026-12-05T02:37:14Z`.
+- Checkpoint: `chk-b63e743bea34` (schema 1.0).
+- Created (UTC): `2026-12-05T02:42:00Z`.
 - Project: `pipelineforge`; repository: `https://github.com/SalvadorAndrade/pipelineforge.git`.
-- Branch: `main`; context commit: `ead06c8f7dd8e2a540ccaad61cf19aead4c68d0e`.
+- Branch: `main`; context commit: `9ab73b3f23b7d347535e8b450967d916ded138d4`.
 - Working tree at capture: `clean`.
 - Commit containing this checkpoint is derived from Git after the artifact is committed; it is not embedded here.
 - Persistence: `local`; local revision `1`.
 
 ## Session and goal
 
-- Session: `pipelineforge-sprint-000`; role: `implementer`.
+- Session: `pipelineforge-sprint-000-final`; role: `implementer`.
 - Sprint/task: `S000` / `unspecified`.
-- Objective: Finish and persist PipelineForge Sprint 000 discovery and architecture.
+- Objective: Persist the finalized PipelineForge Sprint 000 discovery, architecture and canonical SpecForge records.
 
 ## Authorized scope and references
 
@@ -26,33 +26,35 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Evidence
 
-- [passed/command] SpecForge Core v0.1.0 executed from verified tag commit in a temporary Python 3.12 environment. (`docs/planning/sprint-000.md`)
-- [informational/command] SpecForge validates the manifest and S000 plan; discovery G0 is blocked by the visibility mismatch; G1 is ready without authorization; draft specifications need review. (`docs/planning/sprint-000.md`)
-- [informational/review] GitHub API reports the remote repository public and no remote refs/HEAD; no push or visibility change occurred. (`docs/planning/sprint-000.md`)
+- [passed/command] SpecForge v0.1.0 validates the Discovery schema, manifest, acceptance catalog and Sprint 000 plan. (`docs/planning/sprint-000.md`)
+- [informational/command] SpecForge G0 is BLOCKED by the explicit visibility mismatch; G1 is READY without authorization. (`docs/planning/sprint-000.md`)
+- [informational/command] Requirements and specifications cover all four requirements; acceptance references resolve; status NEEDS_REVIEW because records are draft. (`.specforge/records/specifications/specifications-r1.json`)
+- [informational/command] Canonical sprint replay reports proposed; no acceptance transition was recorded. (`.specforge/records/sprints/S000-r1.json`)
+- [informational/review] Official GitHub billing and Codex/Claude Code skill documentation reviewed on 2026-12-04. (`docs/research/benchmark-and-pricing.md`)
 
 ## Changes and unpersisted information
 
-- `docs/planning/sprint-000.md` — Recorded discovery, readiness, MVP scope, acceptance criteria, risks and roadmap.
-- `docs/architecture/overview.md` — Recorded proposed Python architecture, trust boundaries, costs and skill distribution.
-- `.specforge` — Added versioned Discovery, manifest, specifications, acceptance catalog and Sprint 000 scope.
+- `.specforge/records/sprints/S000-r1.json` — Stored immutable Sprint 000 plan with derived proposed state.
+- `.specforge/records/specifications/specifications-r1.json` — Stored immutable draft requirements and specifications.
+- `.specforge/records/acceptance/acceptance-r1.json` — Stored immutable criteria and evidence references.
 
 ## Blockers and pending work
 
 - CON-001 — GitHub repository is public while the brief requests private visibility. (owner: Product Owner; recovery: Resolve intended visibility before any push or publication; no visibility change is authorized.)
-- Confirm desired GitHub repository visibility. (owner: Product Owner; phase: Before any push or publication)
+- Confirm desired repository visibility before any push or publication. (owner: Product Owner; phase: Before publication)
+- Review and formally accept or revise Sprint 000 draft records; the canonical plan remains proposed. (owner: Product Owner; phase: Sprint 000 review)
 - Authorize or defer Sprint 001 explicitly. (owner: Product Owner; phase: After Sprint 000 review)
-- Resolve per-target-project context and authorized historical metrics only when an estimate requires them. (owner: Product Owner; phase: Project-specific DISCOVER/OPTIMIZE)
 
 ## Constraints
 
-- No spend beyond USD 0.
+- No additional spend beyond USD 0.
 - No push, merge, Actions run, deployment, infrastructure, runner installation, or visibility change.
 - Sprint 001 and later are not authorized.
-- Keep default behavior read-only.
+- Read-only is the default.
 
 ## Next action
 
-Review Sprint 000 artifacts, resolve repository visibility, and separately authorize Sprint 001 if desired.
+Review Sprint 000, resolve repository visibility, and separately authorize Sprint 001 if desired.
 
 ## Integrity and recovery
 

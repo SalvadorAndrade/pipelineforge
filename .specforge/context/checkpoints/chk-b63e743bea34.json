@@ -1,0 +1,155 @@
+{
+  "acceptance_refs": [],
+  "authorized_scope": [
+    "Sprint 000 discovery, bounded benchmark, architecture, acceptance criteria, planning, local validation and context persistence only."
+  ],
+  "blockers": [
+    {
+      "id": "CON-001",
+      "owner": "Product Owner",
+      "recovery": "Resolve intended visibility before any push or publication; no visibility change is authorized.",
+      "summary": "GitHub repository is public while the brief requests private visibility."
+    }
+  ],
+  "changes": [
+    {
+      "path": ".specforge/records/sprints/S000-r1.json",
+      "summary": "Stored immutable Sprint 000 plan with derived proposed state."
+    },
+    {
+      "path": ".specforge/records/specifications/specifications-r1.json",
+      "summary": "Stored immutable draft requirements and specifications."
+    },
+    {
+      "path": ".specforge/records/acceptance/acceptance-r1.json",
+      "summary": "Stored immutable criteria and evidence references."
+    }
+  ],
+  "checkpoint_id": "chk-b63e743bea34",
+  "constraints": [
+    "No additional spend beyond USD 0.",
+    "No push, merge, Actions run, deployment, infrastructure, runner installation, or visibility change.",
+    "Sprint 001 and later are not authorized.",
+    "Read-only is the default."
+  ],
+  "created_at": "2026-12-05T02:42:00Z",
+  "decision_refs": [],
+  "evidence": [
+    {
+      "kind": "command",
+      "path": "docs/planning/sprint-000.md",
+      "result": "passed",
+      "summary": "SpecForge v0.1.0 validates the Discovery schema, manifest, acceptance catalog and Sprint 000 plan."
+    },
+    {
+      "kind": "command",
+      "path": "docs/planning/sprint-000.md",
+      "result": "informational",
+      "summary": "SpecForge G0 is BLOCKED by the explicit visibility mismatch; G1 is READY without authorization."
+    },
+    {
+      "kind": "command",
+      "path": ".specforge/records/specifications/specifications-r1.json",
+      "result": "informational",
+      "summary": "Requirements and specifications cover all four requirements; acceptance references resolve; status NEEDS_REVIEW because records are draft."
+    },
+    {
+      "kind": "command",
+      "path": ".specforge/records/sprints/S000-r1.json",
+      "result": "informational",
+      "summary": "Canonical sprint replay reports proposed; no acceptance transition was recorded."
+    },
+    {
+      "kind": "review",
+      "path": "docs/research/benchmark-and-pricing.md",
+      "result": "informational",
+      "summary": "Official GitHub billing and Codex/Claude Code skill documentation reviewed on 2026-12-04."
+    }
+  ],
+  "git": {
+    "branch": "main",
+    "context_commit": "9ab73b3f23b7d347535e8b450967d916ded138d4",
+    "detached": false,
+    "unpersisted_paths": [],
+    "working_tree": "clean"
+  },
+  "next_action": "Review Sprint 000, resolve repository visibility, and separately authorize Sprint 001 if desired.",
+  "non_persisted_information": [],
+  "objective": "Persist the finalized PipelineForge Sprint 000 discovery, architecture and canonical SpecForge records.",
+  "pending": [
+    {
+      "owner": "Product Owner",
+      "phase": "Before publication",
+      "summary": "Confirm desired repository visibility before any push or publication."
+    },
+    {
+      "owner": "Product Owner",
+      "phase": "Sprint 000 review",
+      "summary": "Review and formally accept or revise Sprint 000 draft records; the canonical plan remains proposed."
+    },
+    {
+      "owner": "Product Owner",
+      "phase": "After Sprint 000 review",
+      "summary": "Authorize or defer Sprint 001 explicitly."
+    }
+  ],
+  "persistence": {
+    "revision": 1,
+    "state": "local"
+  },
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "references": [
+    {
+      "path": "docs/planning/sprint-000.md",
+      "purpose": "Discovery, verified readiness, MVP, acceptance, risks and roadmap",
+      "sha256": "3e62328b6a196323f6c4515d654f4625b5e6417140a61c3eebcacfb8ac0bc7f0"
+    },
+    {
+      "path": "docs/architecture/overview.md",
+      "purpose": "Proposed architecture and trade-offs",
+      "sha256": "1d742ae8925b27328bd644c87b86ff107f6bb78f9340c9ae660b40eea89b3d25"
+    },
+    {
+      "path": "docs/research/benchmark-and-pricing.md",
+      "purpose": "Official-source benchmark and dated pricing policy",
+      "sha256": "627fc6a52716d105a5206fc510bbf93f69325d75af15cc63e0e8ff4016d8c8cc"
+    },
+    {
+      "path": ".specforge/discovery.json",
+      "purpose": "Canonical Discovery",
+      "sha256": "30f20a6071d351bc7899459cdbda2cdb0ef142730754a67f3bfe36c96f0be65d"
+    },
+    {
+      "path": ".specforge/manifest.json",
+      "purpose": "Canonical project manifest",
+      "sha256": "bab82b69bc55a136a3bb0c0c4e53f44362887340a39957c44b4d16d77d80cf1c"
+    },
+    {
+      "path": ".specforge/records/sprints/S000-r1.json",
+      "purpose": "Canonical proposed Sprint 000 plan",
+      "sha256": "4e8338d2288117a7fe731c59d41211e936f6e011efd716b918de5aeae6cd4f60"
+    },
+    {
+      "path": ".specforge/records/specifications/specifications-r1.json",
+      "purpose": "Canonical draft requirements and specifications",
+      "sha256": "c7dd3aa2e96e4eef064eecb55c0f4197833d3ee973062822d115792832cfa4b3"
+    },
+    {
+      "path": ".specforge/records/acceptance/acceptance-r1.json",
+      "purpose": "Canonical Sprint 000/product acceptance catalog",
+      "sha256": "f8a7b0af99290d0fac6c692462f571ac767b804df50e37d6d917dc33b3e29048"
+    }
+  ],
+  "schema_version": "1.0",
+  "session": {
+    "actor_role": "implementer",
+    "session_id": "pipelineforge-sprint-000-final"
+  },
+  "sprint": {
+    "id": "S000",
+    "task_id": null
+  }
+}
