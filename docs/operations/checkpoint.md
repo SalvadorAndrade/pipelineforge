@@ -4,57 +4,59 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Identity and Git
 
-- Checkpoint: `chk-b63e743bea34` (schema 1.0).
-- Created (UTC): `2026-12-05T02:42:00Z`.
+- Checkpoint: `chk-1dfb2828e2e8` (schema 1.0).
+- Created (UTC): `2026-12-05T03:27:46Z`.
 - Project: `pipelineforge`; repository: `https://github.com/SalvadorAndrade/pipelineforge.git`.
-- Branch: `main`; context commit: `9ab73b3f23b7d347535e8b450967d916ded138d4`.
+- Branch: `main`; context commit: `ab966e3eba5f060a9467b63980977044fed67a9a`.
 - Working tree at capture: `clean`.
 - Commit containing this checkpoint is derived from Git after the artifact is committed; it is not embedded here.
 - Persistence: `local`; local revision `1`.
 
 ## Session and goal
 
-- Session: `pipelineforge-sprint-000-final`; role: `implementer`.
+- Session: `pipelineforge-s000-reconciliation`; role: `implementer`.
 - Sprint/task: `S000` / `unspecified`.
-- Objective: Persist the finalized PipelineForge Sprint 000 discovery, architecture and canonical SpecForge records.
+- Objective: Persist reconciled S000 baseline, readiness evidence and authorized S001 boundary for independent CACCP recovery.
 
 ## Authorized scope and references
 
-- Sprint 000 discovery, bounded benchmark, architecture, acceptance criteria, planning, local validation and context persistence only.
-- Decisions: (none recorded).
+- Close S000 conditionally after documented gates and evidence; publish initial main baseline if remote has no base.
+- After S000 baseline, implement S001 on feature/sprint-001-functional-mvp, validate locally, push only that branch and create a Draft PR if main is a valid base.
+- Decisions: DC-001, DC-002, DC-003, DC-004.
 - Acceptance: (none recorded).
 
 ## Evidence
 
-- [passed/command] SpecForge v0.1.0 validates the Discovery schema, manifest, acceptance catalog and Sprint 000 plan. (`docs/planning/sprint-000.md`)
-- [informational/command] SpecForge G0 is BLOCKED by the explicit visibility mismatch; G1 is READY without authorization. (`docs/planning/sprint-000.md`)
-- [informational/command] Requirements and specifications cover all four requirements; acceptance references resolve; status NEEDS_REVIEW because records are draft. (`.specforge/records/specifications/specifications-r1.json`)
-- [informational/command] Canonical sprint replay reports proposed; no acceptance transition was recorded. (`.specforge/records/sprints/S000-r1.json`)
-- [informational/review] Official GitHub billing and Codex/Claude Code skill documentation reviewed on 2026-12-04. (`docs/research/benchmark-and-pricing.md`)
+- [passed/command] Discovery COMPLETE; manifest VALID; G0/G1 READY; S000 plan VALID; acceptance record preview valid. (`docs/operations/sprint-000-readiness.json`)
+- [passed/review] Public visibility confirmed intentional; no blocking Discovery questions; roadmap reduced to S000/S001/S002. (`docs/planning/sprint-000.md`)
+- [passed/artifact] S000 criteria mapped to artifacts and acceptance recorded conditionally per Product Owner authorization. (`docs/operations/sprint-000-acceptance.md`)
+- [passed/artifact] S001 scope is explicitly branch-bound and excludes merge, Actions, deployment, infrastructure, costs and S002. (`.specforge/sprint-001.json`)
 
 ## Changes and unpersisted information
 
-- `.specforge/records/sprints/S000-r1.json` — Stored immutable Sprint 000 plan with derived proposed state.
-- `.specforge/records/specifications/specifications-r1.json` — Stored immutable draft requirements and specifications.
-- `.specforge/records/acceptance/acceptance-r1.json` — Stored immutable criteria and evidence references.
+- `docs/architecture/overview.md` — Simplified architecture to lightweight modular monolith and proposals-only IMPLEMENT.
+- `.specforge/discovery.json` — Resolved CON-001, documented public visibility and approved architecture/roadmap decisions.
+- `.specforge/records/acceptance/acceptance-r5.json` — Persisted current hash-bound S000 acceptance criteria evidence.
+- `docs/operations/sprint-000-acceptance.md` — Recorded conditional S000 administrative acceptance.
 
 ## Blockers and pending work
 
-- CON-001 — GitHub repository is public while the brief requests private visibility. (owner: Product Owner; recovery: Resolve intended visibility before any push or publication; no visibility change is authorized.)
-- Confirm desired repository visibility before any push or publication. (owner: Product Owner; phase: Before publication)
-- Review and formally accept or revise Sprint 000 draft records; the canonical plan remains proposed. (owner: Product Owner; phase: Sprint 000 review)
-- Authorize or defer Sprint 001 explicitly. (owner: Product Owner; phase: After Sprint 000 review)
+- No active implementation blockers recorded.
+- After publishing baseline main, implement S001 on its own branch and validate the functional MVP. (owner: Codex; phase: S001)
+- Review the architecture and S001 delivery in the Draft PR; merge is not authorized. (owner: Product Owner; phase: S001 review)
 
 ## Constraints
 
-- No additional spend beyond USD 0.
-- No push, merge, Actions run, deployment, infrastructure, runner installation, or visibility change.
-- Sprint 001 and later are not authorized.
-- Read-only is the default.
+- Additional spend USD 0.
+- Do not run GitHub Actions.
+- Do not merge or start S002.
+- Do not change repository visibility.
+- Do not modify analyzed target repositories.
+- Recheck Actions absence and public-content safety before each push.
 
 ## Next action
 
-Review Sprint 000, resolve repository visibility, and separately authorize Sprint 001 if desired.
+Verify checkpoint and handoff integrity, publish this baseline to the empty main branch, then start the S001 feature branch.
 
 ## Integrity and recovery
 

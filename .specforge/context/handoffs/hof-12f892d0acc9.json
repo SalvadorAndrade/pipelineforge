@@ -1,0 +1,70 @@
+{
+  "allowed_operations": [],
+  "authorized_scope": [
+    "Close S000 conditionally after documented gates and evidence; publish initial main baseline if remote has no base.",
+    "After S000 baseline, implement S001 on feature/sprint-001-functional-mvp, validate locally, push only that branch and create a Draft PR if main is a valid base."
+  ],
+  "blockers": [],
+  "completed": [
+    "Recovered prior checkpoint and handoff; confirmed clean main and historical blocker.",
+    "Resolved visibility mismatch as public-intentional; simplified architecture and roadmap.",
+    "G0/G1 READY; S000 plan VALID; recorded conditional S000 administrative acceptance with hash-bound evidence.",
+    "Recorded S001 task plan and bounded authorization."
+  ],
+  "constraints": [
+    "USD 0 additional spend",
+    "No GitHub Actions",
+    "No merge",
+    "No S002",
+    "No target-repository writes",
+    "No visibility change"
+  ],
+  "created_at": "2026-12-05T03:28:33Z",
+  "evidence": [
+    {
+      "reference": "docs/operations/sprint-000-readiness.json",
+      "summary": "SpecForge v0.1.0 reports G0/G1 READY, manifest VALID, Discovery COMPLETE, S000 plan VALID."
+    },
+    {
+      "reference": "docs/operations/sprint-000-acceptance.md",
+      "summary": "Conditional administrative acceptance documented; independent architectural review remains open."
+    },
+    {
+      "reference": ".specforge/sprint-001.json",
+      "summary": "S001 plan validates structurally; authorization declaration remains not independently authenticated by SpecForge."
+    }
+  ],
+  "expires_at": null,
+  "git": {
+    "branch": "main",
+    "context_commit": "ab966e3eba5f060a9467b63980977044fed67a9a"
+  },
+  "handoff_id": "hof-12f892d0acc9",
+  "integrity": {
+    "algorithm": "sha256",
+    "digest": "731dd00af6c67ee7d3e952a445c7e9436100094c4e334a462b61ecb2d8d0f09b"
+  },
+  "next_action": "Verify the new checkpoint and handoff, commit them, publish initial main baseline, and start the authorized S001 branch.",
+  "pending": [
+    "Commit and publish checkpoint/handoff with S000 baseline on main.",
+    "Implement and validate S001, then publish only its feature branch and create Draft PR if Actions remain absent."
+  ],
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "recipient": {
+    "logical_id": "Product-Owner",
+    "role": "product_owner"
+  },
+  "schema_version": "1.1",
+  "sender": {
+    "logical_id": "Codex-PipelineForge-S000",
+    "role": "implementer"
+  },
+  "source_checkpoint": {
+    "checkpoint_id": "chk-1dfb2828e2e8",
+    "sha256": "1f2959955546763eb9853fbc6493d6b1cc584ef476b171530c764683a07a22da"
+  },
+  "task": "Recover the reconciled PipelineForge baseline via CACCP and continue the authorized S001 MVP work."
+}
