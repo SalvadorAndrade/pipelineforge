@@ -1,6 +1,6 @@
 # Sprint 000 — Discovery y arquitectura
 
-**Estado:** documentación preparada; gate de visibilidad pendiente de resolución; Sprint 001 no autorizado.
+**Estado:** entregables preparados; plan S000 guardado en el registro canónico como `proposed`, sin aceptación ni cierre formal; gate G0 bloqueado por visibilidad; Sprint 001 no autorizado.
 
 ## Identidad y objetivo
 
