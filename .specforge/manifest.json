@@ -32,6 +32,6 @@
     "product": "docs/planning/sprint-000.md",
     "architecture": "docs/architecture/overview.md",
     "acceptance": "docs/planning/sprint-000.md",
-    "operations": "docs/operations/checkpoint.md"
+    "operations": "docs/operations/authorization-sprint-000.md"
   }
 }

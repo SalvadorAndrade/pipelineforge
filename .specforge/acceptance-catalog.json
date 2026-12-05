@@ -1,0 +1,252 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_revision": 1,
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "criteria": [
+    {
+      "id": "CA-001",
+      "revision": 1,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "v0.1.0"
+      },
+      "mandatory": false,
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ],
+      "applicability": "applicable",
+      "statement": "Static local discovery and audit do not execute repository code and expose evidence and limitations.",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "ca8188e06e3133a8c7329673f6ec32ab60975af2247d0f6f31ffa9fc6c07bdf0"
+        }
+      ]
+    },
+    {
+      "id": "CA-002",
+      "revision": 1,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "v0.1.0"
+      },
+      "mandatory": false,
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ],
+      "applicability": "applicable",
+      "statement": "Every finding has a stable identifier, evidence, location, severity, confidence, impact, recommendation and relevant trade-offs.",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "ca8188e06e3133a8c7329673f6ec32ab60975af2247d0f6f31ffa9fc6c07bdf0"
+        }
+      ]
+    },
+    {
+      "id": "CA-003",
+      "revision": 1,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "v0.1.0"
+      },
+      "mandatory": false,
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ],
+      "applicability": "applicable",
+      "statement": "Costs distinguish observed, estimated, simulated and incremental values and preserve source and date for rates.",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "ca8188e06e3133a8c7329673f6ec32ab60975af2247d0f6f31ffa9fc6c07bdf0"
+        }
+      ]
+    },
+    {
+      "id": "CA-004",
+      "revision": 1,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "v0.1.0"
+      },
+      "mandatory": false,
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ],
+      "applicability": "applicable",
+      "statement": "Scenario comparisons retain quality, security and developer wait-time factors.",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "ca8188e06e3133a8c7329673f6ec32ab60975af2247d0f6f31ffa9fc6c07bdf0"
+        }
+      ]
+    },
+    {
+      "id": "CA-005",
+      "revision": 1,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "v0.1.0"
+      },
+      "mandatory": false,
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ],
+      "applicability": "applicable",
+      "statement": "The HTML dashboard is self-contained and works offline.",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "ca8188e06e3133a8c7329673f6ec32ab60975af2247d0f6f31ffa9fc6c07bdf0"
+        }
+      ]
+    },
+    {
+      "id": "CA-006",
+      "revision": 1,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "v0.1.0"
+      },
+      "mandatory": false,
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ],
+      "applicability": "applicable",
+      "statement": "Dashboard output is sanitized and the simulator recalculates locally.",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "ca8188e06e3133a8c7329673f6ec32ab60975af2247d0f6f31ffa9fc6c07bdf0"
+        }
+      ]
+    },
+    {
+      "id": "CA-007",
+      "revision": 1,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "v0.1.0"
+      },
+      "mandatory": false,
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ],
+      "applicability": "applicable",
+      "statement": "Repository writes require explicit scoped authorization; infrastructure and deployment are excluded.",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "ca8188e06e3133a8c7329673f6ec32ab60975af2247d0f6f31ffa9fc6c07bdf0"
+        }
+      ]
+    },
+    {
+      "id": "CA-S000-01",
+      "revision": 1,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "S000"
+      },
+      "mandatory": true,
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ],
+      "applicability": "applicable",
+      "statement": "Sprint 000 records the verified repository state, project discovery, risks and unresolved constraints.",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "ca8188e06e3133a8c7329673f6ec32ab60975af2247d0f6f31ffa9fc6c07bdf0"
+        }
+      ]
+    },
+    {
+      "id": "CA-S000-02",
+      "revision": 1,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "S000"
+      },
+      "mandatory": true,
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ],
+      "applicability": "applicable",
+      "statement": "Sprint 000 records the SpecForge tag and verifiable evidence without changing SpecForge.",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "ca8188e06e3133a8c7329673f6ec32ab60975af2247d0f6f31ffa9fc6c07bdf0"
+        }
+      ]
+    },
+    {
+      "id": "CA-S000-03",
+      "revision": 1,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "S000"
+      },
+      "mandatory": true,
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ],
+      "applicability": "applicable",
+      "statement": "Architecture, decisions, acceptance criteria, roadmap and next-sprint boundary are explicit.",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "ca8188e06e3133a8c7329673f6ec32ab60975af2247d0f6f31ffa9fc6c07bdf0"
+        }
+      ]
+    },
+    {
+      "id": "CA-S000-04",
+      "revision": 1,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "S000"
+      },
+      "mandatory": true,
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ],
+      "applicability": "applicable",
+      "statement": "Sprint plan is traceable and validated by the pinned SpecForge CLI.",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "ca8188e06e3133a8c7329673f6ec32ab60975af2247d0f6f31ffa9fc6c07bdf0"
+        }
+      ]
+    }
+  ]
+}

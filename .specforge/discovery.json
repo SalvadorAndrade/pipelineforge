@@ -73,6 +73,6 @@
     "The Agent Skill and CLI invoke the same implementation; v0.1.0 is validated locally and has documented limitations."
   ],
   "explicit_contradictions": [
-    "Requested initial repository visibility is private, but GitHub reports SalvadorAndrade/pipelineforge as public. Visibility change and publication are not authorized."
+    {"id": "CON-001", "description": "Requested initial repository visibility is private, but GitHub reports SalvadorAndrade/pipelineforge as public. Visibility change and publication are not authorized.", "status": "open"}
   ]
 }

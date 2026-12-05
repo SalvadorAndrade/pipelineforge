@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "approval_id": "po-approval-pipelineforge-s000-2026-12-04",
+  "declared_by": {"actor": "Product Owner", "role": "product_owner"},
+  "action": "sprint.approve",
+  "scope": ["project:pipelineforge", "sprint:S000", "effect:local_write", "effect:local_validation"],
+  "destination": "https://github.com/SalvadorAndrade/pipelineforge",
+  "budget": {"currency": "USD", "amount": 0},
+  "source_reference": "docs/operations/authorization-sprint-000.md",
+  "valid_from": "2026-12-04T00:00:00Z",
+  "authenticity": "not_verified",
+  "effective_permission": "not_verified"
+}
