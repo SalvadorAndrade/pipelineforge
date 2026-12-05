@@ -4,9 +4,9 @@
 
 PipelineForge is an Agent Skill and local tool for discovering, auditing, designing, and optimizing CI/CD around budget, infrastructure, security, quality, and performance. The initial scope covers static GitHub Actions analysis and hosted or self-hosted runners.
 
-Read-only is the default. Reports will distinguish evidence, inferences, recommendations, actual data, and simulations. PipelineForge will not deploy or change infrastructure; implementing changes requires explicit, scoped authorization.
+The tool is read-only against analyzed repositories. It distinguishes evidence, inferences, recommendations, observed, estimated, and simulated data. v0.1.0 creates reviewable proposals but never applies them.
 
-Sprint 000 prepares discovery, architecture, scope, and acceptance criteria. The functional core awaits authorization for Sprint 001.
+The project is intentionally public. The roadmap has three sprints: S000 Discovery & Architecture, S001 Functional MVP, and S002 Validation, Portfolio & Release. S001 is authorized in a separate branch; S002 is not started.
 
 Author: Salvador Martínez Andrade · Maginova Lab · MIT · target v0.1.0
 

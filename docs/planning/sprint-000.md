@@ -1,102 +1,62 @@
-# Sprint 000 — Discovery y arquitectura
+# Sprint 000 — Discovery & Architecture
 
-**Estado:** entregables preparados; plan S000 guardado en el registro canónico como `proposed`, sin aceptación ni cierre formal; gate G0 bloqueado por visibilidad; Sprint 001 no autorizado.
+**Estado:** aceptación condicionada por el Product Owner, evidencia local verificada; baseline inicial en `main` únicamente si todos los gates aplicables están `READY`. Sin iniciar S001 dentro de este sprint.
 
-## Identidad y objetivo
+## Producto y decisión
 
-PipelineForge, de Maginova Lab, es una Agent Skill y herramienta local para analizar CI/CD con criterios de costos, seguridad, calidad, disponibilidad y velocidad. Autor: Salvador Martínez Andrade. Licencia MIT. Versión objetivo v0.1.0. Tagline: “Build smarter pipelines. Spend less. Ship faster.” Presupuesto adicional autorizado: USD 0. Repositorio previsto: `https://github.com/SalvadorAndrade/pipelineforge`.
+PipelineForge, de Maginova Lab, es una herramienta local y Agent Skill para ayudar a equipos pequeños y técnicos a evaluar CI/CD por costo, seguridad, calidad y tiempo de entrega. Objetivo v0.1.0: CLI + un núcleo Python 3.11+ que analiza GitHub Actions sin ejecutar código objetivo, compara escenarios con datos declarados, produce JSON/dashboard offline y propone cambios revisables.
 
-El producto debe operar sobre repositorios locales de cualquier lenguaje. v0.1.0 ofrece soporte nativo a GitHub Actions; métricas de GitHub son opcionales y requieren acceso autorizado. Sin acceso a métricas, el análisis estático declara sus límites.
+Las decisiones vigentes, límites de confianza y roadmap de tres sprints están en [arquitectura](../architecture/overview.md). La visibilidad **pública** de `SalvadorAndrade/pipelineforge` fue confirmada expresamente; no se cambia la configuración del repo. La autorización y procedencia están en [registro de reconciliación](../operations/authorization-architecture-reconciliation.md).
 
-## Evidencia y estado inicial
+## Evidencia de contexto
 
-- **Verificado:** el directorio de trabajo empezó vacío y sin `.git` ni `AGENTS.md`.
-- **Verificado:** se inicializó Git local en `main`; se configuró `origin` al repositorio solicitado. El remoto no anuncia `HEAD` ni refs, por lo que no hay commit para traer y no se ejecutó `git pull`.
-- **Verificado:** GitHub informa que `SalvadorAndrade/pipelineforge` es **público**, aunque el brief pide visibilidad inicial **privada**. No se cambia la visibilidad ni se sube este trabajo.
-- **Verificado:** no hay acceso a métricas históricas de Actions que pueda usarse en esta fase. `gh` está instalado, pero no se consultaron datos de ejecución ni se iniciaron workflows.
-- **Verificado:** Python 3.12.13, Python 3.9.6, Node.js 25.7.0, npm 11.10.1, Git 2.50.1 y GitHub CLI 2.87.3 están disponibles. `claude` y `codex` existen en PATH. No se encontró `actionlint` ni `shellcheck`.
-- **Verificado:** SpecForge Core v0.1.0 se recuperó desde el tag `v0.1.0`, commit `3129e4f6f0ff7c98617d803f8213039d31a9cb95`. Se ejecutó en un entorno temporal Python 3.12.13 con dependencias del lock de SpecForge; el checkout del framework no se modificó.
-- **Inferencia:** dada la finalidad de CI/CD, PipelineForge tendrá impacto de riesgo moderado: una recomendación incorrecta puede debilitar controles o elevar costos. Hallazgos sobre permisos, secretos, código no confiable y despliegue deben tener rutas de escalamiento y confianza explícita.
+- Verificado: `main`, HEAD local `17f862311f64e2284452ac36c8c5d9af69fc895d`, árbol limpio al recuperar contexto.
+- Verificado: `origin` es `https://github.com/SalvadorAndrade/pipelineforge.git`; el remoto no anunció `HEAD` ni branches tras fetch; se omitió pull porque no hay base compatible.
+- Verificado: repo público, sin rama base inicial; no cambiar visibilidad.
+- Verificado: SpecForge Core v0.1.0, tag `v0.1.0`, commit `3129e4f6f0ff7c98617d803f8213039d31a9cb95`; el checkout temporal no se modificó.
+- Verificado: no hay workflows en `.github/workflows`; por esta razón un push de commits no ejecuta GitHub Actions desde este repositorio. Se revalidará antes de cada push.
+- Verificado: Python local 3.12; producto objetivo Python 3.11+. No hay métricas históricas de Actions ni plan de facturación del usuario.
+- Inferencia: riesgo moderado; recomendaciones incorrectas podrían aumentar costos o debilitar pipelines.
 
-## Gates de readiness
+## Readiness Gates
 
-| Gate | Estado | Evidencia / condición |
+| Gate | Resultado | Evidencia |
 |---|---|---|
-| G0 Discovery | `BLOCKED` | SpecForge encontró la discrepancia explícita de visibilidad privada solicitada frente a la pública observada. Resolverla antes de cualquier publicación o sincronización. |
-| G1 Arquitectura | `READY` | SpecForge valida identidad, perfil, estado y manifiesto. Esto solo indica que la entrada arquitectónica es consistente; no aprueba implementación ni concede permisos. |
-| G2 Implementación | `BLOCKED` | Sprint 001 aún no está autorizado. No se inició implementación. |
-| Readiness general | No listo para publicar | No hay HEAD inicial ni visibilidad alineada. |
+| G0 Discovery | `READY` | Identidad, objetivo, usuarios, presupuesto, visibilidad pública intencional, límites y preguntas no bloqueantes en `.specforge/discovery.json`; contradicción CON-001 resuelta por autorización expresa. |
+| G1 Arquitectura | `READY` | Manifest, arquitectura simplificada, dependencias mínimas y roadmap de tres sprints. |
+| G2 Implementación | Aplicable a S001; no es gate de cierre S000 | La autorización S001 existe y tiene alcance limitado en el registro de reconciliación; no habilita Actions, despliegue, infraestructura ni gasto. |
+| G3 Cierre | Pendiente de evaluación | Evaluar con aceptación/evidencia y estado canónico antes del cierre. |
 
-Un gate listo no otorga permisos. La autorización vigente se limita a Sprint 000 según [autorización registrada](../operations/authorization-sprint-000.md).
+Un gate no reemplaza evidencia ni amplía permisos. Si una condición falla, no publicar la baseline.
 
-## Alcance del MVP v0.1.0
+## Criterios de aceptación de S000
 
-### Incluido
+| ID | Criterio | Evidencia |
+|---|---|---|
+| CA-S000-01 | Estado de repositorio, discovery, riesgos y restricciones están registrados con hechos separados de inferencias. | Este documento y `.specforge/discovery.json`; Git y GitHub verificados. |
+| CA-S000-02 | SpecForge fijado por versión/commit, ejecutado sin cambios al framework. | Identidad en manifest; validación local v0.1.0. |
+| CA-S000-03 | Arquitectura, decisiones, aceptación, roadmap y frontera de S001/S002 son explícitos y orientados a MVP rápido. | `docs/architecture/overview.md`, este documento y registro de decisiones. |
+| CA-S000-04 | Plan trazable y validado por el SpecForge fijado; checkpoint/handoff íntegros. | `.specforge/records/` y verificaciones CACCP de cierre. |
 
-- Modos: `DISCOVER`, `AUDIT`, `DESIGN`, `OPTIMIZE`, `IMPLEMENT` y `VERIFY`; salida de reporte mediante `report`.
-- Detección de stack, estructura, manifests de dependencias, pruebas, ambientes, hosting y workflows locales, sin ejecutar repositorios inspeccionados.
-- Auditoría estática de GitHub Actions: eventos, `push`/`pull_request`, cancelación/concurrency, jobs, matrices, cachés, artefactos, permisos, timeouts, pruebas, builds, despliegues y runners persistentes.
-- Opción de consultar métricas históricas por GitHub CLI/API con permiso de lectura, límites de tiempo/paginación y declaración de cobertura. En ausencia de ello, etiquetar el resultado como análisis estático.
-- Motor determinista de costos con tarifas editables, moneda, fuente, vigencia y fecha de consulta; distinguir costo facturado, estimado, simulado e incremental.
-- Escenarios: actual, Economy, Balanced, Performance, Self-hosted e Hybrid; presentar costo, tiempo de espera, cobertura y trade-offs.
-- Reglas de calidad proporcionales al perfil y criticidad del repositorio.
-- JSON estructurado y dashboard HTML offline autocontenido, interactivo, responsive y accesible.
-- Propuestas/versionado de cambios con vista previa. La escritura de workflows requiere autorización explícita y rutas acotadas; no se ejecuta ni despliega.
-- Skill única `SKILL.md` portable; el motor y sus reglas viven en un solo paquete Python.
+### Riesgos/bloqueos
 
-### Excluido
+- `CON-001` se resolvió: pública intencional y autorizada. No abrir de nuevo salvo nueva instrucción del dueño.
+- Inputs de uso, tarifa de cuenta, duración/volumen, retención y costo operativo self-hosted no se conocen; el motor debe declararlos desconocidos o pedirlos.
+- No ejecutar workflows ni acceder ahora a métricas privadas.
+- No se identifican bloqueos críticos de S000 si validación documental, SpecForge y escaneo previo de publicación pasan.
 
-- Soporte nativo para GitLab CI, Jenkins, Azure Pipelines, Woodpecker u otros proveedores.
-- Ejecución de pruebas, código o workflows del repositorio objetivo durante análisis.
-- Cambios en hosting, secretos, permisos de cuenta, infraestructura, runners o facturación.
-- Push, merge, despliegue, publicación o cambio de visibilidad.
-- Backend permanente, base de datos, Docker obligatorio, servicios pagos o dependencia de CDNs.
-- Recomendación automática de reducir cobertura o controles críticos solo para ahorrar.
+## Roadmap y límites
 
-## Criterios de aceptación del producto
+- **S000 Discovery & Architecture:** este registro y decisiones, terminado antes de implementar.
+- **S001 Functional MVP:** autorizado separadamente en el registro de reconciliación. Implementar núcleo local/CLI, Actions estático, reglas prioritarias, estimación determinista, estrategia/propuesta YAML, JSON, dashboard offline y Skill Codex/Claude Code; validación local focalizada.
+- **S002 Validation, Portfolio & Release:** fuera de alcance y no autorizado.
 
-1. Cada comando realiza descubrimiento, análisis o simulación local sin ejecutar código inspeccionado ni modificar el repositorio objetivo por defecto.
-2. La auditoría detecta reglas priorizadas del alcance y para cada hallazgo emite ID estable, evidencia, archivo/línea, severidad, confianza, impacto, recomendación, ahorro calculable, trade-offs y reversión cuando aplique.
-3. Los hallazgos separan hechos comprobados, inferencias y recomendaciones, e informan cobertura y limitaciones.
-4. El cálculo de costos es reproducible, conserva moneda y procedencia/versionado de tarifas y no inventa consumos o precios cuando faltan datos.
-5. Los escenarios de optimización comparan costos y calidad/tiempo; no favorecen self-hosted por el mero hecho de que GitHub no cobre minutos por esos runners.
-6. El HTML funciona sin red, no usa CDNs, sanitiza contenido derivado del repositorio y no expone secretos.
-7. El simulador recalcula localmente al cambiar presupuesto, frecuencia, duración, tarifa, capacidad propia y perfil.
-8. `IMPLEMENT` presenta una vista previa y limita toda escritura a la autorización explícita y las rutas aprobadas.
-9. Los controles de calidad recomendados dependen del stack, criticidad y etapa del ciclo de vida, y preservan controles críticos.
-10. La Skill y CLI consumen el mismo núcleo; los archivos de Skill no contienen una segunda versión del motor.
-11. La suite local verifica casos sintéticos representativos, ataques de path/sanitización y escenarios de costo; no se requiere GitHub Actions para aceptar v0.1.0.
-12. Documentación bilingüe, ejemplo real reproducible, limitaciones y estado de release reflejan evidencia ejecutada, no claims no demostrados.
+S001 no puede escribir en repositorios analizados. `IMPLEMENT` genera archivos de propuesta/diff/plan en la salida solicitada; no aplica cambios. No Actions, merge, deploy, infraestructura ni costos adicionales.
 
-## Riesgos y tratamiento
+## Pricing y procedencia
 
-| Riesgo | Tratamiento / criterio de salida |
-|---|---|
-| Acciones facturables o ejecución de código no confiable | No workflows del proyecto PipelineForge sin autorización; analizar estáticamente; límites explícitos al acceso GH. |
-| Falso positivo/negativo en sintaxis GitHub Actions | Parser YAML seguro, reglas deterministas, evidencia y confianza; fixtures por regla; lenguaje de recomendación revisable. |
-| Tarifas o políticas que cambian | Tarifas como datos con fuente y timestamp; revalidar antes de estimar cada proveedor; el cálculo permanece reproducible con su snapshot. |
-| HTML refleja secretos del repositorio | Filtrado/mascarado con pruebas adversariales antes de incrustar; no registrar valores. |
-| Métricas insuficientes o sin acceso | Reporte estático con cobertura explícita y escenarios etiquetados; sin inferir datos históricos. |
-| Self-hosted mueve costos a operación y riesgo | Incluir hardware incremental, electricidad, administración, espera, aislamiento y disponibilidad; nunca recomendar ejecución de PR no confiable en producción. |
-| Divergencia Codex/Claude al instalar Skill | Un único contenido Agent Skills estándar; instaladores/copias finas por rutas host. Validar descubrimiento empírico en Sprint 003, sin afirmar paridad antes. |
-| Repositorio GitHub público cuando se pidió privado | No subir artefactos ni cambiar visibilidad; obtener resolución explícita antes de push/publicación. |
+Las tarifas de Actions varían según tipo de runner y condiciones de cuenta. La página oficial revisada el 2026-12-04 registra redondeo al minuto por job, tarifa pública Linux x64 estándar de USD 0.006/min, Windows x64 estándar USD 0.010/min y macOS estándar USD 0.062/min; uso de runner estándar en repositorio público es gratuito para Actions, y self-hosted no genera cargo de minutos de GitHub. Esto no significa que la operación propia cueste cero. Consultar [tarifas de runners](https://docs.github.com/en/billing/reference/actions-runner-pricing) y [billing/usage](https://docs.github.com/en/actions/concepts/billing-and-usage) antes de cada snapshot; incluidos, almacenamiento y cargos pueden depender de plan/cuenta.
 
-## Roadmap y readiness de inicio
+## Disposición
 
-### Sprint 000 — Discovery y arquitectura — actual
-
-Discovery, investigación acotada, arquitectura, riesgos, criterios y preparación del plan. Cierre: artefactos validados por SpecForge, discrepancias registradas y cero acciones externas.
-
-### Sprint 001 — Core Engine y Agent Skill — requiere autorización posterior
-
-Motor de discovery/auditoría estática, reglas GitHub Actions, esquema de hallazgos, precios versionados, CLI local y Skill inicial. Aceptación: criterios 1–5 y 8–10 con casos sintéticos; sin workflows de CI.
-
-### Sprint 002 — Dashboard y diseño — requiere autorización posterior
-
-HTML offline, simulador, comparación de escenarios, perfiles de calidad/infraestructura y generación de propuestas. Aceptación: criterios 6–7 con sanitización, accesibilidad básica y cálculos reproducibles.
-
-### Sprint 003 — Validación y release — requiere autorización posterior
-
-Validación funcional y seguridad proporcional, verificación de instalación Codex/Claude Code, documentación bilingüe, ejemplo, licencia, empaquetado y preparación de v0.1.0. Publicación/visibilidad requieren autorización aparte.
-
-**Siguiente actividad propuesta:** resolver la visibilidad esperada del repositorio y autorizar explícitamente Sprint 001; hasta entonces el estado permanece en checkpoint de cierre de Sprint 000.
+El Product Owner autoriza aceptar S000 solo si los gates aplicables, evidencia, integridad del contexto y revisión de publicación son satisfactorios. Aceptación registrada en el artefacto de cierre y transición canónica de SpecForge cuando el evaluador lo permita. El push inicial de `main` está autorizado si se cumplen esas condiciones; sin PR para el repositorio vacío.

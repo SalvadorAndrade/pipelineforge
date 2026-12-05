@@ -15,16 +15,44 @@
     "risk_classification": "moderate",
     "visibility": "public"
   },
-  "stack": {"status": "proposed", "language": "Python", "framework": "Python standard library CLI; minimal YAML parser to be evaluated"},
-  "deployment": {"status": "undecided"},
-  "starter": {"status": "undecided"},
-  "agents": {
-    "implementer": {"role": "implementer", "provider": "codex"},
-    "architect": {"role": "architect", "provider": "chatgpt"},
-    "reviewer": {"role": "reviewer", "provider": "chatgpt"}
+  "stack": {
+    "status": "proposed",
+    "language": "Python 3.11+",
+    "framework": "Python standard library CLI and shared modular core; PyYAML for safe GitHub Actions YAML parsing"
   },
-  "budgets": {"cicd": {"additional_monthly_usd": 0}, "ai": {"additional_monthly_usd": 0}},
-  "context": {"source": "git", "remote_optional": true},
+  "deployment": {
+    "status": "proposed",
+    "target": "local"
+  },
+  "starter": {
+    "status": "undecided"
+  },
+  "agents": {
+    "implementer": {
+      "role": "implementer",
+      "provider": "codex"
+    },
+    "architect": {
+      "role": "architect",
+      "provider": "chatgpt"
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "provider": "chatgpt"
+    }
+  },
+  "budgets": {
+    "cicd": {
+      "additional_monthly_usd": 0
+    },
+    "ai": {
+      "additional_monthly_usd": 0
+    }
+  },
+  "context": {
+    "source": "git",
+    "remote_optional": true
+  },
   "skills": [],
   "mcp": [],
   "readiness_profile": "pipelineforge-sprint-000-v1",

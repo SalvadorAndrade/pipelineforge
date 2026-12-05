@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "sprint": {
+    "id": "S001",
+    "revision": 1,
+    "title": "Functional MVP"
+  },
+  "scope_revision": "SCOPE-r2",
+  "approval_reference": "docs/operations/authorization-architecture-reconciliation.json",
+  "integration_policy": "none",
+  "global_scope_reference": null,
+  "tasks": [
+    {
+      "id": "TASK-S001-CORE",
+      "revision": 1,
+      "title": "Implement local discovery, Actions audit, rules, cost and strategy core",
+      "effort_weight": 45,
+      "requirement_refs": [
+        {
+          "id": "REQ-PF-001",
+          "revision": 2
+        },
+        {
+          "id": "REQ-PF-002",
+          "revision": 2
+        },
+        {
+          "id": "REQ-PF-004",
+          "revision": 2
+        }
+      ],
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-001",
+          "revision": 2
+        },
+        {
+          "id": "SPEC-PF-002",
+          "revision": 2
+        },
+        {
+          "id": "SPEC-PF-004",
+          "revision": 2
+        }
+      ],
+      "acceptance_refs": [
+        "CA-001",
+        "CA-002",
+        "CA-003",
+        "CA-004",
+        "CA-007"
+      ],
+      "test_refs": [
+        {
+          "id": "VAL-S001-CORE",
+          "revision": 1
+        }
+      ],
+      "dependencies": [],
+      "assigned_role": "implementer",
+      "assigned_actor": "Codex",
+      "reviewer_actors": [
+        "Product Owner"
+      ],
+      "validation_methods": [
+        "static",
+        "functional",
+        "security"
+      ],
+      "required_for_closure": true
+    },
+    {
+      "id": "TASK-S001-OUTPUTS",
+      "revision": 1,
+      "title": "Deliver CLI, JSON, offline dashboard, proposals and shared Agent Skill",
+      "effort_weight": 35,
+      "requirement_refs": [
+        {
+          "id": "REQ-PF-003",
+          "revision": 2
+        },
+        {
+          "id": "REQ-PF-004",
+          "revision": 2
+        }
+      ],
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-003",
+          "revision": 2
+        },
+        {
+          "id": "SPEC-PF-004",
+          "revision": 2
+        }
+      ],
+      "acceptance_refs": [
+        "CA-005",
+        "CA-006",
+        "CA-007"
+      ],
+      "test_refs": [
+        {
+          "id": "VAL-S001-OUTPUTS",
+          "revision": 1
+        }
+      ],
+      "dependencies": [
+        "TASK-S001-CORE"
+      ],
+      "assigned_role": "implementer",
+      "assigned_actor": "Codex",
+      "reviewer_actors": [
+        "Product Owner"
+      ],
+      "validation_methods": [
+        "static",
+        "functional",
+        "security"
+      ],
+      "required_for_closure": true
+    },
+    {
+      "id": "TASK-S001-VALIDATION",
+      "revision": 1,
+      "title": "Run focused local end-to-end and security validation; document limits",
+      "effort_weight": 20,
+      "requirement_refs": [
+        {
+          "id": "REQ-PF-001",
+          "revision": 2
+        },
+        {
+          "id": "REQ-PF-002",
+          "revision": 2
+        },
+        {
+          "id": "REQ-PF-003",
+          "revision": 2
+        },
+        {
+          "id": "REQ-PF-004",
+          "revision": 2
+        }
+      ],
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-001",
+          "revision": 2
+        },
+        {
+          "id": "SPEC-PF-002",
+          "revision": 2
+        },
+        {
+          "id": "SPEC-PF-003",
+          "revision": 2
+        },
+        {
+          "id": "SPEC-PF-004",
+          "revision": 2
+        }
+      ],
+      "acceptance_refs": [
+        "CA-001",
+        "CA-002",
+        "CA-003",
+        "CA-004",
+        "CA-005",
+        "CA-006",
+        "CA-007"
+      ],
+      "test_refs": [
+        {
+          "id": "VAL-S001-E2E",
+          "revision": 1
+        }
+      ],
+      "dependencies": [
+        "TASK-S001-OUTPUTS"
+      ],
+      "assigned_role": "implementer",
+      "assigned_actor": "Codex",
+      "reviewer_actors": [
+        "Product Owner"
+      ],
+      "validation_methods": [
+        "functional",
+        "security",
+        "documentary"
+      ],
+      "required_for_closure": true
+    }
+  ]
+}

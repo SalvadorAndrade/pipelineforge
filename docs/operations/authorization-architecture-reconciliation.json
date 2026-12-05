@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0.0",
+  "approval_id": "po-authorization-pipelineforge-reconciliation-2026-12-04",
+  "declared_by": {
+    "actor": "Product Owner",
+    "role": "product_owner"
+  },
+  "action": "sprint.approve",
+  "scope": [
+    "project:pipelineforge",
+    "sprint:S000",
+    "sprint:S001",
+    "effect:local_write",
+    "effect:local_validation",
+    "effect:publish_branch",
+    "effect:create_draft_pr"
+  ],
+  "destination": "https://github.com/SalvadorAndrade/pipelineforge",
+  "budget": {
+    "currency": "USD",
+    "amount": 0
+  },
+  "source_reference": "docs/operations/authorization-architecture-reconciliation.md",
+  "valid_from": "2026-12-04T00:00:00Z",
+  "authenticity": "not_verified",
+  "effective_permission": "not_verified"
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_revision": 1,
+  "catalog_revision": 5,
   "project": {
     "id": "pipelineforge",
     "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
@@ -162,7 +162,7 @@
     },
     {
       "id": "CA-S000-01",
-      "revision": 1,
+      "revision": 5,
       "namespace": {
         "kind": "sprint",
         "scope": "S000"
@@ -178,13 +178,53 @@
       "evidence": [
         {
           "path": "docs/planning/sprint-000.md",
-          "sha256": "3e62328b6a196323f6c4515d654f4625b5e6417140a61c3eebcacfb8ac0bc7f0"
+          "sha256": "d556422df47fe39ca65514162bb0293bcb5f2f75ac2bfc9c1d85a43195ad4ad3"
+        },
+        {
+          "path": "docs/architecture/overview.md",
+          "sha256": "b87ebac5ea4715e910710ee5e0e206cbf827b1530cfa7d3fe3e190f79987a03a"
+        },
+        {
+          "path": "docs/operations/authorization-architecture-reconciliation.md",
+          "sha256": "246a23159c06104b34b8849a8b4a001e7d85857f38bf8d5579f53c28a76748a4"
+        },
+        {
+          "path": "docs/operations/authorization-architecture-reconciliation.json",
+          "sha256": "4fa0f04f91a0d4ab25a2a38d4b182d791ae8526aa706f4acc9a104bc60a0f765"
+        },
+        {
+          "path": "docs/operations/sprint-000-acceptance.md",
+          "sha256": "897e614f4cb807747cb316aeaeb1f607ac42ed6055fc592d607f7be0e7e85275"
+        },
+        {
+          "path": "docs/operations/sprint-000-readiness.json",
+          "sha256": "8193a71a185f1114d8c80eeca8a756a1236db9f78b6a94d7248b86673ec0be2b"
+        },
+        {
+          "path": ".specforge/discovery.json",
+          "sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d"
+        },
+        {
+          "path": ".specforge/manifest.json",
+          "sha256": "3841eac06d70466145cfd40df88fbba73548782c8e4aec7503c23b80df32396b"
+        },
+        {
+          "path": ".specforge/sprint-000.json",
+          "sha256": "9191cc3665885d8efbc1c38629a121625d338d4d93a1047dadb68bcc09b7887b"
+        },
+        {
+          "path": ".specforge/sprint-001.json",
+          "sha256": "ca5692fda156e1f2874a391caf9115e49441c54bc0cde87e4a54a00ec9f7ae21"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "a5dd8821ce68f44827bddd94de52f07e26777306b3f83fe72ddba1c99d4be2a2"
         }
       ]
     },
     {
       "id": "CA-S000-02",
-      "revision": 1,
+      "revision": 5,
       "namespace": {
         "kind": "sprint",
         "scope": "S000"
@@ -200,13 +240,53 @@
       "evidence": [
         {
           "path": "docs/planning/sprint-000.md",
-          "sha256": "3e62328b6a196323f6c4515d654f4625b5e6417140a61c3eebcacfb8ac0bc7f0"
+          "sha256": "d556422df47fe39ca65514162bb0293bcb5f2f75ac2bfc9c1d85a43195ad4ad3"
+        },
+        {
+          "path": "docs/architecture/overview.md",
+          "sha256": "b87ebac5ea4715e910710ee5e0e206cbf827b1530cfa7d3fe3e190f79987a03a"
+        },
+        {
+          "path": "docs/operations/authorization-architecture-reconciliation.md",
+          "sha256": "246a23159c06104b34b8849a8b4a001e7d85857f38bf8d5579f53c28a76748a4"
+        },
+        {
+          "path": "docs/operations/authorization-architecture-reconciliation.json",
+          "sha256": "4fa0f04f91a0d4ab25a2a38d4b182d791ae8526aa706f4acc9a104bc60a0f765"
+        },
+        {
+          "path": "docs/operations/sprint-000-acceptance.md",
+          "sha256": "897e614f4cb807747cb316aeaeb1f607ac42ed6055fc592d607f7be0e7e85275"
+        },
+        {
+          "path": "docs/operations/sprint-000-readiness.json",
+          "sha256": "8193a71a185f1114d8c80eeca8a756a1236db9f78b6a94d7248b86673ec0be2b"
+        },
+        {
+          "path": ".specforge/discovery.json",
+          "sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d"
+        },
+        {
+          "path": ".specforge/manifest.json",
+          "sha256": "3841eac06d70466145cfd40df88fbba73548782c8e4aec7503c23b80df32396b"
+        },
+        {
+          "path": ".specforge/sprint-000.json",
+          "sha256": "9191cc3665885d8efbc1c38629a121625d338d4d93a1047dadb68bcc09b7887b"
+        },
+        {
+          "path": ".specforge/sprint-001.json",
+          "sha256": "ca5692fda156e1f2874a391caf9115e49441c54bc0cde87e4a54a00ec9f7ae21"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "a5dd8821ce68f44827bddd94de52f07e26777306b3f83fe72ddba1c99d4be2a2"
         }
       ]
     },
     {
       "id": "CA-S000-03",
-      "revision": 1,
+      "revision": 5,
       "namespace": {
         "kind": "sprint",
         "scope": "S000"
@@ -222,13 +302,53 @@
       "evidence": [
         {
           "path": "docs/planning/sprint-000.md",
-          "sha256": "3e62328b6a196323f6c4515d654f4625b5e6417140a61c3eebcacfb8ac0bc7f0"
+          "sha256": "d556422df47fe39ca65514162bb0293bcb5f2f75ac2bfc9c1d85a43195ad4ad3"
+        },
+        {
+          "path": "docs/architecture/overview.md",
+          "sha256": "b87ebac5ea4715e910710ee5e0e206cbf827b1530cfa7d3fe3e190f79987a03a"
+        },
+        {
+          "path": "docs/operations/authorization-architecture-reconciliation.md",
+          "sha256": "246a23159c06104b34b8849a8b4a001e7d85857f38bf8d5579f53c28a76748a4"
+        },
+        {
+          "path": "docs/operations/authorization-architecture-reconciliation.json",
+          "sha256": "4fa0f04f91a0d4ab25a2a38d4b182d791ae8526aa706f4acc9a104bc60a0f765"
+        },
+        {
+          "path": "docs/operations/sprint-000-acceptance.md",
+          "sha256": "897e614f4cb807747cb316aeaeb1f607ac42ed6055fc592d607f7be0e7e85275"
+        },
+        {
+          "path": "docs/operations/sprint-000-readiness.json",
+          "sha256": "8193a71a185f1114d8c80eeca8a756a1236db9f78b6a94d7248b86673ec0be2b"
+        },
+        {
+          "path": ".specforge/discovery.json",
+          "sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d"
+        },
+        {
+          "path": ".specforge/manifest.json",
+          "sha256": "3841eac06d70466145cfd40df88fbba73548782c8e4aec7503c23b80df32396b"
+        },
+        {
+          "path": ".specforge/sprint-000.json",
+          "sha256": "9191cc3665885d8efbc1c38629a121625d338d4d93a1047dadb68bcc09b7887b"
+        },
+        {
+          "path": ".specforge/sprint-001.json",
+          "sha256": "ca5692fda156e1f2874a391caf9115e49441c54bc0cde87e4a54a00ec9f7ae21"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "a5dd8821ce68f44827bddd94de52f07e26777306b3f83fe72ddba1c99d4be2a2"
         }
       ]
     },
     {
       "id": "CA-S000-04",
-      "revision": 1,
+      "revision": 5,
       "namespace": {
         "kind": "sprint",
         "scope": "S000"
@@ -244,7 +364,47 @@
       "evidence": [
         {
           "path": "docs/planning/sprint-000.md",
-          "sha256": "3e62328b6a196323f6c4515d654f4625b5e6417140a61c3eebcacfb8ac0bc7f0"
+          "sha256": "d556422df47fe39ca65514162bb0293bcb5f2f75ac2bfc9c1d85a43195ad4ad3"
+        },
+        {
+          "path": "docs/architecture/overview.md",
+          "sha256": "b87ebac5ea4715e910710ee5e0e206cbf827b1530cfa7d3fe3e190f79987a03a"
+        },
+        {
+          "path": "docs/operations/authorization-architecture-reconciliation.md",
+          "sha256": "246a23159c06104b34b8849a8b4a001e7d85857f38bf8d5579f53c28a76748a4"
+        },
+        {
+          "path": "docs/operations/authorization-architecture-reconciliation.json",
+          "sha256": "4fa0f04f91a0d4ab25a2a38d4b182d791ae8526aa706f4acc9a104bc60a0f765"
+        },
+        {
+          "path": "docs/operations/sprint-000-acceptance.md",
+          "sha256": "897e614f4cb807747cb316aeaeb1f607ac42ed6055fc592d607f7be0e7e85275"
+        },
+        {
+          "path": "docs/operations/sprint-000-readiness.json",
+          "sha256": "8193a71a185f1114d8c80eeca8a756a1236db9f78b6a94d7248b86673ec0be2b"
+        },
+        {
+          "path": ".specforge/discovery.json",
+          "sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d"
+        },
+        {
+          "path": ".specforge/manifest.json",
+          "sha256": "3841eac06d70466145cfd40df88fbba73548782c8e4aec7503c23b80df32396b"
+        },
+        {
+          "path": ".specforge/sprint-000.json",
+          "sha256": "9191cc3665885d8efbc1c38629a121625d338d4d93a1047dadb68bcc09b7887b"
+        },
+        {
+          "path": ".specforge/sprint-001.json",
+          "sha256": "ca5692fda156e1f2874a391caf9115e49441c54bc0cde87e4a54a00ec9f7ae21"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "a5dd8821ce68f44827bddd94de52f07e26777306b3f83fe72ddba1c99d4be2a2"
         }
       ]
     }

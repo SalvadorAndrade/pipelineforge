@@ -5,7 +5,12 @@
     "name": "PipelineForge",
     "objective": "Discover, audit, design and optimize CI/CD pipelines against budget, infrastructure, security, quality and performance.",
     "problem": "CI/CD changes are often recommended without enough evidence about usage, total cost, security risk, quality needs or developer waiting time.",
-    "target_users": ["software developers", "technical leads", "platform and DevOps engineers", "small teams with constrained CI/CD budgets"],
+    "target_users": [
+      "software developers",
+      "technical leads",
+      "platform and DevOps engineers",
+      "small teams with constrained CI/CD budgets"
+    ],
     "type": "automation",
     "maturity": "mvp",
     "risk_classification": "moderate",
@@ -13,43 +18,45 @@
   },
   "requirements": {
     "functional": [
-      "Support DISCOVER, AUDIT, DESIGN, OPTIMIZE, IMPLEMENT and VERIFY modes; report creates output.",
-      "Default to read-only static analysis of local repositories regardless of language, with native GitHub Actions workflow analysis in v0.1.0.",
-      "Emit deterministic JSON and an interactive, portable, offline HTML dashboard with escaped repository-derived data.",
-      "Compare current, Economy, Balanced, Performance, Self-hosted and Hybrid scenarios using explicit assumptions and trade-offs.",
-      "Estimate provider and self-hosted costs from versioned, sourced price records and distinguish actual, estimated, simulated and incremental amounts.",
-      "Make GitHub historical metrics optional, read-only and explicitly permissioned; identify static-analysis limitations when data is unavailable.",
-      "Require explicit, scoped authorization before applying any repository change; never deploy or change infrastructure."
+      "Provide local DISCOVER, AUDIT, DESIGN, OPTIMIZE, IMPLEMENT-proposal and VERIFY workflows through one Python CLI/core.",
+      "Audit local repositories and GitHub Actions workflows statically without executing or modifying the target repository.",
+      "Produce deterministic JSON and an interactive self-contained offline HTML dashboard with safe repository-derived content.",
+      "Compare cloud, self-hosted and hybrid scenarios using declared inputs, unknowns and sourced dated rates.",
+      "Allow optional authorized read-only GitHub metrics; mark historical usage unknown when unavailable.",
+      "Generate reviewable YAML/workflow proposals and diffs only; v0.1.0 never automatically applies them."
     ],
     "non_functional": [
-      "Run locally without a permanent service, database, paid dependency, mandatory Docker or external frontend assets.",
-      "Use deterministic rules, cite file/line evidence, report confidence and distinguish facts, inferences and recommendations.",
-      "Preserve critical quality/security controls and include reversibility and trade-offs for proposed changes.",
-      "Use minimal dependencies and adapt checks to stack, project criticality and delivery stage.",
-      "Provide a single Agent Skill compatible with current Codex and Claude Code skill formats, with the same core engine."
+      "Use a lightweight modular monolith on Python 3.11+; one implementation shared by CLI and Agent Skill for Codex and Claude Code.",
+      "No database, permanent backend, required Docker, cloud infrastructure, external frontend assets or additional spend.",
+      "Use minimal dependencies; PyYAML is justified for safe maintained YAML parsing and MIT licensed.",
+      "Keep static evidence, inference, recommendation, simulated/estimated/actual values clearly distinguished; preserve essential security controls."
     ]
   },
   "scope": {
     "mvp": [
-      "GitHub Actions static analysis and hosted/self-hosted runner evaluation.",
-      "Optional authorized GitHub Actions metrics adapter.",
-      "Versioned cost inputs, proportional quality guidance, local CLI, JSON and offline HTML simulator/report.",
-      "A shared Agent Skill and reviewable proposals with explicit authorization for changes."
+      "Local repo discovery, stack/test detection, GitHub Actions workflow inventory and static audit.",
+      "Deterministic cost estimates and cloud/self-hosted/hybrid comparison from explicit data and assumptions.",
+      "Security and optimization rules, pipeline recommendations, reviewable YAML/diff proposals and quality guidance.",
+      "Minimal CLI, structured JSON, offline interactive HTML dashboard/simulator and shared Agent Skill."
     ],
     "exclusions": [
-      "Native GitLab, Jenkins, Azure Pipelines, Woodpecker or other providers in v0.1.0.",
-      "Executing target repository code, workflows or deployment steps during analysis.",
-      "Cloud services, paid services, remote runners, infrastructure changes, GitHub Actions runs, push, merge or publication without separate authorization."
+      "Native providers other than GitHub Actions in v0.1.0.",
+      "Executing target repository code, tests or workflows; mutating the target repository; automatic implementation.",
+      "Database, permanent backend, mandatory Docker, infrastructure, remote runners, deployment or paid services.",
+      "GitHub Actions execution, merge, S002, or claims based on inaccessible metrics/prices."
     ]
   },
   "constraints": [
     "Additional spend is USD 0.",
-    "Default behavior is read-only; no execution of untrusted repository code.",
-    "User requested private initial visibility, but the verified GitHub repository is currently public; do not push or alter visibility without a separate decision.",
-    "Sprint 001 and later sprints are not yet authorized.",
-    "Repository work remains local until separately authorized for push/publication."
+    "Repository visibility is intentionally public as confirmed by Product Owner; do not change it.",
+    "Default behavior is read-only; target repositories are never modified in v0.1.0.",
+    "Do not execute GitHub Actions, deploy, change infrastructure, install runners, merge, or start S002.",
+    "S000 closure and S001 implementation/publication are authorized only within the recorded reconciliation scope.",
+    "Verify publication content for secrets, private information, local personal configuration, and third-party material."
   ],
-  "budget": {"additional_usd": 0},
+  "budget": {
+    "additional_usd": 0
+  },
   "assumptions": [
     "The first use case is local inspection of repositories by an engineer or agent.",
     "GitHub Actions is the only natively supported CI provider in v0.1.0.",
@@ -57,12 +64,51 @@
     "The local product should support Python 3.11 and later; the SpecForge process runtime requirement is separate."
   ],
   "open_questions": [
-    {"field": "repository_visibility", "question": "Resolve the desired GitHub visibility before pushing any project content.", "blocking": true},
-    {"field": "project_context", "question": "For each target project, ask only for missing inputs: monthly budget, existing infrastructure, team size, criticality, change frequency, quality/security requirements and deployment strategy.", "blocking": false},
-    {"field": "usage_metrics", "question": "Before an optimization estimate, obtain or mark unknown the GitHub plan, run frequency/duration, runner type, retention/storage and permitted access to historical metrics.", "blocking": false}
+    {
+      "field": "project_context",
+      "question": "For each target project, request only missing inputs that change recommendations: budget, infrastructure, team size, criticality, change frequency and quality/security requirements.",
+      "blocking": false
+    },
+    {
+      "field": "usage_metrics",
+      "question": "For estimates, obtain or mark unknown the account plan, run frequency/duration, runner type, retention/storage and authorized access to metrics.",
+      "blocking": false
+    },
+    {
+      "field": "yaml_dependency_version",
+      "question": "Pin and record the reviewed PyYAML release in the S001 package lock.",
+      "blocking": false
+    }
   ],
   "decision_register": [
-    {"id": "decision-deployment", "subject_ref": "manifest.deployment", "status": "not_applicable", "evidence_reference": "docs/architecture/overview.md", "rationale": "PipelineForge v0.1.0 is a local tool; the target project's deployment is assessed but never performed."}
+    {
+      "id": "DC-001",
+      "subject_ref": "scope.mvp",
+      "status": "approved",
+      "evidence_reference": "docs/operations/authorization-architecture-reconciliation.md",
+      "rationale": "One lightweight modular monolith, Python 3.11+, Actions first, native offline dashboard, one shared core; no backend/database/Docker/infra."
+    },
+    {
+      "id": "DC-002",
+      "subject_ref": "scope.mvp",
+      "status": "approved",
+      "evidence_reference": "docs/operations/authorization-architecture-reconciliation.md",
+      "rationale": "Three sprints: S000 Discovery & Architecture, S001 Functional MVP, S002 Validation, Portfolio & Release."
+    },
+    {
+      "id": "DC-003",
+      "subject_ref": "requirements.functional",
+      "status": "approved",
+      "evidence_reference": "docs/operations/authorization-architecture-reconciliation.md",
+      "rationale": "IMPLEMENT generates reviewable proposals only and cannot modify repositories analyzed in v0.1.0."
+    },
+    {
+      "id": "DC-004",
+      "subject_ref": "project.visibility",
+      "status": "approved",
+      "evidence_reference": "docs/operations/authorization-architecture-reconciliation.md",
+      "rationale": "Public repository visibility is intentional for open-source distribution and portfolio; no visibility change."
+    }
   ],
   "success_criteria": [
     "A local user can inspect workflows without running repository code or mutating the target repository.",
@@ -72,7 +118,5 @@
     "Quality and security recommendations are proportional and do not remove critical checks only to lower cost.",
     "The Agent Skill and CLI invoke the same implementation; v0.1.0 is validated locally and has documented limitations."
   ],
-  "explicit_contradictions": [
-    {"id": "CON-001", "description": "Requested initial repository visibility is private, but GitHub reports SalvadorAndrade/pipelineforge as public. Visibility change and publication are not authorized.", "status": "open"}
-  ]
+  "explicit_contradictions": []
 }

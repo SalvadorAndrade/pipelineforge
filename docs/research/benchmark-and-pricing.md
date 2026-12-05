@@ -11,11 +11,14 @@
 | Dashboard | HTML/CSS/JS embebidos, sin CDN | Cumple offline y evita servicio/mantenimiento y fuga de datos del repositorio. |
 | Costo/optimización | Reglas locales explicables y snapshot de tarifa | Las tarifas cambian y los planes aplican saldo incluido, redondeo por job, almacenamiento y límites distintos. |
 | Proveedores | GitHub Actions únicamente en v0.1.0 | Mantener un parser, modelo de hallazgos y evaluación probados; proveedores futuros requieren designadores distintos. |
+| Parseo Actions YAML | PyYAML seguro, como única dependencia de runtime | Evita implementar un parser YAML propio; upstream indica licencia MIT. La versión exacta se fijará en S001. |
 
 **Fuentes oficiales revisadas:**
 
 - GitHub: estándar GitHub-hosted en repos públicos y runners self-hosted tienen uso de Actions sin cobro por minuto; repos privados consumen uso incluido y se cobra excedente. El saldo incluido depende del plan, no se supone disponible para esta cuenta: [Billing and usage](https://docs.github.com/en/actions/concepts/billing-and-usage).
 - GitHub: rates por SKU y nota de redondeo al minuto completo por job; los larger runners tienen tablas distintas y cargos propios incluso en repos públicos. [Actions runner pricing](https://docs.github.com/en/billing/reference/actions-runner-pricing).
+- Tarifas listadas para runners estándar al consultar el 2026-12-04: Linux x64 2-core USD 0.006/min, Windows x64 2-core USD 0.010/min y macOS 3/4-core USD 0.062/min. No representan el cargo de una cuenta concreta: cuotas, uso de repositorio público, multiplicadores y saldo del plan cambian el monto facturado. [Tabla oficial](https://docs.github.com/en/billing/reference/actions-runner-pricing).
+- PyYAML upstream publica su licencia MIT y recomienda `safe_load` para entradas no confiables. PipelineForge restringirá la carga a tipos YAML simples y límites locales. [Repositorio y licencia](https://github.com/yaml/pyyaml/).
 - GitHub: límites y cupos de almacenamiento dependen del plan y la superficie; reportes de métricas no reflejan multiplicadores de minutos. [Actions limits](https://docs.github.com/en/actions/reference/limits).
 - Claude Code: custom Skills de directorio con `SKILL.md`, vía personal o `.claude/skills/`; cada superficie se instala por separado. [Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview).
 - OpenAI: las Skills usan `SKILL.md`, nombre/descripción e instrucciones con referencias/scripts opcionales; Codex puede usar Skills como capa de procedimiento. [Skills](https://developers.openai.com/plugins/concepts/skills).

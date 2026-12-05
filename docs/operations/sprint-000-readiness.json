@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "project": "pipelineforge",
+  "sprint": "S000",
+  "recorded_at_utc": "2026-12-05T03:20:00Z",
+  "specforge_version": "0.1.0",
+  "checks": {
+    "discovery": {
+      "command": "specforge discover --input .specforge/discovery.json --profile .specforge/readiness-profile.json --json",
+      "exit_code": 0,
+      "status": "COMPLETE"
+    },
+    "manifest": {
+      "command": "specforge manifest validate --input .specforge/manifest.json --json",
+      "exit_code": 0,
+      "status": "VALID"
+    },
+    "g0": {
+      "command": "specforge readiness evaluate --gate G0 --profile .specforge/readiness-profile.json --discovery .specforge/discovery.json --manifest .specforge/manifest.json --json",
+      "exit_code": 0,
+      "status": "READY",
+      "failed_checks": [],
+      "authorization_granted": false
+    },
+    "g1": {
+      "command": "specforge readiness evaluate --gate G1 --profile .specforge/readiness-profile.json --discovery .specforge/discovery.json --manifest .specforge/manifest.json --json",
+      "exit_code": 0,
+      "status": "READY",
+      "failed_checks": [],
+      "authorization_granted": false
+    },
+    "sprint_plan": {
+      "command": "specforge sprint validate --input .specforge/sprint-000.json --json",
+      "exit_code": 0,
+      "status": "VALID"
+    },
+    "acceptance_record": {
+      "command": "specforge record save --kind acceptance --input .specforge/records/acceptance/acceptance-r2.json --json",
+      "exit_code": 0,
+      "status": "PREVIEW_VALID"
+    }
+  }
+}

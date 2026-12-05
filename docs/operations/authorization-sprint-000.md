@@ -2,6 +2,8 @@
 
 **Fuente:** brief adjunto por el Product Owner en esta conversación, recibido el 2026-12-04.
 
+**Nota histórica:** este alcance fue reemplazado por [la autorización de reconciliación](authorization-architecture-reconciliation.md), que resuelve la visibilidad y autoriza condicionalmente la publicación de S000 y la ejecución acotada de S001.
+
 ## Alcance autorizado
 
 - Inicializar el repositorio local PipelineForge.

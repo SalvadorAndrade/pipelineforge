@@ -1,0 +1,227 @@
+{
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "record_revision": 2,
+  "requirements": [
+    {
+      "constraints": [
+        "Never execute or modify the analyzed repository",
+        "GitHub Actions is the only native provider in v0.1.0"
+      ],
+      "decision_refs": [
+        "DC-001"
+      ],
+      "description": "Discover local repositories and statically audit GitHub Actions without executing target code; report evidence and limitations.",
+      "id": "REQ-PF-001",
+      "origin": {
+        "kind": "product_owner",
+        "reference": ".specforge/discovery.json"
+      },
+      "priority": "must",
+      "revision": 2,
+      "scope": [
+        "v0.1.0",
+        "Sprint 001"
+      ],
+      "status": "draft"
+    },
+    {
+      "constraints": [
+        "No invented prices or metrics",
+        "USD 0 additional budget"
+      ],
+      "decision_refs": [
+        "DC-002"
+      ],
+      "description": "Compare CI/CD strategies using reproducible actual, estimated, simulated and incremental costs while preserving security, quality and developer-time considerations.",
+      "id": "REQ-PF-002",
+      "origin": {
+        "kind": "product_owner",
+        "reference": ".specforge/discovery.json"
+      },
+      "priority": "must",
+      "revision": 2,
+      "scope": [
+        "v0.1.0",
+        "Sprint 001",
+        "Sprint 002"
+      ],
+      "status": "draft"
+    },
+    {
+      "constraints": [
+        "No CDN or remote service",
+        "No secrets in outputs"
+      ],
+      "decision_refs": [
+        "DC-003"
+      ],
+      "description": "Generate structured JSON and an interactive portable offline HTML dashboard with local budget simulation and sanitized repository-derived content.",
+      "id": "REQ-PF-003",
+      "origin": {
+        "kind": "product_owner",
+        "reference": ".specforge/discovery.json"
+      },
+      "priority": "must",
+      "revision": 2,
+      "scope": [
+        "v0.1.0",
+        "Sprint 001"
+      ],
+      "status": "draft"
+    },
+    {
+      "constraints": [
+        "No implicit permission",
+        "IMPLEMENT creates proposals only in v0.1.0"
+      ],
+      "decision_refs": [
+        "DC-004"
+      ],
+      "description": "Keep analyzed repositories read-only in v0.1.0; generate reviewable proposals/diffs only, never apply changes or alter infrastructure/deployments.",
+      "id": "REQ-PF-004",
+      "origin": {
+        "kind": "policy",
+        "reference": "AGENTS.md"
+      },
+      "priority": "must",
+      "revision": 2,
+      "scope": [
+        "v0.1.0"
+      ],
+      "status": "draft"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "specifications": [
+    {
+      "acceptance_refs": [
+        "CA-001",
+        "CA-002"
+      ],
+      "cases": [
+        "Known workflow finding",
+        "Missing or malformed workflow",
+        "Out-of-root symlink",
+        "No metrics access"
+      ],
+      "expected_behavior": [
+        "Discovery inventories declared signals without executing the inspected project.",
+        "Audit findings have stable IDs, evidence, location, severity, confidence, impact, recommendation, trade-offs and applicable reversal steps.",
+        "Without authorized GitHub metrics, output explicitly reports static-only coverage and unknown historical usage."
+      ],
+      "functional_constraints": [
+        "Support GitHub Actions only in the first native provider implementation."
+      ],
+      "id": "SPEC-PF-001",
+      "nonfunctional_constraints": [
+        "Local-first and deterministic."
+      ],
+      "requirement_refs": [
+        {
+          "id": "REQ-PF-001",
+          "revision": 2
+        }
+      ],
+      "revision": 2,
+      "status": "draft"
+    },
+    {
+      "acceptance_refs": [
+        "CA-003",
+        "CA-004"
+      ],
+      "cases": [
+        "Rate snapshot changes",
+        "Missing run duration",
+        "GitHub included usage unknown",
+        "Self-hosted labor and electricity scenario"
+      ],
+      "expected_behavior": [
+        "A dated price source and declared usage produce repeatable cost calculations.",
+        "Missing price or usage remains unknown or is modeled through explicit low/base/high scenarios.",
+        "Scenario comparisons include developer wait and self-hosted operating costs where input data is available."
+      ],
+      "functional_constraints": [
+        "Do not hardcode a supposedly current rate as timeless."
+      ],
+      "id": "SPEC-PF-002",
+      "nonfunctional_constraints": [
+        "Calculation is deterministic and unit-labeled."
+      ],
+      "requirement_refs": [
+        {
+          "id": "REQ-PF-002",
+          "revision": 2
+        }
+      ],
+      "revision": 2,
+      "status": "draft"
+    },
+    {
+      "acceptance_refs": [
+        "CA-005",
+        "CA-006"
+      ],
+      "cases": [
+        "Offline open",
+        "Malicious markup in repository metadata",
+        "Secret-like value in synthetic fixture",
+        "Simulator inputs change"
+      ],
+      "expected_behavior": [
+        "JSON and offline interactive HTML render from the same report model.",
+        "Simulator inputs recalculate locally.",
+        "Repository-derived text is safely escaped and potential secrets are excluded or redacted."
+      ],
+      "functional_constraints": [
+        "No external assets, CDN, backend, or remote request in the generated dashboard."
+      ],
+      "id": "SPEC-PF-003",
+      "nonfunctional_constraints": [
+        "Responsive, keyboard-accessible and portable offline."
+      ],
+      "requirement_refs": [
+        {
+          "id": "REQ-PF-003",
+          "revision": 2
+        }
+      ],
+      "revision": 2,
+      "status": "draft"
+    },
+    {
+      "acceptance_refs": [
+        "CA-007"
+      ],
+      "cases": [
+        "Read-only audit",
+        "Proposal generation",
+        "No writes to target repository",
+        "Deployment request"
+      ],
+      "expected_behavior": [
+        "Default operations never modify the target repository.",
+        "IMPLEMENT outputs reviewable proposals/diffs/plans only in v0.1.0.",
+        "No operation deploys or changes infrastructure."
+      ],
+      "functional_constraints": [
+        "No apply/write pathway to the target repository in v0.1.0."
+      ],
+      "id": "SPEC-PF-004",
+      "nonfunctional_constraints": [
+        "Record reversibility, evidence and limitations."
+      ],
+      "requirement_refs": [
+        {
+          "id": "REQ-PF-004",
+          "revision": 2
+        }
+      ],
+      "revision": 2,
+      "status": "draft"
+    }
+  ]
+}
