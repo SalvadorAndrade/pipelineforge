@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "project": {"id": "pipelineforge", "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"},
+  "sprint": {"id": "S000", "revision": 1, "title": "Discovery and Architecture"},
+  "scope_revision": "SCOPE-r1",
+  "approval_reference": "docs/operations/authorization-sprint-000.md",
+  "integration_policy": "none",
+  "global_scope_reference": null,
+  "tasks": [
+    {"id": "TASK-S000-DISCOVERY", "revision": 1, "title": "Discover product, risks and current repository state", "effort_weight": 2, "requirement_refs": [{"id": "REQ-PF-001", "revision": 1}, {"id": "REQ-PF-004", "revision": 1}], "specification_refs": [{"id": "SPEC-PF-001", "revision": 1}, {"id": "SPEC-PF-004", "revision": 1}], "acceptance_refs": ["CA-S000-01", "CA-S000-02"], "test_refs": [{"id": "VAL-S000-01", "revision": 1}], "dependencies": [], "assigned_role": "implementer", "assigned_actor": "Codex", "reviewer_actors": ["Product Owner"], "validation_methods": ["documentary", "static", "inspection"], "required_for_closure": true},
+    {"id": "TASK-S000-ARCHITECTURE", "revision": 1, "title": "Prepare architecture, acceptance criteria and sprint plan", "effort_weight": 3, "requirement_refs": [{"id": "REQ-PF-001", "revision": 1}, {"id": "REQ-PF-002", "revision": 1}, {"id": "REQ-PF-003", "revision": 1}, {"id": "REQ-PF-004", "revision": 1}], "specification_refs": [{"id": "SPEC-PF-001", "revision": 1}, {"id": "SPEC-PF-002", "revision": 1}, {"id": "SPEC-PF-003", "revision": 1}, {"id": "SPEC-PF-004", "revision": 1}], "acceptance_refs": ["CA-S000-03", "CA-S000-04"], "test_refs": [{"id": "VAL-S000-02", "revision": 1}], "dependencies": ["TASK-S000-DISCOVERY"], "assigned_role": "architect", "assigned_actor": "Codex", "reviewer_actors": ["Product Owner"], "validation_methods": ["documentary", "static", "inspection"], "required_for_closure": true}
+  ]
+}

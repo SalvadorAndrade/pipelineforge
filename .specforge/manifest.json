@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "specforge": {
+    "version": "0.1.0",
+    "source_commit": "3129e4f6f0ff7c98617d803f8213039d31a9cb95"
+  },
+  "project": {
+    "id": "pipelineforge",
+    "name": "PipelineForge",
+    "slug": "pipelineforge",
+    "type": "automation",
+    "maturity": "mvp",
+    "objective": "Discover, audit, design and optimize CI/CD based on cost, infrastructure, security, quality and performance.",
+    "state": "discovering",
+    "risk_classification": "moderate",
+    "visibility": "public"
+  },
+  "stack": {"status": "proposed", "language": "Python", "framework": "Python standard library CLI; minimal YAML parser to be evaluated"},
+  "deployment": {"status": "undecided"},
+  "starter": {"status": "undecided"},
+  "agents": {
+    "implementer": {"role": "implementer", "provider": "codex"},
+    "architect": {"role": "architect", "provider": "chatgpt"},
+    "reviewer": {"role": "reviewer", "provider": "chatgpt"}
+  },
+  "budgets": {"cicd": {"additional_monthly_usd": 0}, "ai": {"additional_monthly_usd": 0}},
+  "context": {"source": "git", "remote_optional": true},
+  "skills": [],
+  "mcp": [],
+  "readiness_profile": "pipelineforge-sprint-000-v1",
+  "documentation": {
+    "product": "docs/planning/sprint-000.md",
+    "architecture": "docs/architecture/overview.md",
+    "acceptance": "docs/planning/sprint-000.md",
+    "operations": "docs/operations/checkpoint.md"
+  }
+}
