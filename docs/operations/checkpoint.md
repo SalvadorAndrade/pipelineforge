@@ -4,10 +4,10 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Identity and Git
 
-- Checkpoint: `chk-525bc00672f8` (schema 1.0).
-- Created (UTC): `2026-12-06T04:35:02Z`.
+- Checkpoint: `chk-24297c33696b` (schema 1.0).
+- Created (UTC): `2026-12-06T04:39:06Z`.
 - Project: `pipelineforge`; repository: `https://github.com/SalvadorAndrade/pipelineforge.git`.
-- Branch: `feature/sprint-001-functional-mvp`; context commit: `150298c9e58513d039216ad0cff4cf941018fefe`.
+- Branch: `feature/sprint-001-functional-mvp`; context commit: `487abed7ad984cff233552c2fcc0d254643a001f`.
 - Working tree at capture: `clean`.
 - Commit containing this checkpoint is derived from Git after the artifact is committed; it is not embedded here.
 - Persistence: `local`; local revision `1`.
@@ -36,6 +36,8 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 - [passed/command] Suite existente 10/10 y py_compile reportados previamente; tras actualizar la tabla, instalación temporal Python 3.12 y comandos instalados analyze/verify/propose pasaron sin modificar fixture. (`docs/operations/sprint-001-validation.json`)
 - [passed/command] Escenario focalizado 12 minutos/job-run equivalente; rates recalculados para Ubuntu slim/x64/ARM, Windows x64/ARM y macOS; cuota privada desconocida queda null; Actions y métricas reales no ejecutados. (`docs/operations/sprint-001-validation.json`)
 - [pending/artifact] SpecForge G3 aplica al cierre; dos EVD son válidos, pero reviews independientes y lifecycle aceptado/cerrado siguen pendientes. (`docs/operations/sprint-000-g3-reconciliation.md`)
+- [passed/command] Publicación completada: origin/feature/sprint-001-functional-mvp apunta a 487abed7ad984cff233552c2fcc0d254643a001f; Draft PR #1 abierto contra main; repositorio tiene cero workflows y cero Actions runs.
+- [pending/command] G3 reevaluado con bundle canónico y overlay de handoff final; traceability y contexto READY; reviews independientes y lifecycle siguen pendientes. (`docs/operations/sprint-000-g3-preclose-bundle.json`)
 
 ## Changes and unpersisted information
 

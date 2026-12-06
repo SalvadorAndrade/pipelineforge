@@ -1,0 +1,88 @@
+{
+  "allowed_operations": [],
+  "authorized_scope": [
+    "Reconciliar los registros S000 y determinar G3 usando SpecForge Core v0.1.0 sin alterar el framework.",
+    "Preservar y completar el MVP S001 dentro del alcance aprobado.",
+    "Publicar únicamente feature/sprint-001-functional-mvp y crear Draft PR contra main; no merge ni S002."
+  ],
+  "blockers": [
+    "S000 G3 pre_close/final_close sigue BLOCKED mientras falten decisiones de revisión independiente y estados canónicos requeridos.",
+    "Para cierre S000 se requiere declaración real sprint.close y final_close G3 READY."
+  ],
+  "completed": [
+    "Recuperado SpecForge Core v0.1.0/CACCP; git fetch completado. Rama feature/sprint-001-functional-mvp; main sin avance; HEAD local contiene el commit de revisión final.",
+    "G3 aplica a pre_close/final_close de cierre, no al Draft PR. Dos EVD canónicas S000 validan y cubren cuatro criterios; falta review independiente y lifecycle accepted. Ninguna aprobación ni transición fue inventada.",
+    "Suite existente 10/10 y py_compile habían pasado tras los cambios de generador; instalación temporal después del cambio de tabla de precios confirma analyze/verify/propose y datos de ubuntu-slim; fixture intacto.",
+    "Revisada exactitud de costos para Linux slim/x64/ARM, Windows x64/ARM y macOS, desconocidos de cuota y self-hosted; no se consultaron métricas reales ni se ejecutaron workflows.",
+    "Las propuestas usan SHA inmutables oficiales verificados y ejemplos/propuesta parsean como YAML; no se ejecutó GitHub Actions.",
+    "Skill es una interfaz portable sobre el único núcleo CLI; Codex CLI y Claude Code están presentes pero discovery/instalación empíricos no fueron comprobados.",
+    "La preparación de portafolio está reservada a S002 según plan y no se editó; se entrega una secuencia propuesta sin iniciar ese sprint.",
+    "Publicada exclusivamente la rama feature/sprint-001-functional-mvp en el remoto y actualizado el Draft PR #1 contra main; revisión independiente aún pendiente.",
+    "Verificados destino público SalvadorAndrade/pipelineforge, permisos GitHub ADMIN, cero workflows y cero ejecuciones Actions; no hubo merge, release ni cambio de visibilidad."
+  ],
+  "constraints": [
+    "Presupuesto adicional USD 0.",
+    "No ejecutar GitHub Actions ni solicitar métricas autenticadas.",
+    "No merge, no S002, no despliegues ni cambios de infraestructura.",
+    "No cambiar visibilidad del repositorio.",
+    "No fabricar evidencia, aprobaciones, identidades o permisos."
+  ],
+  "created_at": "2026-12-06T04:39:11Z",
+  "evidence": [
+    {
+      "reference": "docs/operations/sprint-000-g3-reconciliation.md",
+      "summary": "Semántica G3 en SpecForge v0.1.0, evidencia válida, resultado bloqueado y solicitud humana exacta."
+    },
+    {
+      "reference": "docs/operations/sprint-000-g3-preclose-bundle.json",
+      "summary": "Bundle canónico y referencias de evidencia vigentes para reevaluación."
+    },
+    {
+      "reference": "docs/operations/sprint-001-validation.json",
+      "summary": "Validaciones focalizadas y límites conocidos del MVP."
+    },
+    {
+      "reference": "docs/research/benchmark-and-pricing.md",
+      "summary": "Fuentes oficiales de tarifas y políticas; tasas no equivalen a facturación real."
+    },
+    {
+      "reference": "https://github.com/SalvadorAndrade/pipelineforge/pull/1",
+      "summary": "Draft PR #1 actualizado con el MVP S001; permanece abierto en Draft y sin revisión/comentarios al corte."
+    }
+  ],
+  "expires_at": null,
+  "git": {
+    "branch": "feature/sprint-001-functional-mvp",
+    "context_commit": "487abed7ad984cff233552c2fcc0d254643a001f"
+  },
+  "handoff_id": "hof-d0ff71d74a17",
+  "integrity": {
+    "algorithm": "sha256",
+    "digest": "fa01300539e46b78343373633e7abd66abcc71a6a1aee88b006cbb865301eba4"
+  },
+  "next_action": "Product Owner: revisar independientemente el bundle S000 y el Draft PR #1. Persistir REV/transiciones auténticas y reevaluar G3 antes de cerrar S000.",
+  "pending": [
+    "Product Owner debe revisar EVD-S000-DISCOVERY-r1 y EVD-S000-ARCHITECTURE-r2 y decidir individualmente CA-S000-01..04; registrar REV auténticas con actor Product Owner y role reviewer/architect.",
+    "Registrar lifecycle/transiciones canónicas y aportar aprobación sprint.close; reevaluar G3 final_close antes de cierre S000.",
+    "Portafolio documentado solo como plan futuro; requiere autorización separada de S002.",
+    "Product Owner debe revisar el Draft PR #1; no merge ni release están autorizados en esta preparación."
+  ],
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "recipient": {
+    "logical_id": "Product-Owner",
+    "role": "product_owner"
+  },
+  "schema_version": "1.1",
+  "sender": {
+    "logical_id": "Codex-PipelineForge-S001",
+    "role": "implementer"
+  },
+  "source_checkpoint": {
+    "checkpoint_id": "chk-24297c33696b",
+    "sha256": "3d367ddb620f852708c360fd1c2b3cfc4a7aa884cb79d249b139ccd3ac311b4a"
+  },
+  "task": "Finalizar validaciones autorizadas del MVP S001, documentar bloqueos canónicos S000 y actualizar Draft PR #1 sin merge/release/S002."
+}
