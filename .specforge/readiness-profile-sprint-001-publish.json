@@ -1,13 +1,17 @@
 {
   "schema_version": "1.0.0",
-  "profile_id": "pipelineforge-s001-publish-v1",
+  "profile_id": "pipelineforge-sprint-000-v1",
   "project_type": "automation",
   "maturity": "mvp",
   "risk_classification": "moderate",
   "activity": "publish",
   "minimum_python": "3.12",
   "required_discovery_fields": [
-    "project.id", "project.type", "project.risk_classification", "project.visibility", "success_criteria"
+    "project.id",
+    "project.type",
+    "project.risk_classification",
+    "project.visibility",
+    "success_criteria"
   ],
   "require_stack": false,
   "require_deployment": false,
@@ -16,5 +20,13 @@
   "require_evidence": true,
   "authorization_reference": ".specforge/records/approvals/publish-s001.json",
   "operation_destination": "https://github.com/SalvadorAndrade/pipelineforge",
-  "required_acceptance_refs": ["CA-001", "CA-002", "CA-003", "CA-004", "CA-005", "CA-006", "CA-007"]
+  "required_acceptance_refs": [
+    "CA-001",
+    "CA-002",
+    "CA-003",
+    "CA-004",
+    "CA-005",
+    "CA-006",
+    "CA-007"
+  ]
 }
