@@ -1,0 +1,73 @@
+{
+  "allowed_operations": [],
+  "authorized_scope": [
+    "Reconciliar los registros S000 y determinar G3 usando SpecForge Core v0.1.0 sin alterar el framework.",
+    "Preservar y completar el MVP S001 dentro del alcance aprobado.",
+    "Publicar únicamente feature/sprint-001-functional-mvp y crear Draft PR contra main; no merge ni S002."
+  ],
+  "blockers": [
+    "Cierre S000 requiere evidencia verificable de ejecución y aceptación independiente; faltan las transiciones permitidas por el protocolo.",
+    "SpecForge mantiene la autenticidad/permisos externos de publication en NEEDS_REVIEW hasta verificación humana/plataforma."
+  ],
+  "completed": [
+    "Inspeccionados código, documentación, schemas y pruebas del tag SpecForge Core v0.1.0; G3 aplica a cierre y no es requisito para abrir Draft PR.",
+    "Reconciliados spec/plan/acceptance con registros oficiales; mantenidas como pendientes las evidencias/revisión/transiciones que no existen.",
+    "MVP S001 validado y preservado en rama feature/sprint-001-functional-mvp; actual commit 10c1270f7934b7e5fcb86e35112f30b67ae2fa9d."
+  ],
+  "constraints": [
+    "Presupuesto adicional USD 0.",
+    "No ejecutar GitHub Actions ni solicitar métricas autenticadas.",
+    "No merge, no S002, no despliegues ni cambios de infraestructura.",
+    "No cambiar visibilidad del repositorio.",
+    "No fabricar evidencia, aprobaciones, identidades o permisos."
+  ],
+  "created_at": "2026-12-06T03:12:20Z",
+  "evidence": [
+    {
+      "reference": "docs/operations/sprint-000-g3-reconciliation.md",
+      "summary": "Fundamento técnico y límites de G3, resultados preliminares y bloqueos auténticos."
+    },
+    {
+      "reference": "docs/operations/sprint-001-validation.json",
+      "summary": "10 pruebas unitarias y verificaciones locales documentadas."
+    },
+    {
+      "reference": "docs/operations/sprint-001-publish-authorization.md",
+      "summary": "Alcance declarado por el Product Owner para push y Draft PR."
+    }
+  ],
+  "expires_at": null,
+  "git": {
+    "branch": "feature/sprint-001-functional-mvp",
+    "context_commit": "10c1270f7934b7e5fcb86e35112f30b67ae2fa9d"
+  },
+  "handoff_id": "hof-0386f7d34446",
+  "integrity": {
+    "algorithm": "sha256",
+    "digest": "22628ff4c15ebd63ab5a981f40613eac6c7e8d52b745f2130aab6f52ead9e0cb"
+  },
+  "next_action": "Completar evaluación local de readiness, publicar la rama autorizada y crear Draft PR para revisión independiente si los controles son válidos.",
+  "pending": [
+    "G3 pre_close y final_close evaluados: faltan evidencias reales, revisión independiente y transiciones canónicas para cerrar S000.",
+    "Completar G2 publish con contexto CACCP vigente; la autorización y permisos externos se contrastan en GitHub.",
+    "Publicar solo la rama S001 y abrir Draft PR contra main si la base y los controles continúan válidos; no merge ni S002."
+  ],
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "recipient": {
+    "logical_id": "Product-Owner",
+    "role": "product_owner"
+  },
+  "schema_version": "1.1",
+  "sender": {
+    "logical_id": "Codex-PipelineForge-S001",
+    "role": "implementer"
+  },
+  "source_checkpoint": {
+    "checkpoint_id": "chk-0aa3975923b9",
+    "sha256": "e101b8236835757264caf78b34206afc530bb5015633397f42dc357a554994bb"
+  },
+  "task": "Continuar desde el MVP S001 y la reconciliación de gates S000 mediante CACCP."
+}
