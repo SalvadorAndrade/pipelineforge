@@ -1,5 +1,6 @@
-# PROPOSAL ONLY — replace action SHA/version/command placeholders before use.
-name: CI proposal
+# Propuesta CI para PipelineForge; no ejecutada.
+# SHAs verificados contra releases oficiales el 2026-12-05; revisar mantenimiento antes de usar.
+name: PipelineForge CI
 on:
   pull_request:
   push:
@@ -14,12 +15,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@REPLACE_WITH_REVIEWED_FULL_SHA
-      - name: Set up toolchain
-        uses: actions/setup-python@REPLACE_WITH_REVIEWED_FULL_SHA
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
-          python-version: REPLACE_WITH_REVIEWED_VERSION
-      - name: Install dependencies
-        run: REPLACE_WITH_REVIEWED_INSTALL_COMMAND
+          python-version: '3.11'
+      - name: Install package
+        run: python -m pip install .
       - name: Run tests
-        run: REPLACE_WITH_REVIEWED_TEST_COMMAND
+        run: python -m unittest discover -s tests -v

@@ -2,20 +2,25 @@
 
 from __future__ import annotations
 
+# Exact commits behind official release tags checked on 2026-12-05.
+CHECKOUT_SHA = "3d3c42e5aac5ba805825da76410c181273ba90b1"  # actions/checkout v7.0.1
+SETUP_PYTHON_SHA = "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0"  # actions/setup-python v7.1.0
+SETUP_NODE_SHA = "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce"  # actions/setup-node v7.2.0
+
 def workflow_proposal(stacks: list[str], has_tests: bool) -> str:
     if "python" in stacks:
-        setup = ["uses: actions/setup-python@REPLACE_WITH_REVIEWED_FULL_SHA", "with:", "  python-version: REPLACE_WITH_REVIEWED_VERSION"]
+        setup = [f"uses: actions/setup-python@{SETUP_PYTHON_SHA}", "with:", "  python-version: REPLACE_WITH_REVIEWED_VERSION"]
     elif "node" in stacks:
-        setup = ["uses: actions/setup-node@REPLACE_WITH_REVIEWED_FULL_SHA", "with:", "  node-version: REPLACE_WITH_REVIEWED_VERSION"]
+        setup = [f"uses: actions/setup-node@{SETUP_NODE_SHA}", "with:", "  node-version: REPLACE_WITH_REVIEWED_VERSION"]
     else:
         setup = ["# Add the reviewed setup action and toolchain version for this repository."]
     lines = [
-        "# PROPOSAL ONLY — replace action SHA/version/command placeholders before use.",
+        "# PROPOSAL ONLY — official action SHAs checked 2026-12-05; verify runtime and commands before use.",
         "name: CI proposal", "on:", "  pull_request:", "  push:", "    branches: [main]",
         "permissions:", "  contents: read", "concurrency:",
         "  group: ci-${{ github.workflow }}-${{ github.ref }}", "  cancel-in-progress: true",
         "jobs:", "  test:", "    runs-on: ubuntu-latest", "    timeout-minutes: 15", "    steps:",
-        "      - uses: actions/checkout@REPLACE_WITH_REVIEWED_FULL_SHA", "      - name: Set up toolchain",
+        f"      - uses: actions/checkout@{CHECKOUT_SHA}", "      - name: Set up toolchain",
     ]
     lines.extend([f"        {line}" if not line.startswith("  ") else f"          {line.strip()}" for line in setup])
     lines.extend(["      - name: Install dependencies", "        run: REPLACE_WITH_REVIEWED_INSTALL_COMMAND"])

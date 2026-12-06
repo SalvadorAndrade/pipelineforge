@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "project": "pipelineforge",
   "sprint": "S000",
-  "recorded_at_utc": "2026-12-06T02:59:00Z",
+  "recorded_at_utc": "2026-12-06T04:26:11Z",
   "specforge_version": "0.1.0",
   "checks": {
     "discovery": {
@@ -62,25 +62,65 @@
       }
     ],
     "g3_pre_close": {
-      "command": "specforge readiness evaluate --gate G3 --input docs/operations/sprint-000-g3-preclose-bundle.json --stage pre_close --json",
+      "command": "specforge readiness evaluate --gate G3 --input <canonical S000 bundle + current handoff overlay> --stage pre_close --json",
       "status": "BLOCKED",
-      "traceability_status": "NEEDS_REVIEW",
+      "traceability_status": "READY",
       "failed_checks": [
         "G3-INDEPENDENT-ACCEPTANCE",
-        "G3-SPRINT-STATE",
-        "G3-CONTEXT-CONTINUITY"
+        "G3-SPRINT-STATE"
       ],
-      "context_status": "STALE",
+      "context_status": "READY",
+      "handoff_status": "NOT_APPLICABLE",
       "close_authorized": false,
       "merge_authorized": false,
       "bundle": "docs/operations/sprint-000-g3-preclose-bundle.json",
-      "note": "Historical pre-checkpoint evaluation of canonical S000 plan r3/specifications r4; G3 was BLOCKED with trace NEEDS_REVIEW, missing EVD/REV and proposed lifecycle state. Context was STALE while the feature branch was dirty. Re-run both stages after current CACCP refresh.",
-      "evaluated_with_catalog_revision": 7
+      "evaluated_at": "2026-12-06T04:18:37Z",
+      "evaluated_context_commit": "72e4da353265365e4f04b15852a0e4c37fd9fa5d",
+      "evidence_records": [
+        "EVD-S000-DISCOVERY-r1",
+        "EVD-S000-ARCHITECTURE-r2"
+      ],
+      "note": "Both EVD records are VALID; closure remains blocked only by missing independent review acceptance and required sprint/task states. No review or transition was fabricated."
     },
     "specification_validation": {
       "command": "specforge spec validate with current specifications-r4 and acceptance-catalog revision 8",
       "status": "NEEDS_REVIEW",
       "note": "Reference hashes for modified working-tree artifacts are rechecked after commit."
+    },
+    "current_specforge_revalidation": {
+      "status": "READY",
+      "report": "docs/operations/sprint-000-current-validation.json",
+      "summary": {
+        "discovery": "COMPLETE",
+        "manifest": "VALID",
+        "g0": "READY",
+        "g1": "READY",
+        "sprint_plan": "VALID",
+        "specification_validation": "READY",
+        "restore": "READY",
+        "context_audit": "READY"
+      }
+    },
+    "g3_final_close": {
+      "command": "specforge readiness evaluate --gate G3 --input <canonical S000 bundle + current handoff overlay> --stage final_close --json",
+      "status": "BLOCKED",
+      "traceability_status": "READY",
+      "failed_checks": [
+        "G3-INDEPENDENT-ACCEPTANCE",
+        "G3-SPRINT-STATE"
+      ],
+      "context_status": "READY",
+      "handoff_status": "PASS",
+      "close_authorized": false,
+      "merge_authorized": false,
+      "bundle": "docs/operations/sprint-000-g3-preclose-bundle.json",
+      "evaluated_at": "2026-12-06T04:18:42Z",
+      "evaluated_context_commit": "72e4da353265365e4f04b15852a0e4c37fd9fa5d",
+      "evidence_records": [
+        "EVD-S000-DISCOVERY-r1",
+        "EVD-S000-ARCHITECTURE-r2"
+      ],
+      "note": "Both EVD records are VALID; closure remains blocked only by missing independent review acceptance and required sprint/task states. No review or transition was fabricated."
     }
   }
 }
