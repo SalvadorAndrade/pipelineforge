@@ -1,0 +1,200 @@
+{
+  "acceptance_refs": [],
+  "authorized_scope": [
+    "Reconciliar los registros S000 y determinar G3 usando SpecForge Core v0.1.0 sin alterar el framework.",
+    "Preservar y completar el MVP S001 dentro del alcance aprobado.",
+    "Publicar únicamente feature/sprint-001-functional-mvp y crear Draft PR contra main; no merge ni S002."
+  ],
+  "blockers": [
+    {
+      "id": "S000-G3-EVIDENCE",
+      "owner": "Product Owner / implementer",
+      "recovery": "Producir evidencia y revisión reales, registrar transiciones válidas y reevaluar G3.",
+      "summary": "G3 pre_close/final_close siguen bloqueados por evidencia de ejecución, revisión independiente y transiciones de sprint ausentes; no se fabricaron."
+    }
+  ],
+  "changes": [
+    {
+      "path": ".specforge/records",
+      "summary": "Registros canónicos append-only para reconciliar aceptación, pruebas, especificaciones y plan S000."
+    },
+    {
+      "path": "src/pipelineforge",
+      "summary": "CLI y núcleo Python de análisis local, auditoría, costos, diseño, reportes y seguridad."
+    },
+    {
+      "path": "examples",
+      "summary": "Fixture sintético, reporte JSON, dashboard HTML y propuesta YAML."
+    },
+    {
+      "path": "skills/pipelineforge/SKILL.md",
+      "summary": "Interfaz de instrucciones que reutiliza el núcleo único del MVP."
+    },
+    {
+      "path": "docs/operations",
+      "summary": "Reconciliación G3, evidencia de validación y alcance de publicación."
+    }
+  ],
+  "checkpoint_id": "chk-e36feba8e8a7",
+  "constraints": [
+    "Presupuesto adicional USD 0.",
+    "No ejecutar GitHub Actions ni solicitar métricas autenticadas.",
+    "No merge, no S002, no despliegues ni cambios de infraestructura.",
+    "No cambiar visibilidad del repositorio.",
+    "No modificar cambios locales fuera del alcance autorizado."
+  ],
+  "created_at": "2026-12-06T03:06:47Z",
+  "decision_refs": [
+    "DC-001",
+    "DC-002",
+    "DC-003",
+    "DC-004"
+  ],
+  "evidence": [
+    {
+      "kind": "command",
+      "path": "docs/operations/sprint-000-g3-reconciliation.md",
+      "result": "passed",
+      "summary": "Inspección directa de fuente, docs, schema y pruebas de SpecForge v0.1.0; evaluación G3 distingue cierre de PR."
+    },
+    {
+      "kind": "command",
+      "path": "docs/operations/sprint-001-validation.json",
+      "result": "passed",
+      "summary": "10 pruebas locales y validaciones CLI/compilación/dashboard previas registradas; no se repitieron sin motivo."
+    },
+    {
+      "kind": "command",
+      "path": "docs/operations/sprint-000-readiness.json",
+      "result": "pending",
+      "summary": "La última evaluación G3 antes del checkpoint mostró bloqueos reales por evidencia, revisión y transiciones canónicas."
+    },
+    {
+      "kind": "review",
+      "path": "docs/operations/sprint-001-publish-authorization.md",
+      "result": "passed",
+      "summary": "El usuario autorizó explícitamente push de la rama S001 y creación de Draft PR sujeto a controles."
+    }
+  ],
+  "git": {
+    "branch": "feature/sprint-001-functional-mvp",
+    "context_commit": "0e6b2d0bbc87547c678b13387c3dda1b09f40bf9",
+    "detached": false,
+    "unpersisted_paths": [],
+    "working_tree": "clean"
+  },
+  "next_action": "Verificar readiness de publicación, publicar únicamente la rama S001 y abrir un Draft PR si los controles y la rama base son válidos.",
+  "non_persisted_information": [],
+  "objective": "Persistir la reconciliación canónica de G3 y entregar el MVP S001 para revisión independiente mediante Draft PR.",
+  "pending": [
+    {
+      "owner": "Product Owner",
+      "phase": "S000 review",
+      "summary": "Revisión independiente y evidencia canónica de aceptación/cierre S000."
+    },
+    {
+      "owner": "Product Owner",
+      "phase": "S001 review",
+      "summary": "Revisar MVP en Draft PR; no se autoriza merge."
+    }
+  ],
+  "persistence": {
+    "revision": 1,
+    "state": "local"
+  },
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "references": [
+    {
+      "path": "docs/architecture/overview.md",
+      "purpose": "arquitectura MVP",
+      "sha256": "1e83b520b6f70c359e3808b16c2ae4357fc04123bc78322f8c0950fbf2adc77d"
+    },
+    {
+      "path": "docs/planning/sprint-000.md",
+      "purpose": "alcance y gates S000",
+      "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+    },
+    {
+      "path": "docs/operations/sprint-000-acceptance.md",
+      "purpose": "estado de aceptación administrativa S000",
+      "sha256": "b3ade8bff48fba190a509d7acf2939323bcd9e46ec84697e5853dd02fb6178ed"
+    },
+    {
+      "path": "docs/operations/sprint-000-g3-reconciliation.md",
+      "purpose": "aplicabilidad, resultados y bloqueos G3",
+      "sha256": "fde36f9d8f9451d8c0eda8d610d2d51cd35d3d2df0674afc095207b8aa667114"
+    },
+    {
+      "path": "docs/operations/sprint-000-g3-preclose-bundle.json",
+      "purpose": "bundle canónico para evaluación G3",
+      "sha256": "78ef46c4a703a01b36711c3685b6373b68db2f3393e3963d34a3b1d3e5511b31"
+    },
+    {
+      "path": "docs/operations/sprint-000-readiness.json",
+      "purpose": "resultados históricos de readiness S000",
+      "sha256": "2b5caecafbe8c4d147690e53763cc009731e1ce2bfde32216caa84de5eb2ac33"
+    },
+    {
+      "path": "docs/operations/sprint-001-validation.md",
+      "purpose": "alcance y validaciones funcionales S001",
+      "sha256": "638b9541fa6f00b2efb4fecaa3161b31bb7c392d313e25aaa55b8c57787fb55b"
+    },
+    {
+      "path": "docs/operations/sprint-001-validation.json",
+      "purpose": "resumen estructurado de validaciones S001",
+      "sha256": "ecb68bfdbe804701c2acb6d3be2f233a827985541e1e763215214d076e97eac0"
+    },
+    {
+      "path": "docs/operations/sprint-001-publish-authorization.md",
+      "purpose": "autorización declarada de push y Draft PR",
+      "sha256": "968749bc86d51fbf2fdbb477c016295393321e09f137029f0fdbc06fcaad5581"
+    },
+    {
+      "path": ".specforge/manifest.json",
+      "purpose": "manifest del proyecto",
+      "sha256": "3841eac06d70466145cfd40df88fbba73548782c8e4aec7503c23b80df32396b"
+    },
+    {
+      "path": ".specforge/discovery.json",
+      "purpose": "discovery canónico",
+      "sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d"
+    },
+    {
+      "path": ".specforge/specifications.json",
+      "purpose": "puntero a requisitos y especificaciones actuales",
+      "sha256": "464e9c83882954c669f87abcc35fcba182db66425b85e96d7790c068c56297ad"
+    },
+    {
+      "path": ".specforge/sprint-000.json",
+      "purpose": "plan S000 actual",
+      "sha256": "7ba1639cb118decefc2af0987b7d5c310338b4cec4c3d7386dc553ed3c4c35b7"
+    },
+    {
+      "path": ".specforge/sprint-001.json",
+      "purpose": "plan autorizado S001",
+      "sha256": "ca5692fda156e1f2874a391caf9115e49441c54bc0cde87e4a54a00ec9f7ae21"
+    },
+    {
+      "path": ".specforge/acceptance-catalog.json",
+      "purpose": "catálogo vigente de aceptación",
+      "sha256": "4c5b751e1f360a3cac70ed6fe655febff1331f7c8370a062ba49d14577c886ce"
+    },
+    {
+      "path": ".specforge/readiness-profile-sprint-001-publish.json",
+      "purpose": "perfil G2 para publicación S001",
+      "sha256": "fbd321ae1ad9bab01b1b1fa3b6a4b5954a83d0fbbe6201e6365aa759dfd3a091"
+    }
+  ],
+  "schema_version": "1.0",
+  "session": {
+    "actor_role": "implementer",
+    "session_id": "pipelineforge-s001-g3-publication"
+  },
+  "sprint": {
+    "id": "S001",
+    "task_id": null
+  }
+}
