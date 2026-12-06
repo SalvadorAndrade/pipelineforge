@@ -4,10 +4,10 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Identity and Git
 
-- Checkpoint: `chk-e36feba8e8a7` (schema 1.0).
-- Created (UTC): `2026-12-06T03:06:47Z`.
+- Checkpoint: `chk-b1ff78a7e361` (schema 1.0).
+- Created (UTC): `2026-12-06T03:08:04Z`.
 - Project: `pipelineforge`; repository: `https://github.com/SalvadorAndrade/pipelineforge.git`.
-- Branch: `feature/sprint-001-functional-mvp`; context commit: `0e6b2d0bbc87547c678b13387c3dda1b09f40bf9`.
+- Branch: `feature/sprint-001-functional-mvp`; context commit: `29884c19a745328d27103f7ab4ba9d947fa7df0d`.
 - Working tree at capture: `clean`.
 - Commit containing this checkpoint is derived from Git after the artifact is committed; it is not embedded here.
 - Persistence: `local`; local revision `1`.
@@ -43,7 +43,8 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Blockers and pending work
 
-- S000-G3-EVIDENCE — G3 pre_close/final_close siguen bloqueados por evidencia de ejecución, revisión independiente y transiciones de sprint ausentes; no se fabricaron. (owner: Product Owner / implementer; recovery: Producir evidencia y revisión reales, registrar transiciones válidas y reevaluar G3.)
+- No active implementation blockers recorded.
+- G3 pre_close/final_close requieren evidencia real de ejecución, revisión independiente y transiciones canónicas antes de cerrar S000. (owner: Product Owner / implementer; phase: S000 close)
 - Revisión independiente y evidencia canónica de aceptación/cierre S000. (owner: Product Owner; phase: S000 review)
 - Revisar MVP en Draft PR; no se autoriza merge. (owner: Product Owner; phase: S001 review)
 
