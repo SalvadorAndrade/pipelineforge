@@ -4,10 +4,10 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Identity and Git
 
-- Checkpoint: `chk-5ced1ce7d8ba` (schema 1.0).
-- Created (UTC): `2026-12-06T04:31:41Z`.
+- Checkpoint: `chk-525bc00672f8` (schema 1.0).
+- Created (UTC): `2026-12-06T04:35:02Z`.
 - Project: `pipelineforge`; repository: `https://github.com/SalvadorAndrade/pipelineforge.git`.
-- Branch: `feature/sprint-001-functional-mvp`; context commit: `0aa9e8f975ff96ac5125399911ea22141ad4e744`.
+- Branch: `feature/sprint-001-functional-mvp`; context commit: `150298c9e58513d039216ad0cff4cf941018fefe`.
 - Working tree at capture: `clean`.
 - Commit containing this checkpoint is derived from Git after the artifact is committed; it is not embedded here.
 - Persistence: `local`; local revision `1`.
