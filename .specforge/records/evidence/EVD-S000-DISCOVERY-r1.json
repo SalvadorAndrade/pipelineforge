@@ -1,0 +1,85 @@
+{
+  "actor": {
+    "identity": "Codex",
+    "role": "implementer"
+  },
+  "artifacts": [
+    {
+      "path": ".specforge/discovery.json",
+      "purpose": "Canonical Discovery record",
+      "sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d",
+      "source_commit": "305b9091526e8aee484c18add4b4a2ac07eb95f7"
+    },
+    {
+      "path": "docs/planning/sprint-000.md",
+      "purpose": "S000 context and constraints",
+      "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+      "source_commit": "305b9091526e8aee484c18add4b4a2ac07eb95f7"
+    },
+    {
+      "path": "docs/operations/sprint-000-current-validation.json",
+      "purpose": "Current SpecForge discovery, manifest, G0/G1 and schema evaluation output",
+      "sha256": "ae431f401a7f4a0931dbf612fd39eb93feba8c49f31abfe7cc676d73d9010f9b",
+      "source_commit": "305b9091526e8aee484c18add4b4a2ac07eb95f7"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "CA-S000-01",
+      "namespace": "sprint:S000",
+      "revision": 6
+    },
+    {
+      "id": "CA-S000-02",
+      "namespace": "sprint:S000",
+      "revision": 6
+    }
+  ],
+  "evidence_class": "execution_recorded",
+  "id": "EVD-S000-DISCOVERY",
+  "limitations": [
+    "Evidence is implementer-recorded. Artifact bytes and command outputs are Git-bound; this does not represent independent acceptance, human identity authentication, or sprint lifecycle transition."
+  ],
+  "outcome": "passed",
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "recorded_at": "2026-12-06T04:15:07Z",
+  "requirement_refs": [
+    {
+      "id": "REQ-PF-005",
+      "revision": 1
+    },
+    {
+      "id": "REQ-PF-006",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0.0",
+  "source_commit": "305b9091526e8aee484c18add4b4a2ac07eb95f7",
+  "specification_refs": [
+    {
+      "id": "SPEC-PF-005",
+      "revision": 2
+    },
+    {
+      "id": "SPEC-PF-006",
+      "revision": 2
+    }
+  ],
+  "task_ref": {
+    "id": "TASK-S000-DISCOVERY",
+    "revision": 3
+  },
+  "test_refs": [
+    {
+      "id": "TEST-S000-01",
+      "revision": 1
+    }
+  ],
+  "tool": "SpecForge Core",
+  "tool_version": "0.1.0",
+  "validation_method": "documentary"
+}
