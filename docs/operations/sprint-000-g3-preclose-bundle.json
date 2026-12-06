@@ -436,7 +436,7 @@
     ]
   },
   "acceptance_catalog": {
-    "catalog_revision": 10,
+    "catalog_revision": 11,
     "criteria": [
       {
         "applicability": "applicable",
@@ -617,7 +617,7 @@
           },
           {
             "path": "docs/operations/sprint-000-readiness.json",
-            "sha256": "2b5caecafbe8c4d147690e53763cc009731e1ce2bfde32216caa84de5eb2ac33"
+            "sha256": "b42ab25882a9e7eaeb752f2b7a892b8c18c638a9cee5822cc49a0dd963d47aec"
           },
           {
             "path": ".specforge/discovery.json",
@@ -641,7 +641,7 @@
           },
           {
             "path": "docs/operations/sprint-000-g3-reconciliation.md",
-            "sha256": "fde36f9d8f9451d8c0eda8d610d2d51cd35d3d2df0674afc095207b8aa667114"
+            "sha256": "09e465a3f0fc4acd5ceccf9a80a8076121a9057703468c74252adf954ff2b416"
           }
         ],
         "id": "CA-S000-01",
@@ -683,7 +683,7 @@
           },
           {
             "path": "docs/operations/sprint-000-readiness.json",
-            "sha256": "2b5caecafbe8c4d147690e53763cc009731e1ce2bfde32216caa84de5eb2ac33"
+            "sha256": "b42ab25882a9e7eaeb752f2b7a892b8c18c638a9cee5822cc49a0dd963d47aec"
           },
           {
             "path": ".specforge/discovery.json",
@@ -707,7 +707,7 @@
           },
           {
             "path": "docs/operations/sprint-000-g3-reconciliation.md",
-            "sha256": "fde36f9d8f9451d8c0eda8d610d2d51cd35d3d2df0674afc095207b8aa667114"
+            "sha256": "09e465a3f0fc4acd5ceccf9a80a8076121a9057703468c74252adf954ff2b416"
           }
         ],
         "id": "CA-S000-02",
@@ -749,7 +749,7 @@
           },
           {
             "path": "docs/operations/sprint-000-readiness.json",
-            "sha256": "2b5caecafbe8c4d147690e53763cc009731e1ce2bfde32216caa84de5eb2ac33"
+            "sha256": "b42ab25882a9e7eaeb752f2b7a892b8c18c638a9cee5822cc49a0dd963d47aec"
           },
           {
             "path": ".specforge/discovery.json",
@@ -773,7 +773,7 @@
           },
           {
             "path": "docs/operations/sprint-000-g3-reconciliation.md",
-            "sha256": "fde36f9d8f9451d8c0eda8d610d2d51cd35d3d2df0674afc095207b8aa667114"
+            "sha256": "09e465a3f0fc4acd5ceccf9a80a8076121a9057703468c74252adf954ff2b416"
           }
         ],
         "id": "CA-S000-03",
@@ -815,7 +815,7 @@
           },
           {
             "path": "docs/operations/sprint-000-readiness.json",
-            "sha256": "2b5caecafbe8c4d147690e53763cc009731e1ce2bfde32216caa84de5eb2ac33"
+            "sha256": "b42ab25882a9e7eaeb752f2b7a892b8c18c638a9cee5822cc49a0dd963d47aec"
           },
           {
             "path": ".specforge/discovery.json",
@@ -839,7 +839,7 @@
           },
           {
             "path": "docs/operations/sprint-000-g3-reconciliation.md",
-            "sha256": "fde36f9d8f9451d8c0eda8d610d2d51cd35d3d2df0674afc095207b8aa667114"
+            "sha256": "09e465a3f0fc4acd5ceccf9a80a8076121a9057703468c74252adf954ff2b416"
           }
         ],
         "id": "CA-S000-04",
