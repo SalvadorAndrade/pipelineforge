@@ -1036,7 +1036,190 @@
       "statement": "Inspect the recorded artifacts for S000 criteria [3, 4]."
     }
   ],
-  "evidence": [],
+  "evidence": [
+    {
+      "actor": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "artifacts": [
+        {
+          "path": ".specforge/discovery.json",
+          "purpose": "Canonical Discovery record",
+          "sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d",
+          "source_commit": "305b9091526e8aee484c18add4b4a2ac07eb95f7"
+        },
+        {
+          "path": "docs/planning/sprint-000.md",
+          "purpose": "S000 context and constraints",
+          "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+          "source_commit": "305b9091526e8aee484c18add4b4a2ac07eb95f7"
+        },
+        {
+          "path": "docs/operations/sprint-000-current-validation.json",
+          "purpose": "Current SpecForge discovery, manifest, G0/G1 and schema evaluation output",
+          "sha256": "ae431f401a7f4a0931dbf612fd39eb93feba8c49f31abfe7cc676d73d9010f9b",
+          "source_commit": "305b9091526e8aee484c18add4b4a2ac07eb95f7"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "CA-S000-01",
+          "namespace": "sprint:S000",
+          "revision": 6
+        },
+        {
+          "id": "CA-S000-02",
+          "namespace": "sprint:S000",
+          "revision": 6
+        }
+      ],
+      "evidence_class": "execution_recorded",
+      "id": "EVD-S000-DISCOVERY",
+      "limitations": [
+        "Evidence is implementer-recorded. Artifact bytes and command outputs are Git-bound; this does not represent independent acceptance, human identity authentication, or sprint lifecycle transition."
+      ],
+      "outcome": "passed",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "recorded_at": "2026-12-06T04:15:07Z",
+      "requirement_refs": [
+        {
+          "id": "REQ-PF-005",
+          "revision": 1
+        },
+        {
+          "id": "REQ-PF-006",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0.0",
+      "source_commit": "305b9091526e8aee484c18add4b4a2ac07eb95f7",
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-005",
+          "revision": 2
+        },
+        {
+          "id": "SPEC-PF-006",
+          "revision": 2
+        }
+      ],
+      "task_ref": {
+        "id": "TASK-S000-DISCOVERY",
+        "revision": 3
+      },
+      "test_refs": [
+        {
+          "id": "TEST-S000-01",
+          "revision": 1
+        }
+      ],
+      "tool": "SpecForge Core",
+      "tool_version": "0.1.0",
+      "validation_method": "documentary"
+    },
+    {
+      "actor": {
+        "identity": "Codex",
+        "role": "architect"
+      },
+      "artifacts": [
+        {
+          "path": "docs/architecture/overview.md",
+          "purpose": "MVP architecture, scope and decisions",
+          "sha256": "1e83b520b6f70c359e3808b16c2ae4357fc04123bc78322f8c0950fbf2adc77d",
+          "source_commit": "b80da8a863f786a88b707e84125974e52063b6db"
+        },
+        {
+          "path": "docs/planning/sprint-000.md",
+          "purpose": "S000 acceptance criteria and roadmap boundaries",
+          "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+          "source_commit": "b80da8a863f786a88b707e84125974e52063b6db"
+        },
+        {
+          "path": ".specforge/sprint-000.json",
+          "purpose": "Canonical S000 plan and task traceability",
+          "sha256": "7ba1639cb118decefc2af0987b7d5c310338b4cec4c3d7386dc553ed3c4c35b7",
+          "source_commit": "b80da8a863f786a88b707e84125974e52063b6db"
+        },
+        {
+          "path": "docs/operations/sprint-000-current-validation.json",
+          "purpose": "Current plan, specification and CACCP validation outputs",
+          "sha256": "ae431f401a7f4a0931dbf612fd39eb93feba8c49f31abfe7cc676d73d9010f9b",
+          "source_commit": "b80da8a863f786a88b707e84125974e52063b6db"
+        },
+        {
+          "path": ".specforge/context/checkpoints/chk-7fd7392023f8.json",
+          "purpose": "Current CACCP checkpoint selected before this evidence record",
+          "sha256": "e3e3effa93a4abd4a23f7d12c29d549cba2d8c522b41a649260e98e43a872437",
+          "source_commit": "b80da8a863f786a88b707e84125974e52063b6db"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "CA-S000-03",
+          "namespace": "sprint:S000",
+          "revision": 6
+        },
+        {
+          "id": "CA-S000-04",
+          "namespace": "sprint:S000",
+          "revision": 6
+        }
+      ],
+      "evidence_class": "execution_recorded",
+      "id": "EVD-S000-ARCHITECTURE",
+      "limitations": [
+        "Evidence is implementer-recorded. Artifact bytes and command outputs are Git-bound; this does not represent independent acceptance, human identity authentication, or sprint lifecycle transition."
+      ],
+      "outcome": "passed",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "recorded_at": "2026-12-06T04:16:12Z",
+      "requirement_refs": [
+        {
+          "id": "REQ-PF-007",
+          "revision": 1
+        },
+        {
+          "id": "REQ-PF-008",
+          "revision": 1
+        }
+      ],
+      "revision": 2,
+      "schema_version": "1.0.0",
+      "source_commit": "b80da8a863f786a88b707e84125974e52063b6db",
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-007",
+          "revision": 2
+        },
+        {
+          "id": "SPEC-PF-008",
+          "revision": 2
+        }
+      ],
+      "task_ref": {
+        "id": "TASK-S000-ARCHITECTURE",
+        "revision": 3
+      },
+      "test_refs": [
+        {
+          "id": "TEST-S000-02",
+          "revision": 1
+        }
+      ],
+      "tool": "SpecForge Core",
+      "tool_version": "0.1.0",
+      "validation_method": "documentary"
+    }
+  ],
   "reviews": [],
   "transition_events": [],
   "scope_revisions": [],
