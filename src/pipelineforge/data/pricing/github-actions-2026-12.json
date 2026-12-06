@@ -1,0 +1,23 @@
+{
+  "source": "https://docs.github.com/en/billing/reference/actions-runner-pricing",
+  "usage_policy_source": "https://docs.github.com/en/actions/concepts/billing-and-usage",
+  "queried_at": "2026-12-04",
+  "currency": "USD",
+  "unit": "runner minute",
+  "rounding": "GitHub rounds each job's minutes up to the next whole minute.",
+  "hosted_standard_rates_usd_per_minute": {
+    "ubuntu-latest": 0.006,
+    "ubuntu-24.04": 0.006,
+    "windows-latest": 0.010,
+    "windows-2025": 0.010,
+    "macos-latest": 0.062,
+    "macos-15": 0.062
+  },
+  "policy_notes": [
+    "Standard GitHub-hosted runner usage is free for public repositories.",
+    "Self-hosted runner minutes have no GitHub runner-minute charge; operating costs are separate.",
+    "Private repository included usage and storage depend on account plan and are unknown unless supplied.",
+    "Larger runners and other SKUs are not modeled by this snapshot."
+  ],
+  "license_note": "Pricing facts linked to official public documentation; recheck before use because rates and policies change."
+}

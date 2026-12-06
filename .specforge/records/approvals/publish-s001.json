@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "approval_id": "po-pipelineforge-s001-publish-2026-12-05",
+  "declared_by": {"actor": "Product Owner", "role": "product_owner"},
+  "action": "operation.publish",
+  "scope": [
+    "project:pipelineforge",
+    "activity:publish",
+    "sprint:S001",
+    "branch:feature/sprint-001-functional-mvp",
+    "effect:push_branch",
+    "effect:create_draft_pr"
+  ],
+  "destination": "https://github.com/SalvadorAndrade/pipelineforge",
+  "budget": {"currency": "USD", "amount": 0},
+  "source_reference": "docs/operations/sprint-001-publish-authorization.md",
+  "valid_from": "2026-12-05T00:00:00Z",
+  "authenticity": "not_verified",
+  "effective_permission": "not_verified"
+}

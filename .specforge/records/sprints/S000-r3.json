@@ -1,0 +1,116 @@
+{
+  "approval_reference": "docs/operations/authorization-sprint-000.json",
+  "global_scope_reference": null,
+  "integration_policy": "none",
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "schema_version": "1.0.0",
+  "scope_revision": "SCOPE-r1",
+  "sprint": {
+    "id": "S000",
+    "revision": 3,
+    "title": "Discovery and Architecture"
+  },
+  "tasks": [
+    {
+      "acceptance_refs": [
+        "CA-S000-01",
+        "CA-S000-02"
+      ],
+      "assigned_actor": "Codex",
+      "assigned_role": "implementer",
+      "dependencies": [],
+      "effort_weight": 40,
+      "id": "TASK-S000-DISCOVERY",
+      "required_for_closure": true,
+      "requirement_refs": [
+        {
+          "id": "REQ-PF-005",
+          "revision": 1
+        },
+        {
+          "id": "REQ-PF-006",
+          "revision": 1
+        }
+      ],
+      "reviewer_actors": [
+        "Product Owner"
+      ],
+      "revision": 3,
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-005",
+          "revision": 2
+        },
+        {
+          "id": "SPEC-PF-006",
+          "revision": 2
+        }
+      ],
+      "test_refs": [
+        {
+          "id": "TEST-S000-01",
+          "revision": 1
+        }
+      ],
+      "title": "Discover product, risks and current repository state",
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ]
+    },
+    {
+      "acceptance_refs": [
+        "CA-S000-03",
+        "CA-S000-04"
+      ],
+      "assigned_actor": "Codex",
+      "assigned_role": "architect",
+      "dependencies": [
+        "TASK-S000-DISCOVERY"
+      ],
+      "effort_weight": 60,
+      "id": "TASK-S000-ARCHITECTURE",
+      "required_for_closure": true,
+      "requirement_refs": [
+        {
+          "id": "REQ-PF-007",
+          "revision": 1
+        },
+        {
+          "id": "REQ-PF-008",
+          "revision": 1
+        }
+      ],
+      "reviewer_actors": [
+        "Product Owner"
+      ],
+      "revision": 3,
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-007",
+          "revision": 2
+        },
+        {
+          "id": "SPEC-PF-008",
+          "revision": 2
+        }
+      ],
+      "test_refs": [
+        {
+          "id": "TEST-S000-02",
+          "revision": 1
+        }
+      ],
+      "title": "Prepare architecture, acceptance criteria and sprint plan",
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ]
+    }
+  ]
+}

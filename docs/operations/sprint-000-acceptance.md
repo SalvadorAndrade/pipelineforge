@@ -1,6 +1,6 @@
 # Aceptación condicionada — Sprint 000
 
-**Fecha de decisión:** 2026-12-04 (America/Mexico_City) · **Estado:** aceptado para baseline inicial, sujeto a las verificaciones registradas abajo. Declaración basada en la autorización condicional del Product Owner; no equivale a revisión independiente de arquitectura ni a autenticación fuera de esta sesión.
+**Fecha de decisión:** 2026-12-04 (America/Mexico_City) · **Estado:** aceptación administrativa condicionada para la baseline inicial; no es cierre canónico de SpecForge. Declaración basada en la autorización condicional del Product Owner; no equivale a revisión independiente de arquitectura ni a autenticación fuera de esta sesión.
 
 ## Criterios y evidencia
 
@@ -16,10 +16,10 @@
 - G0 Discovery: `READY`; contradicciones: ninguna. CON-001 se resolvió mediante decisión explícita de que el repo público es intencional.
 - G1 Arquitectura: `READY`; manifest válido y stack/roadmap coherentes con el MVP simplificado.
 - G2: no aplica al cierre de S000; implementación S001 queda autorizada después de la baseline.
-- G3: se conserva como evaluación de cierre operativa del proceso y no se afirma que el motor de transición haya generado una aceptación de tareas.
+- G3: aplica al cierre de S000. La evaluación con bundle y la reconciliación append-only están registradas en [reconciliación G3](sprint-000-g3-reconciliation.md); faltan evidencia/revisión independiente y transiciones de aceptación. La evaluación anterior sin bundle no se considera incumplimiento.
 - Riesgos de publicación revisados localmente: no se incluirán archivos privados, credenciales, rutas personales ni datos reales de repositorios objetivo; sin workflows Actions presentes.
 - La baseline se publica en `main` porque el remoto verificado carece de rama/HEAD base. No se crea PR para S000.
 
 ## Disposición
 
-El Product Owner autorizó aceptar y cerrar S000 si las condiciones pasaban. La evidencia anterior satisface los criterios documentales y estructurales. Se registra S000 como **aceptado administrativamente para publicar la baseline**. La revisión arquitectónica independiente permanece abierta y será el propósito del Draft PR de S001; ninguna revisión por sí sola autoriza merge.
+El Product Owner autorizó aceptar y cerrar S000 si las condiciones pasaban. Se registra la decisión como **aceptación administrativa condicionada para publicar la baseline**, no como S000 `accepted`/`closed` en SpecForge. La evaluación G3 actual no satisface el cierre. El Draft PR de S001 puede solicitar la revisión independiente sin anticipar aceptación ni merge; el cierre formal de S000 y la aceptación/merge de S001 siguen sujetos a sus gates y aprobaciones correspondientes.

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "project": "pipelineforge",
+  "sprint": "S001",
+  "status": "delivered_for_review",
+  "validation_scope": "local_only",
+  "external_actions": {"github_actions_executed": false, "github_metrics_requested": false, "deployment": false, "target_repository_mutated": false},
+  "tests": {"framework": "unittest", "count": 10, "passed": 10, "failed": 0, "skipped": 0},
+  "checks": {
+    "python_compile": "passed",
+    "cli_analyze_json_html": "passed",
+    "cli_verify": "passed",
+    "cli_proposal": "passed",
+    "offline_dashboard_console_errors": 0,
+    "offline_dashboard_external_resources": 0,
+    "mobile_document_horizontal_overflow_px": 0,
+    "target_tree_changed": false,
+    "sensitive_content_scan": "passed"
+  },
+  "acceptance_mapping": {
+    "CA-001": "read-only fixture and static-only coverage verified",
+    "CA-002": "finding fields and unique IDs verified",
+    "CA-003": "per-job rounding, quota unknown and sourced price snapshot verified",
+    "CA-004": "hosted/self-hosted/hybrid trade-offs emitted; missing inputs remain unknown",
+    "CA-005": "single-file HTML opened offline with no external resources",
+    "CA-006": "hostile workflow label rendered as text; browser created no injected image; simulator recalculated locally",
+    "CA-007": "output inside analyzed repository rejected; proposal mode writes a separate output file only"
+  },
+  "known_limitations": [
+    "YAML merge-key inheritance is flagged but not expanded.",
+    "Optional GitHub metrics were not queried; wall-clock run duration would not establish billed job minutes.",
+    "Proposal workflow SHA, version and install/test commands require human review before use.",
+    "Codex and Claude Code skill discovery was not empirically validated in host-specific install paths."
+  ]
+}

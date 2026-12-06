@@ -1,0 +1,25 @@
+# PROPOSAL ONLY — replace action SHA/version/command placeholders before use.
+name: CI proposal
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@REPLACE_WITH_REVIEWED_FULL_SHA
+      - name: Set up toolchain
+        uses: actions/setup-python@REPLACE_WITH_REVIEWED_FULL_SHA
+        with:
+          python-version: REPLACE_WITH_REVIEWED_VERSION
+      - name: Install dependencies
+        run: REPLACE_WITH_REVIEWED_INSTALL_COMMAND
+      - name: Run tests
+        run: REPLACE_WITH_REVIEWED_TEST_COMMAND
