@@ -4,10 +4,10 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Identity and Git
 
-- Checkpoint: `chk-7fd7392023f8` (schema 1.0).
-- Created (UTC): `2026-12-06T03:20:22Z`.
+- Checkpoint: `chk-c8890d1cf106` (schema 1.0).
+- Created (UTC): `2026-12-06T04:18:16Z`.
 - Project: `pipelineforge`; repository: `https://github.com/SalvadorAndrade/pipelineforge.git`.
-- Branch: `feature/sprint-001-functional-mvp`; context commit: `8d9a314fe2344ac657a096e98e4bb6502252a2cc`.
+- Branch: `feature/sprint-001-functional-mvp`; context commit: `17d289bb2572669c79d106f6f6d3658f48c4a9d1`.
 - Working tree at capture: `clean`.
 - Commit containing this checkpoint is derived from Git after the artifact is committed; it is not embedded here.
 - Persistence: `local`; local revision `1`.
@@ -16,7 +16,7 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 - Session: `pipelineforge-s001-g3-publication`; role: `implementer`.
 - Sprint/task: `S001` / `unspecified`.
-- Objective: Persistir la entrega MVP S001 publicada y mantener estado de revisión independiente mediante CACCP.
+- Objective: Recuperar PipelineForge, completar evidencia técnica y gobernanza de S000/S001, y dejar el MVP listo para aceptación/release sin ampliar S001.
 
 ## Authorized scope and references
 
@@ -28,10 +28,11 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Evidence
 
-- [passed/command] Fuente, docs, schemas y pruebas de SpecForge Core v0.1.0 confirman G3 de cierre; ambas etapas evaluadas con contexto y handoff válidos, sin evidencia ni transiciones fabricadas. (`docs/operations/sprint-000-g3-reconciliation.md`)
-- [passed/test] 10 pruebas unitarias y validaciones CLI/compilación/dashboard previas documentadas. (`docs/operations/sprint-001-validation.json`)
-- [passed/command] GitHub comprobó destino SalvadorAndrade/pipelineforge público, permiso ADMIN, cero workflows y cero runs; Draft PR #1 abierto desde la rama autorizada. (`docs/operations/sprint-001-publish-authorization.md`)
-- [passed/artifact] Draft PR https://github.com/SalvadorAndrade/pipelineforge/pull/1 apunta a main; el HEAD publicado era 8d9a314fe2344ac657a096e98e4bb6502252a2cc.
+- [passed/command] SpecForge v0.1.0: Discovery COMPLETE, manifest/spec/sprint VALID, G0/G1 READY, CACCP restore/audit READY. (`docs/operations/sprint-000-current-validation.json`)
+- [passed/artifact] Evidencia ejecutada de implementador para CA-S000-01/02, revision 6; aún requiere review independiente. (`.specforge/records/evidence/EVD-S000-DISCOVERY-r1.json`)
+- [passed/artifact] Evidencia ejecutada de arquitecto según rol del plan para CA-S000-03/04, revision 6; aún requiere review independiente. (`.specforge/records/evidence/EVD-S000-ARCHITECTURE-r2.json`)
+- [pending/command] Bundle actualizado con EVD válidos; G3 necesita reevaluación después de actualizar checkpoint/handoff. (`docs/operations/sprint-000-g3-preclose-bundle.json`)
+- [pending/review] PR #1 continúa en Draft, sin reviews ni comentarios al momento de recuperar el contexto.
 
 ## Changes and unpersisted information
 
@@ -44,9 +45,10 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 ## Blockers and pending work
 
 - No active implementation blockers recorded.
-- G3 pre_close y final_close permanecen bloqueados por evidencia real de ejecución, revisión independiente y transiciones canónicas ausentes. (owner: Product Owner / implementer; phase: S000 close)
-- Completar revisión independiente y evidencia canónica de aceptación/cierre S000. (owner: Product Owner; phase: S000 review)
-- Revisar el MVP en Draft PR #1; merge no autorizado. (owner: Product Owner; phase: S001 review)
+- Revisar EVD-S000-DISCOVERY-r1 y EVD-S000-ARCHITECTURE-r2, decidir cada uno de los cuatro criterios y registrar dos reviews independientes. (owner: Product Owner; phase: S000 review)
+- Registrar transiciones canónicas de sprint/tareas respaldadas por evidencia y review; cerrar solo tras G3 final_close y autorización sprint.close. (owner: Product Owner / implementer; phase: S000 lifecycle)
+- Revisar PR #1 en GitHub; no merge ni release en esta preparación. (owner: Product Owner; phase: S001 review)
+- Autorizar alcance separado de S002 antes de modificar READMEs/portafolio, banners, capturas, GIF o caso de estudio. (owner: Product Owner; phase: S002 portfolio)
 
 ## Constraints
 
@@ -58,7 +60,7 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Next action
 
-Revisar los hallazgos y comentarios del Draft PR; resolver evidencia/revisión/transiciones S000 cuando existan; no hacer merge ni iniciar S002.
+Solicitar al Product Owner revisión independiente de los cuatro criterios S000 y del Draft PR #1; después registrar reviews/transiciones reales y reevaluar gates.
 
 ## Integrity and recovery
 
