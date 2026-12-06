@@ -4,25 +4,28 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Identity and Git
 
-- Checkpoint: `chk-24297c33696b` (schema 1.0).
-- Created (UTC): `2026-12-06T04:39:06Z`.
+- Checkpoint: `chk-3a8f3929647d` (schema 1.0).
+- Created (UTC): `2026-12-06T05:22:37Z`.
 - Project: `pipelineforge`; repository: `https://github.com/SalvadorAndrade/pipelineforge.git`.
-- Branch: `feature/sprint-001-functional-mvp`; context commit: `487abed7ad984cff233552c2fcc0d254643a001f`.
+- Branch: `feature/sprint-001-functional-mvp`; context commit: `ed0849925dd08606bb0141c08a1479417059b41a`.
 - Working tree at capture: `clean`.
 - Commit containing this checkpoint is derived from Git after the artifact is committed; it is not embedded here.
 - Persistence: `local`; local revision `1`.
 
 ## Session and goal
 
-- Session: `pipelineforge-s001-g3-publication`; role: `implementer`.
+- Session: `pipelineforge-portfolio-showcase`; role: `implementer`.
 - Sprint/task: `S001` / `unspecified`.
-- Objective: Completar revisión final del MVP S001, reconciliar G3 de S000 y actualizar solo el Draft PR vigente, sin merge, release ni iniciar S002.
+- Objective: Preparar el portafolio bilingüe de PipelineForge con evidencia visual real y documentación técnicamente honesta; publicar solo si los gates aplicables permiten actualizar el Draft PR #1.
 
 ## Authorized scope and references
 
 - Reconciliar los registros S000 y determinar G3 usando SpecForge Core v0.1.0 sin alterar el framework.
 - Preservar y completar el MVP S001 dentro del alcance aprobado.
 - Publicar únicamente feature/sprint-001-functional-mvp y crear Draft PR contra main; no merge ni S002.
+- Crear README bilingüe, banners SVG, badges veraces, diagramas, capturas reales, GIF del simulador, prompts y caso técnico dentro de la rama vigente, conforme a la autorización directa de portafolio.
+- No ampliar funciones; solo corregir la precisión visual de tarifas por minuto en el dashboard existente.
+- No declarar cierre ni transición de sprint; publicar los recursos solo si la evaluación SpecForge aplicable permite la operación.
 - Decisions: DC-001, DC-002, DC-003, DC-004.
 - Acceptance: (none recorded).
 
@@ -38,6 +41,10 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 - [pending/artifact] SpecForge G3 aplica al cierre; dos EVD son válidos, pero reviews independientes y lifecycle aceptado/cerrado siguen pendientes. (`docs/operations/sprint-000-g3-reconciliation.md`)
 - [passed/command] Publicación completada: origin/feature/sprint-001-functional-mvp apunta a 487abed7ad984cff233552c2fcc0d254643a001f; Draft PR #1 abierto contra main; repositorio tiene cero workflows y cero Actions runs.
 - [pending/command] G3 reevaluado con bundle canónico y overlay de handoff final; traceability y contexto READY; reviews independientes y lifecycle siguen pendientes. (`docs/operations/sprint-000-g3-preclose-bundle.json`)
+- [passed/command] Revisión editorial: 86 enlaces internos, opciones CLI comparadas con argparse, 7 SVG XML válidos, 0 patrones de secretos o rutas locales; dashboard Playwright local sin errores de consola ni requests externos.
+- [passed/artifact] Ocho capturas reales desde dashboard local con fixture sintético; incluye vista móvil 390×844. (`docs/assets/screenshots/01-executive-summary.png`)
+- [passed/artifact] GIF de cinco estados y 12 segundos con supuestos sintéticos; pesa 114675 bytes. (`docs/assets/demo/budget-simulator.gif`)
+- [pending/review] No publicar hasta confirmar G2 para la actividad y alcance del portafolio; la evaluación local previa del perfil publish queda NEEDS_REVIEW por autenticidad/permisos externos no verificables por SpecForge.
 
 ## Changes and unpersisted information
 
@@ -46,14 +53,21 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 - `examples` — Fixture sintético, reporte JSON, dashboard HTML y propuesta YAML.
 - `skills/pipelineforge/SKILL.md` — Interfaz de instrucciones que reutiliza el núcleo único del MVP.
 - `docs/operations` — Reconciliación G3, evidencia de validación y alcance de publicación.
+- `README.md` — README completo en español con navegación, instalación, comandos reales, seguridad, metodología y limitaciones.
+- `README.en.md` — Versión completa en inglés coherente con el README español.
+- `docs/assets` — Banners, badges locales, diagramas, ocho capturas Playwright y GIF del simulador.
+- `docs/case-study.es.md` — Caso técnico con evidencias verificadas y límites explícitos; no afirma ahorro empresarial.
+- `docs/examples` — Prompts bilingües que usan solo comandos existentes.
+- `src/pipelineforge/report.py` — El selector muestra USD/min con precisión de tres decimales; los cálculos permanecen iguales.
 
 ## Blockers and pending work
 
 - No active implementation blockers recorded.
-- Revisar EVD-S000-DISCOVERY-r1 y EVD-S000-ARCHITECTURE-r2, decidir accepted/rejected por CA-S000-01..04 y persistir dos REV mediante RecordStore. Actor debe coincidir con Product Owner y ser distinto de Codex. (owner: Product Owner (actor asignado); phase: S000 independent review)
-- Registrar transiciones canónicas de sprint/tareas respaldadas por las reviews; aportar declaración sprint.close y lograr G3 final_close READY antes de cerrar. (owner: Product Owner / implementer; phase: S000 lifecycle close)
-- Revisar Draft PR #1; no se hizo merge ni release. (owner: Product Owner; phase: S001 review)
-- La hoja de ruta reserva la preparación de portafolio para S002; se entrega un plan, sin iniciar S002 ni modificar README/recursos visuales. (owner: Product Owner; phase: S002 portfolio)
+- Revisar EVD-S000-DISCOVERY-r1 y EVD-S000-ARCHITECTURE-r2; decisiones por CA-S000-01..04 y REV auténticos siguen pendientes. (owner: Product Owner; phase: S000 independent review)
+- Transiciones canónicas y sprint.close no están registrados; no declarar cierre. (owner: Product Owner / implementer; phase: S000 lifecycle close)
+- G2 de publicación se evaluará sobre checkpoint y handoff actuales. Si no resulta READY, conservar el commit local sin push/actualizar PR. (owner: Product Owner; phase: portfolio publication gate)
+- No se registran transiciones ni cambio de estado; el trabajo documental se guarda local bajo esta solicitud directa. (owner: Product Owner; phase: S002 formal start)
+- El Draft PR #1 remoto permanece sin estos recursos; revisión independiente del PR sigue pendiente. (owner: Product Owner; phase: S001 review)
 
 ## Constraints
 
@@ -65,7 +79,7 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Next action
 
-Revisión humana independiente de los cuatro criterios S000 y del Draft PR #1. Tras decisions/reviews auténticas, ejecutar transiciones canónicas, recibir sprint.close y reevaluar G3.
+Evaluar G2 con CACCP actual. Publicar exclusivamente feature/sprint-001-functional-mvp si G2 permite el alcance solicitado; de lo contrario preservar el commit local e informar el control pendiente.
 
 ## Integrity and recovery
 
