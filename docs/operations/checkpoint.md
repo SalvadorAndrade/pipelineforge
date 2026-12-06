@@ -4,10 +4,10 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Identity and Git
 
-- Checkpoint: `chk-c8890d1cf106` (schema 1.0).
-- Created (UTC): `2026-12-06T04:18:16Z`.
+- Checkpoint: `chk-5ced1ce7d8ba` (schema 1.0).
+- Created (UTC): `2026-12-06T04:31:41Z`.
 - Project: `pipelineforge`; repository: `https://github.com/SalvadorAndrade/pipelineforge.git`.
-- Branch: `feature/sprint-001-functional-mvp`; context commit: `17d289bb2572669c79d106f6f6d3658f48c4a9d1`.
+- Branch: `feature/sprint-001-functional-mvp`; context commit: `0aa9e8f975ff96ac5125399911ea22141ad4e744`.
 - Working tree at capture: `clean`.
 - Commit containing this checkpoint is derived from Git after the artifact is committed; it is not embedded here.
 - Persistence: `local`; local revision `1`.
@@ -16,7 +16,7 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 - Session: `pipelineforge-s001-g3-publication`; role: `implementer`.
 - Sprint/task: `S001` / `unspecified`.
-- Objective: Recuperar PipelineForge, completar evidencia técnica y gobernanza de S000/S001, y dejar el MVP listo para aceptación/release sin ampliar S001.
+- Objective: Completar revisión final del MVP S001, reconciliar G3 de S000 y actualizar solo el Draft PR vigente, sin merge, release ni iniciar S002.
 
 ## Authorized scope and references
 
@@ -33,6 +33,9 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 - [passed/artifact] Evidencia ejecutada de arquitecto según rol del plan para CA-S000-03/04, revision 6; aún requiere review independiente. (`.specforge/records/evidence/EVD-S000-ARCHITECTURE-r2.json`)
 - [pending/command] Bundle actualizado con EVD válidos; G3 necesita reevaluación después de actualizar checkpoint/handoff. (`docs/operations/sprint-000-g3-preclose-bundle.json`)
 - [pending/review] PR #1 continúa en Draft, sin reviews ni comentarios al momento de recuperar el contexto.
+- [passed/command] Suite existente 10/10 y py_compile reportados previamente; tras actualizar la tabla, instalación temporal Python 3.12 y comandos instalados analyze/verify/propose pasaron sin modificar fixture. (`docs/operations/sprint-001-validation.json`)
+- [passed/command] Escenario focalizado 12 minutos/job-run equivalente; rates recalculados para Ubuntu slim/x64/ARM, Windows x64/ARM y macOS; cuota privada desconocida queda null; Actions y métricas reales no ejecutados. (`docs/operations/sprint-001-validation.json`)
+- [pending/artifact] SpecForge G3 aplica al cierre; dos EVD son válidos, pero reviews independientes y lifecycle aceptado/cerrado siguen pendientes. (`docs/operations/sprint-000-g3-reconciliation.md`)
 
 ## Changes and unpersisted information
 
@@ -45,10 +48,10 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 ## Blockers and pending work
 
 - No active implementation blockers recorded.
-- Revisar EVD-S000-DISCOVERY-r1 y EVD-S000-ARCHITECTURE-r2, decidir cada uno de los cuatro criterios y registrar dos reviews independientes. (owner: Product Owner; phase: S000 review)
-- Registrar transiciones canónicas de sprint/tareas respaldadas por evidencia y review; cerrar solo tras G3 final_close y autorización sprint.close. (owner: Product Owner / implementer; phase: S000 lifecycle)
-- Revisar PR #1 en GitHub; no merge ni release en esta preparación. (owner: Product Owner; phase: S001 review)
-- Autorizar alcance separado de S002 antes de modificar READMEs/portafolio, banners, capturas, GIF o caso de estudio. (owner: Product Owner; phase: S002 portfolio)
+- Revisar EVD-S000-DISCOVERY-r1 y EVD-S000-ARCHITECTURE-r2, decidir accepted/rejected por CA-S000-01..04 y persistir dos REV mediante RecordStore. Actor debe coincidir con Product Owner y ser distinto de Codex. (owner: Product Owner (actor asignado); phase: S000 independent review)
+- Registrar transiciones canónicas de sprint/tareas respaldadas por las reviews; aportar declaración sprint.close y lograr G3 final_close READY antes de cerrar. (owner: Product Owner / implementer; phase: S000 lifecycle close)
+- Revisar Draft PR #1; no se hizo merge ni release. (owner: Product Owner; phase: S001 review)
+- La hoja de ruta reserva la preparación de portafolio para S002; se entrega un plan, sin iniciar S002 ni modificar README/recursos visuales. (owner: Product Owner; phase: S002 portfolio)
 
 ## Constraints
 
@@ -60,7 +63,7 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Next action
 
-Solicitar al Product Owner revisión independiente de los cuatro criterios S000 y del Draft PR #1; después registrar reviews/transiciones reales y reevaluar gates.
+Revisión humana independiente de los cuatro criterios S000 y del Draft PR #1. Tras decisions/reviews auténticas, ejecutar transiciones canónicas, recibir sprint.close y reevaluar G3.
 
 ## Integrity and recovery
 
