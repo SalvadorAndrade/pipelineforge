@@ -1,0 +1,405 @@
+{
+  "acceptance_refs": [],
+  "authorized_scope": [
+    "Aceptar DC-001, DC-002, DC-003 y DC-004, y registrar la procedencia de las decisiones del Product Owner.",
+    "Aceptar CA-S000-01..03 y CA-S000-04 únicamente tras verificar hashes originales; registrar reviews y transiciones canónicas para cierre S000 si G3 queda READY.",
+    "Revisar y preparar evidencias de aceptación S001 sin confundir autorización con aceptación funcional.",
+    "Iniciar S002 solo si los gates aplicables lo permiten; preparar README bilingüe, recursos visuales, CHANGELOG, release notes, paquete e instrucciones de publicación.",
+    "Publicar cambios en ramas autorizadas si los controles aplicables lo permiten; no merge, no tags y no release final.",
+    "No ejecutar Actions, desplegar, gastar, modificar SpecForge Core ni ampliar funcionalidades."
+  ],
+  "blockers": [],
+  "changes": [
+    {
+      "path": ".specforge/records",
+      "summary": "Registros canónicos append-only para reconciliar aceptación, pruebas, especificaciones y plan S000."
+    },
+    {
+      "path": "src/pipelineforge",
+      "summary": "CLI y núcleo Python de análisis local, auditoría, costos, diseño, reportes y seguridad."
+    },
+    {
+      "path": "examples",
+      "summary": "Fixture sintético, reporte JSON, dashboard HTML y propuesta YAML."
+    },
+    {
+      "path": "skills/pipelineforge/SKILL.md",
+      "summary": "Interfaz de instrucciones que reutiliza el núcleo único del MVP."
+    },
+    {
+      "path": "docs/operations",
+      "summary": "Reconciliación G3, evidencia de validación y alcance de publicación."
+    },
+    {
+      "path": "README.md",
+      "summary": "README completo en español con navegación, instalación, comandos reales, seguridad, metodología y limitaciones."
+    },
+    {
+      "path": "README.en.md",
+      "summary": "Versión completa en inglés coherente con el README español."
+    },
+    {
+      "path": "docs/assets",
+      "summary": "Banners, badges locales, diagramas, ocho capturas Playwright y GIF del simulador."
+    },
+    {
+      "path": "docs/case-study.es.md",
+      "summary": "Caso técnico con evidencias verificadas y límites explícitos; no afirma ahorro empresarial."
+    },
+    {
+      "path": "docs/examples",
+      "summary": "Prompts bilingües que usan solo comandos existentes."
+    },
+    {
+      "path": "src/pipelineforge/report.py",
+      "summary": "El selector muestra USD/min con precisión de tres decimales; los cálculos permanecen iguales."
+    }
+  ],
+  "checkpoint_id": "chk-9845cd148a0a",
+  "constraints": [
+    "USD 0 adicional.",
+    "No Actions, merge, tags, release final, despliegues, modificaciones a SpecForge ni cambios funcionales.",
+    "No presentar reportes de revisión como hash verificaciones del revisor.",
+    "No falsificar identidades, firmas, approvals o estados de aceptación."
+  ],
+  "created_at": "2026-12-07T01:52:00Z",
+  "decision_refs": [
+    "DC-001",
+    "DC-002",
+    "DC-003",
+    "DC-004"
+  ],
+  "evidence": [
+    {
+      "kind": "decision",
+      "path": "docs/operations/po-authorization-consolidated-2026-12-06.md",
+      "result": "passed",
+      "summary": "El Product Owner acepta DC-001..004 y CA-S000-01..03; CA-S000-04 condicionada a integridad."
+    },
+    {
+      "kind": "command",
+      "path": "docs/operations/sprint-000-integrity-verification.json",
+      "result": "passed",
+      "summary": "Ocho hashes verificados desde commits originales; todos MATCH."
+    },
+    {
+      "kind": "review",
+      "path": ".specforge/records/reviews/REV-S000-DISCOVERY-PO-r1.json",
+      "result": "passed",
+      "summary": "Decisiones PO registradas por criterio contra EVD-S000-DISCOVERY-r1."
+    },
+    {
+      "kind": "review",
+      "path": ".specforge/records/reviews/REV-S000-ARCHITECTURE-PO-r1.json",
+      "result": "passed",
+      "summary": "Decisiones PO registradas por criterio contra EVD-S000-ARCHITECTURE-r2."
+    },
+    {
+      "kind": "command",
+      "path": "docs/operations/sprint-000-g3-preclose-bundle.json",
+      "result": "pending",
+      "summary": "G3 pre_close requiere transiciones de aceptación y CACCP vigente."
+    }
+  ],
+  "git": {
+    "branch": "feature/sprint-001-functional-mvp",
+    "context_commit": "5e1ce34348df9013998bc9cd46b00b1223fd0171",
+    "detached": false,
+    "unpersisted_paths": [],
+    "working_tree": "clean"
+  },
+  "next_action": "Completar y evaluar lifecycle S000; después preparar/actualizar el estado de S001, reevaluar G2 de publicación y mantener S002 condicionado.",
+  "non_persisted_information": [],
+  "objective": "Reconciliar y cerrar S000 mediante evidencia íntegra, reviews y transiciones canónicas; preparar aceptación S001 y release v0.1.0 dentro del alcance consolidado autorizado.",
+  "pending": [
+    {
+      "owner": "Implementer",
+      "phase": "S000 lifecycle",
+      "summary": "Registrar transiciones de S000 y evaluar G3 pre_close/final_close."
+    },
+    {
+      "owner": "Product Owner / architect",
+      "phase": "publication",
+      "summary": "Resolver la interpretación del NEEDS_REVIEW de G2 para publicación, sin alterar SpecForge."
+    },
+    {
+      "owner": "Product Owner",
+      "phase": "S001 acceptance",
+      "summary": "Evaluar criterios MVP y registrar aceptación solo si la revisión independiente lo permite."
+    },
+    {
+      "owner": "Implementer",
+      "phase": "S002",
+      "summary": "No iniciar formalmente S002 antes de los gates correspondientes."
+    }
+  ],
+  "persistence": {
+    "revision": 1,
+    "state": "local"
+  },
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "references": [
+    {
+      "path": "docs/architecture/overview.md",
+      "purpose": "arquitectura MVP",
+      "sha256": "1e83b520b6f70c359e3808b16c2ae4357fc04123bc78322f8c0950fbf2adc77d"
+    },
+    {
+      "path": "docs/planning/sprint-000.md",
+      "purpose": "alcance y gates S000",
+      "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+    },
+    {
+      "path": "docs/operations/sprint-000-acceptance.md",
+      "purpose": "estado de aceptación administrativa S000",
+      "sha256": "b3ade8bff48fba190a509d7acf2939323bcd9e46ec84697e5853dd02fb6178ed"
+    },
+    {
+      "path": "docs/operations/sprint-000-g3-reconciliation.md",
+      "purpose": "aplicabilidad, resultados y bloqueos G3",
+      "sha256": "09e465a3f0fc4acd5ceccf9a80a8076121a9057703468c74252adf954ff2b416"
+    },
+    {
+      "path": "docs/operations/sprint-000-g3-preclose-bundle.json",
+      "purpose": "bundle canónico para evaluación G3",
+      "sha256": "3555262daffdfde39c7caad69a11f85b69af758df6ab3d1f16223d7dc038c09b"
+    },
+    {
+      "path": "docs/operations/sprint-000-readiness.json",
+      "purpose": "resultados históricos de readiness S000",
+      "sha256": "b42ab25882a9e7eaeb752f2b7a892b8c18c638a9cee5822cc49a0dd963d47aec"
+    },
+    {
+      "path": "docs/operations/sprint-001-validation.md",
+      "purpose": "validación focalizada del MVP, costos, CLI, propuestas y límites",
+      "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337"
+    },
+    {
+      "path": "docs/operations/sprint-001-validation.json",
+      "purpose": "resumen estructurado de validaciones S001",
+      "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a"
+    },
+    {
+      "path": "docs/operations/sprint-001-publish-authorization.md",
+      "purpose": "autorización declarada de push y Draft PR",
+      "sha256": "968749bc86d51fbf2fdbb477c016295393321e09f137029f0fdbc06fcaad5581"
+    },
+    {
+      "path": ".specforge/manifest.json",
+      "purpose": "manifest del proyecto",
+      "sha256": "3841eac06d70466145cfd40df88fbba73548782c8e4aec7503c23b80df32396b"
+    },
+    {
+      "path": ".specforge/discovery.json",
+      "purpose": "discovery canónico",
+      "sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d"
+    },
+    {
+      "path": ".specforge/specifications.json",
+      "purpose": "puntero a requisitos y especificaciones actuales",
+      "sha256": "464e9c83882954c669f87abcc35fcba182db66425b85e96d7790c068c56297ad"
+    },
+    {
+      "path": ".specforge/sprint-000.json",
+      "purpose": "plan S000 actual",
+      "sha256": "7ba1639cb118decefc2af0987b7d5c310338b4cec4c3d7386dc553ed3c4c35b7"
+    },
+    {
+      "path": ".specforge/sprint-001.json",
+      "purpose": "plan autorizado S001",
+      "sha256": "ca5692fda156e1f2874a391caf9115e49441c54bc0cde87e4a54a00ec9f7ae21"
+    },
+    {
+      "path": ".specforge/acceptance-catalog.json",
+      "purpose": "catálogo vigente de aceptación",
+      "sha256": "e1a0a0dd34bb94b7698971b9fc09b012b2bdc40f4f347ea278c1b169dd491d67"
+    },
+    {
+      "path": ".specforge/readiness-profile-sprint-001-publish.json",
+      "purpose": "perfil G2 para publicación S001",
+      "sha256": "2f24e6ec31c9920738675c3144306a393cbb86dc27b2c9d73d96486878461d9e"
+    },
+    {
+      "path": "docs/operations/sprint-000-current-validation.json",
+      "purpose": "comprobantes actuales de SpecForge para S000",
+      "sha256": "ae431f401a7f4a0931dbf612fd39eb93feba8c49f31abfe7cc676d73d9010f9b"
+    },
+    {
+      "path": "docs/research/benchmark-and-pricing.md",
+      "purpose": "fuentes oficiales y límites del snapshot de precios",
+      "sha256": "24d1ff4bf4f4c9a6660cdab9e34f02f0dcdbc40b0a53e40acd15b0c2646cd90c"
+    },
+    {
+      "path": "src/pipelineforge/data/pricing/github-actions-2026-12.json",
+      "purpose": "tarifas estándar versionadas y procedencia",
+      "sha256": "683af950227efc859fb3f11bdaf492c667544d6a190b58996f7540c0b3c09c24"
+    },
+    {
+      "path": "examples/ci-proposal.yml",
+      "purpose": "propuesta específica no ejecutada para el proyecto",
+      "sha256": "97c2884f3020b647598ba2724c4b46417145c369ba4e4e3a1b19d1d1efd7c517"
+    },
+    {
+      "path": "README.md",
+      "purpose": "README principal en español",
+      "sha256": "aee373eb804e68aa149abfaccc8864da8da1d402e3776bbb365fa2096dc33888"
+    },
+    {
+      "path": "README.en.md",
+      "purpose": "README completo en inglés",
+      "sha256": "6a973ddbd9a475f5ba42f479b6446795f19ac0c5376bd54ff071fd4351f52a05"
+    },
+    {
+      "path": "docs/case-study.es.md",
+      "purpose": "caso de estudio técnico en español",
+      "sha256": "72372e6563a7c80e9d839608ad4dc77a43de9d64987b642f41d69c84d2775d00"
+    },
+    {
+      "path": "docs/case-study.en.md",
+      "purpose": "caso de estudio técnico en inglés",
+      "sha256": "422f9e92faad400874944018851313ca4984c334da8984546677df03d308e683"
+    },
+    {
+      "path": "docs/examples/prompts.es.md",
+      "purpose": "prompts disponibles en español",
+      "sha256": "9d1cea7d22091c3d6e17e43c7dc478b62e5af6e6723c1ff4277b8873b9a9da64"
+    },
+    {
+      "path": "docs/examples/prompts.en.md",
+      "purpose": "prompts disponibles en inglés",
+      "sha256": "5998fcfa794acc19941eeb08b1153a9a10f14c60ee3f2932ec2f78b04d8711f1"
+    },
+    {
+      "path": "examples/demo-report.json",
+      "purpose": "reporte derivado del fixture sintético actualizado",
+      "sha256": "72e4f4576da7c1d7a0a960e80a35e8c4d96e6e4ed026e1e8dd1d85e1659c7bd8"
+    },
+    {
+      "path": "examples/demo-dashboard.html",
+      "purpose": "dashboard offline del mismo reporte sintético",
+      "sha256": "081bc80c64762f13040d9fca1e7a512f35244a387da620bccecf0045be25068f"
+    },
+    {
+      "path": "src/pipelineforge/report.py",
+      "purpose": "precisión de USD/minuto en el texto del selector, sin alterar cálculos",
+      "sha256": "37974faadd1d41b012f226997811d2e1fdb409dea2751e7773154c14d306e0d2"
+    },
+    {
+      "path": "docs/assets/branding/banner.es.svg",
+      "purpose": "banner español",
+      "sha256": "17f0545d334156d77561bff1020f8c6e07c34beb881f0c8d5ef97d4268429a94"
+    },
+    {
+      "path": "docs/assets/branding/banner.en.svg",
+      "purpose": "banner inglés",
+      "sha256": "3dcb4420468ae3a00eb0fbe751d793d29b9bb5e0c533f0dfd655cce5e9d87009"
+    },
+    {
+      "path": "docs/assets/branding/badges.svg",
+      "purpose": "badges estáticos locales",
+      "sha256": "9d68b93c98a5ab36d1dd42e1cbfc42d41da51ce2e367e0939d62cca5b06d92e4"
+    },
+    {
+      "path": "docs/assets/diagrams/architecture.svg",
+      "purpose": "diagrama de arquitectura",
+      "sha256": "d781b8e31d9ac1cf5a3c55a1b2df5e8c2428a218c8d8fdefa8a8d89c4a624068"
+    },
+    {
+      "path": "docs/assets/diagrams/audit-flow.svg",
+      "purpose": "diagrama de auditoría",
+      "sha256": "40a8538003ac580b25e74c8afb9eb438a17e371922069d077f239104a9392dca"
+    },
+    {
+      "path": "docs/assets/diagrams/infrastructure-strategies.svg",
+      "purpose": "comparación de infraestructura",
+      "sha256": "3411f8857db2f967ed98403d0be18f34de883754cbf699598eb9555cf96abdf4"
+    },
+    {
+      "path": "docs/assets/diagrams/read-only-security.svg",
+      "purpose": "límite de solo lectura",
+      "sha256": "7114c6524cbe194eb75588f3282f4be8ceab505ab68fbbce23115cdfce0b2137"
+    },
+    {
+      "path": "docs/assets/screenshots/01-executive-summary.png",
+      "purpose": "captura real del resumen ejecutivo sintético",
+      "sha256": "ea680f3354dde2c1fcc8a267be8faaeef58b9d419a3077757611dde5518d1838"
+    },
+    {
+      "path": "docs/assets/screenshots/02-cost-analysis.png",
+      "purpose": "captura real de costos",
+      "sha256": "1d4107011b31aa0f5208e768aa346d108b4153206502c4501f7c3012a58344b2"
+    },
+    {
+      "path": "docs/assets/screenshots/03-optimization-findings.png",
+      "purpose": "captura real de hallazgos",
+      "sha256": "58dc734b0c20f954198c5dd007a3b219619f860950922013fb5e1d5aeb7660e6"
+    },
+    {
+      "path": "docs/assets/screenshots/04-security-findings.png",
+      "purpose": "captura real de seguridad",
+      "sha256": "a9a1d748eeb3a4f4f0e9341546a1ad8a5cb75829b68b735c651d2b4ce2deb2a5"
+    },
+    {
+      "path": "docs/assets/screenshots/05-budget-simulator.png",
+      "purpose": "captura real del simulador con supuestos sintéticos",
+      "sha256": "7842960a50f1c9e381081976d8975373b4b8e3603ce7c27b32e83a8d8d0b9693"
+    },
+    {
+      "path": "docs/assets/screenshots/06-infrastructure-comparison.png",
+      "purpose": "captura real de comparación",
+      "sha256": "83c6f609e765be9e0c2df87ff3cad5b8efeca1e538feedd19054029a5da38300"
+    },
+    {
+      "path": "docs/assets/screenshots/07-pipeline-proposal.png",
+      "purpose": "captura real de propuesta",
+      "sha256": "83c6758cfec55c03d7d109592c844e84724a5a54a4930ccc7569168bd14520c8"
+    },
+    {
+      "path": "docs/assets/screenshots/08-mobile-dashboard.png",
+      "purpose": "captura real responsive móvil",
+      "sha256": "91708ac292ba71a7f83a287c7e2bad9529acab4cea7d7aa3c93044dd2f7eb7c2"
+    },
+    {
+      "path": "docs/assets/demo/budget-simulator.gif",
+      "purpose": "GIF real de 12 segundos, 5 estados, 112 KB",
+      "sha256": "8b9f8a066178c39f90cee563b28cb0eaad986dc9f5bcd6c9deffa292039ecac8"
+    },
+    {
+      "path": "docs/operations/po-authorization-consolidated-2026-12-06.md",
+      "purpose": "declaración consolidada y decisiones del Product Owner",
+      "sha256": "f99dc0df6d835bbd0bd37c1cd05ffe1cd24e1ddcdbc00ea31c5a9347af0b178f"
+    },
+    {
+      "path": "docs/operations/sprint-000-integrity-verification.json",
+      "purpose": "verificación de integridad histórica por SHA-256",
+      "sha256": "ada1c06d5a84ad80391c3a4dd3e462e11ff7b45b4907519f73b22a8aa687fca6"
+    },
+    {
+      "path": ".specforge/records/approvals/s000-close-2026-12-06.json",
+      "purpose": "declaración de aprobación de cierre; sin autenticación externa",
+      "sha256": "5b387c2b2241221fd6e74fe04b1cea4604399d08b00fcb32a9d7044f1afc2b7e"
+    },
+    {
+      "path": ".specforge/records/reviews/REV-S000-DISCOVERY-PO-r1.json",
+      "purpose": "decisiones aceptadas para criterios de Discovery",
+      "sha256": "bbb7a1c60b29a039e60a841c3e82c618bcb396561fc0497a62428eae02006a35"
+    },
+    {
+      "path": ".specforge/records/reviews/REV-S000-ARCHITECTURE-PO-r1.json",
+      "purpose": "decisiones aceptadas para criterios de Architecture",
+      "sha256": "0228ccfe10e634606dab96868df527adad08364b78a7bee7e69f560c643b26be"
+    }
+  ],
+  "schema_version": "1.0",
+  "session": {
+    "actor_role": "implementer",
+    "session_id": "pipelineforge-consolidated-release-preparation"
+  },
+  "sprint": {
+    "id": "S000",
+    "task_id": null
+  }
+}

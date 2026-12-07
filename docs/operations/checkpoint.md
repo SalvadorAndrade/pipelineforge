@@ -4,10 +4,10 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Identity and Git
 
-- Checkpoint: `chk-746f238a060e` (schema 1.0).
-- Created (UTC): `2026-12-07T01:51:19Z`.
+- Checkpoint: `chk-9845cd148a0a` (schema 1.0).
+- Created (UTC): `2026-12-07T01:52:00Z`.
 - Project: `pipelineforge`; repository: `https://github.com/SalvadorAndrade/pipelineforge.git`.
-- Branch: `feature/sprint-001-functional-mvp`; context commit: `df39777a217947c5c1b7504076c86a330294551e`.
+- Branch: `feature/sprint-001-functional-mvp`; context commit: `5e1ce34348df9013998bc9cd46b00b1223fd0171`.
 - Working tree at capture: `clean`.
 - Commit containing this checkpoint is derived from Git after the artifact is committed; it is not embedded here.
 - Persistence: `local`; local revision `1`.
@@ -53,9 +53,7 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Blockers and pending work
 
-- S000-G3-LIFECYCLE — Faltan transiciones canónicas de sprint, tareas, evidencia y reviews; G3 pre_close aún está bloqueado. (owner: Product Owner / implementer; recovery: Aplicar transiciones permitidas sobre evidencia y bundle vigentes; re-evaluar G3.)
-- G2-PUBLISH-ENGINE — SpecForge local deja el control de permisos externos en NEEDS_REVIEW aunque la conexión GitHub informa admin. (owner: Product Owner / architect; recovery: Registrar verificación externa sin alterar el evaluador; publicar solo si política permite resolver el NEEDS_REVIEW.)
-- S001-ACCEPTANCE — No hay aceptación independiente S001; autorización de trabajo no equivale a aceptación. (owner: Product Owner; recovery: Revisar evidencias exactas del MVP y emitir decisión canónica.)
+- No active implementation blockers recorded.
 - Registrar transiciones de S000 y evaluar G3 pre_close/final_close. (owner: Implementer; phase: S000 lifecycle)
 - Resolver la interpretación del NEEDS_REVIEW de G2 para publicación, sin alterar SpecForge. (owner: Product Owner / architect; phase: publication)
 - Evaluar criterios MVP y registrar aceptación solo si la revisión independiente lo permite. (owner: Product Owner; phase: S001 acceptance)
