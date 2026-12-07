@@ -4,10 +4,10 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Identity and Git
 
-- Checkpoint: `chk-a3d8c2c74003` (schema 1.0).
-- Created (UTC): `2026-12-07T02:44:13Z`.
+- Checkpoint: `chk-b6a0cfbdd001` (schema 1.0).
+- Created (UTC): `2026-12-07T02:48:30Z`.
 - Project: `pipelineforge`; repository: `https://github.com/SalvadorAndrade/pipelineforge.git`.
-- Branch: `feature/sprint-001-functional-mvp`; context commit: `149995d3de59fcdfaf9cb1b7b28575ea825151aa`.
+- Branch: `feature/sprint-001-functional-mvp`; context commit: `52171b174f5f2c1daf9aa077aa9a2091ab492c38`.
 - Working tree at capture: `clean`.
 - Commit containing this checkpoint is derived from Git after the artifact is committed; it is not embedded here.
 - Persistence: `local`; local revision `1`.
@@ -16,7 +16,7 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 - Session: `pipelineforge-consolidated-release-preparation`; role: `implementer`.
 - Sprint/task: `S001` / `unspecified`.
-- Objective: Completar la revisión final de S001 y preparar squash merge condicionado a aceptación canónica y gates de integración; no iniciar S002 ni publicar release.
+- Objective: Completar aceptación y gates de integración de S001 y preparar squash merge condicional PR #1; detener antes del merge si falta cualquier review o transición canónica.
 
 ## Authorized scope and references
 
@@ -31,10 +31,12 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Evidence
 
-- [passed/command] Spec r5 READY, S001 plan r4 VALID, EVD r4 VALID y trace audit READY. (`docs/operations/sprint-001-model-validation.json`)
-- [pending/artifact] Plantilla lista; tres reviews PO requeridas cubren las CA obligatorias asignadas a tasks. (`docs/operations/sprint-001-po-acceptance-decision-template.md`)
-- [informational/command] Reutiliza la suite anterior reportada (10/10); no se repitió. (`docs/operations/sprint-001-validation.json`)
-- [passed/command] Wheel v0.1.0 construido localmente, sin publicarlo. (`docs/operations/package-build.json`)
+- [passed/command] Spec r5 READY, plan r4 VALID, EVD r4 VALID, trace READY. (`docs/operations/sprint-001-model-validation.json`)
+- [failed/command] G3 pre_close bloqueado por tres tasks sin reviews/aceptación y estado sprint proposed. (`docs/operations/sprint-001-g3-preclose-result.json`)
+- [pending/artifact] Tres reviews PO con decisiones CA exactas pendientes. (`docs/operations/sprint-001-po-acceptance-decision-template.md`)
+- [failed/command] La transición preview valida, pero apply devuelve STALE por comparación contra historial de todos los sprints. (`docs/operations/sprint-001-transition-lifecycle-blocker.md`)
+- [passed/command] GitHub permite squash; main no está protegido ni hay rulesets, reviews ni checks; repo y metadata verificados. (`docs/operations/github-publication-access-verification.json`)
+- [informational/command] 10/10 tests en registro previo; sin suite redundante nueva. (`docs/operations/sprint-001-validation.json`)
 
 ## Changes and unpersisted information
 
@@ -53,10 +55,10 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 ## Blockers and pending work
 
 - No active implementation blockers recorded.
-- Product Owner debe registrar las decisiones CA-001..CA-007 en reviews canónicas exactas; ninguna decisión se ha fabricado. (owner: Product Owner; phase: S001 acceptance)
-- Después de las reviews, ejecutar transiciones de aceptación y reevaluar G3 pre_close/final_close de S001. (owner: Product Owner / implementer; phase: S001 closure)
-- Verificar reglas GitHub de main y estado requerido del PR; squash merge solo tras gates. (owner: Implementer; phase: integration)
-- S002 no iniciado; v0.1.0 release no etiquetado ni publicado. (owner: Product Owner / implementer; phase: release)
+- Product Owner debe crear tres REV-* auténticas y decidir CA-001..CA-007 accepted/rejected con rationale por criterio. (owner: Product Owner; phase: S001 acceptance)
+- SpecForge Core v0.1.0 no puede aplicar S001 transitions cuando el directorio canónico contiene historial S000; no modificar el Core. (owner: SpecForge maintainer / Product Owner; phase: S001 lifecycle)
+- Reevaluar G3 pre_close/final_close y aceptar/cerrar S001 solo con reviews/transiciones oficiales. (owner: Product Owner / implementer; phase: S001 closure)
+- PR #1 merge pendiente de criterios de aceptación y controles; S002 no iniciado. (owner: Product Owner / implementer; phase: integration)
 
 ## Constraints
 
