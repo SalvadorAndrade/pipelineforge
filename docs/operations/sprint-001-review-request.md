@@ -1,16 +1,25 @@
-# Solicitud de review de aceptación — Sprint 001
+# Solicitud de revisión de aceptación — Sprint 001
 
-**Estado:** preparado para revisión independiente; S001 no está aceptado ni cerrado.
+**Estado:** evidencias preparadas para revisión; S001 no está aceptado ni cerrado.
 
-## Artefactos a revisar
+## Artefactos canónicos
 
-1. `EVD-S001-CORE-r1.json` y `TEST-S001-CORE-r1.json` para CA-001, CA-002, CA-003, CA-004 y CA-007.
-2. `EVD-S001-OUTPUTS-r1.json` y `TEST-S001-OUTPUTS-r1.json` para CA-005, CA-006 y CA-007.
-3. `EVD-S001-VALIDATION-r1.json` y `TEST-S001-E2E-r1.json` para la cobertura del MVP y los límites documentados.
-4. `docs/operations/sprint-001-validation.json`, `docs/operations/sprint-001-validation.md`, `README.md`, `README.en.md`, `docs/assets/`, `docs/case-study.es.md`, `docs/case-study.en.md`, `CHANGELOG.md` y `docs/releases/v0.1.0.md`.
+1. `.specforge/records/sprints/S001-r3.json` — plan vigente, con `TASK-S001-CORE`, `TASK-S001-OUTPUTS` y `TASK-S001-VALIDATION`.
+2. `.specforge/records/tests/TEST-S001-CORE-r2.json`, `TEST-S001-OUTPUTS-r2.json` y `TEST-S001-E2E-r2.json`.
+3. `.specforge/records/evidence/EVD-S001-CORE-r3.json`, `EVD-S001-OUTPUTS-r3.json` y `EVD-S001-VALIDATION-r3.json`.
+4. `docs/operations/sprint-001-g3-review-bundle.json` y el resultado actual de `specforge trace audit`.
+5. `docs/operations/sprint-001-validation.json` y `.md`, README bilingüe, `docs/assets/`, estudios de caso, changelog y notas de release en borrador.
 
-## Decisión requerida
+## Decisión requerida del Product Owner
 
-Para cada criterio CA-001..CA-007, la persona Product Owner debe elegir `accepted` o `rejected` y dejar una justificación específica. La decisión debe registrarse mediante un `REV-*` de SpecForge Core v0.1.0, referenciando el task, EVD y criterio exactos. Una decisión negativa mantiene el criterio pendiente; no se modifica esta review para ocultarla.
+Para CA-001..CA-007, registrar mediante reviews canónicas de SpecForge Core v0.1.0 si cada criterio está `accepted` o `rejected`, con justificación específica, task y evidencia exactos. La autorización de trabajo no sustituye esta decisión funcional. No se han fabricado reviews ni transiciones de aceptación.
 
-La autorización consolidada permite preparar estos artefactos, pero no declara aceptación funcional S001. No completar las reviews ni transiciones S001 por anticipado.
+Aclarar también la semántica de cierre: el catálogo vigente marca CA-001..CA-007 como `mandatory: false`, mientras los tres tasks S001 declaran `required_for_closure: true`. La persona Product Owner debe confirmar si esos criterios son obligatorios para el cierre o si el plan debe reflejar otra interpretación. No se alteró el catálogo para forzar READY.
+
+## Bloqueo técnico reproducible
+
+El `trace audit` con SpecForge Core v0.1.0 valida individualmente cada `specification_ref` de un task como si tuviera que cubrir todos los requirements y criterios del task. El plan vigente distribuye correctamente los criterios por especificación (por ejemplo, SPEC-PF-001 cubre CA-001/CA-002 y SPEC-PF-002 cubre CA-003/CA-004); el evaluador emite `TASK_SPEC_REQUIREMENT_MISMATCH` y `TASK_SPEC_CRITERION_MISMATCH` por esa comparación individual. No se modificó SpecForge Core ni se amplió artificialmente cada especificación para ocultar el resultado.
+
+## Estado de aceptación
+
+Los tres registros EVD r3 validan como `VALID` y trazan a revisiones aprobadas r3, tests r2 y el plan S001 r3. Reutilizan el reporte de validación existente (10/10 tests reportados allí); no afirman una nueva ejecución. La traza total permanece `BLOCKED` por las inconsistencias descritas y porque todavía no hay reviews independientes/PO de S001. Por tanto, no se solicitó ni registró el cierre S001.

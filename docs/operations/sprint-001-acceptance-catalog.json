@@ -1,0 +1,164 @@
+{
+  "catalog_revision": 11,
+  "criteria": [
+    {
+      "applicability": "applicable",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+        }
+      ],
+      "id": "CA-001",
+      "mandatory": false,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "v0.1.0"
+      },
+      "revision": 1,
+      "statement": "Static local discovery and audit do not execute repository code and expose evidence and limitations.",
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ]
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+        }
+      ],
+      "id": "CA-002",
+      "mandatory": false,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "v0.1.0"
+      },
+      "revision": 1,
+      "statement": "Every finding has a stable identifier, evidence, location, severity, confidence, impact, recommendation and relevant trade-offs.",
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ]
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+        }
+      ],
+      "id": "CA-003",
+      "mandatory": false,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "v0.1.0"
+      },
+      "revision": 1,
+      "statement": "Costs distinguish observed, estimated, simulated and incremental values and preserve source and date for rates.",
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ]
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+        }
+      ],
+      "id": "CA-004",
+      "mandatory": false,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "v0.1.0"
+      },
+      "revision": 1,
+      "statement": "Scenario comparisons retain quality, security and developer wait-time factors.",
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ]
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+        }
+      ],
+      "id": "CA-005",
+      "mandatory": false,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "v0.1.0"
+      },
+      "revision": 1,
+      "statement": "The HTML dashboard is self-contained and works offline.",
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ]
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+        }
+      ],
+      "id": "CA-006",
+      "mandatory": false,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "v0.1.0"
+      },
+      "revision": 1,
+      "statement": "Dashboard output is sanitized and the simulator recalculates locally.",
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ]
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+        }
+      ],
+      "id": "CA-007",
+      "mandatory": false,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "v0.1.0"
+      },
+      "revision": 1,
+      "statement": "Repository writes require explicit scoped authorization; infrastructure and deployment are excluded.",
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ]
+    }
+  ],
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "schema_version": "1.0.0"
+}

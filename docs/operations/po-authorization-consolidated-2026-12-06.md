@@ -1,6 +1,6 @@
 # Registro de autorización y decisiones del Product Owner
 
-**Fecha declarada:** 2026-12-06 (America/Mexico_City)  
+**Fecha declarada:** 2026-12-06 (America/Mexico_City)
 **Fuente:** instrucción consolidada adjunta directamente por el Product Owner en la conversación de Codex. Este registro conserva la declaración recibida; no es una firma digital ni una autenticación de identidad.
 
 ## Decisiones
