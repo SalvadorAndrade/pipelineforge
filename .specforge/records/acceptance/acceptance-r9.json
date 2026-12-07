@@ -1,0 +1,428 @@
+{
+  "catalog_revision": 9,
+  "criteria": [
+    {
+      "applicability": "applicable",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+        }
+      ],
+      "id": "CA-001",
+      "mandatory": false,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "v0.1.0"
+      },
+      "revision": 1,
+      "statement": "Static local discovery and audit do not execute repository code and expose evidence and limitations.",
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ]
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+        }
+      ],
+      "id": "CA-002",
+      "mandatory": false,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "v0.1.0"
+      },
+      "revision": 1,
+      "statement": "Every finding has a stable identifier, evidence, location, severity, confidence, impact, recommendation and relevant trade-offs.",
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ]
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+        }
+      ],
+      "id": "CA-003",
+      "mandatory": false,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "v0.1.0"
+      },
+      "revision": 1,
+      "statement": "Costs distinguish observed, estimated, simulated and incremental values and preserve source and date for rates.",
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ]
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+        }
+      ],
+      "id": "CA-004",
+      "mandatory": false,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "v0.1.0"
+      },
+      "revision": 1,
+      "statement": "Scenario comparisons retain quality, security and developer wait-time factors.",
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ]
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+        }
+      ],
+      "id": "CA-005",
+      "mandatory": false,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "v0.1.0"
+      },
+      "revision": 1,
+      "statement": "The HTML dashboard is self-contained and works offline.",
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ]
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+        }
+      ],
+      "id": "CA-006",
+      "mandatory": false,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "v0.1.0"
+      },
+      "revision": 1,
+      "statement": "Dashboard output is sanitized and the simulator recalculates locally.",
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ]
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+        }
+      ],
+      "id": "CA-007",
+      "mandatory": false,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "v0.1.0"
+      },
+      "revision": 1,
+      "statement": "Repository writes require explicit scoped authorization; infrastructure and deployment are excluded.",
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ]
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+        },
+        {
+          "path": "docs/architecture/overview.md",
+          "sha256": "1e83b520b6f70c359e3808b16c2ae4357fc04123bc78322f8c0950fbf2adc77d"
+        },
+        {
+          "path": "docs/operations/authorization-architecture-reconciliation.md",
+          "sha256": "246a23159c06104b34b8849a8b4a001e7d85857f38bf8d5579f53c28a76748a4"
+        },
+        {
+          "path": "docs/operations/authorization-architecture-reconciliation.json",
+          "sha256": "4fa0f04f91a0d4ab25a2a38d4b182d791ae8526aa706f4acc9a104bc60a0f765"
+        },
+        {
+          "path": "docs/operations/sprint-000-acceptance.md",
+          "sha256": "b3ade8bff48fba190a509d7acf2939323bcd9e46ec84697e5853dd02fb6178ed"
+        },
+        {
+          "path": "docs/operations/sprint-000-readiness.json",
+          "sha256": "0bb73ad4c33226f0884be4735ab773eb7be3bba72562cfba0f604e7c7aeb143f"
+        },
+        {
+          "path": ".specforge/discovery.json",
+          "sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d"
+        },
+        {
+          "path": ".specforge/manifest.json",
+          "sha256": "3841eac06d70466145cfd40df88fbba73548782c8e4aec7503c23b80df32396b"
+        },
+        {
+          "path": ".specforge/sprint-000.json",
+          "sha256": "7ba1639cb118decefc2af0987b7d5c310338b4cec4c3d7386dc553ed3c4c35b7"
+        },
+        {
+          "path": ".specforge/sprint-001.json",
+          "sha256": "ca5692fda156e1f2874a391caf9115e49441c54bc0cde87e4a54a00ec9f7ae21"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "a5dd8821ce68f44827bddd94de52f07e26777306b3f83fe72ddba1c99d4be2a2"
+        },
+        {
+          "path": "docs/operations/sprint-000-g3-reconciliation.md",
+          "sha256": "fde36f9d8f9451d8c0eda8d610d2d51cd35d3d2df0674afc095207b8aa667114"
+        }
+      ],
+      "id": "CA-S000-01",
+      "mandatory": true,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "S000"
+      },
+      "revision": 6,
+      "statement": "Sprint 000 records the verified repository state, project discovery, risks and unresolved constraints.",
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ]
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+        },
+        {
+          "path": "docs/architecture/overview.md",
+          "sha256": "1e83b520b6f70c359e3808b16c2ae4357fc04123bc78322f8c0950fbf2adc77d"
+        },
+        {
+          "path": "docs/operations/authorization-architecture-reconciliation.md",
+          "sha256": "246a23159c06104b34b8849a8b4a001e7d85857f38bf8d5579f53c28a76748a4"
+        },
+        {
+          "path": "docs/operations/authorization-architecture-reconciliation.json",
+          "sha256": "4fa0f04f91a0d4ab25a2a38d4b182d791ae8526aa706f4acc9a104bc60a0f765"
+        },
+        {
+          "path": "docs/operations/sprint-000-acceptance.md",
+          "sha256": "b3ade8bff48fba190a509d7acf2939323bcd9e46ec84697e5853dd02fb6178ed"
+        },
+        {
+          "path": "docs/operations/sprint-000-readiness.json",
+          "sha256": "0bb73ad4c33226f0884be4735ab773eb7be3bba72562cfba0f604e7c7aeb143f"
+        },
+        {
+          "path": ".specforge/discovery.json",
+          "sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d"
+        },
+        {
+          "path": ".specforge/manifest.json",
+          "sha256": "3841eac06d70466145cfd40df88fbba73548782c8e4aec7503c23b80df32396b"
+        },
+        {
+          "path": ".specforge/sprint-000.json",
+          "sha256": "7ba1639cb118decefc2af0987b7d5c310338b4cec4c3d7386dc553ed3c4c35b7"
+        },
+        {
+          "path": ".specforge/sprint-001.json",
+          "sha256": "ca5692fda156e1f2874a391caf9115e49441c54bc0cde87e4a54a00ec9f7ae21"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "a5dd8821ce68f44827bddd94de52f07e26777306b3f83fe72ddba1c99d4be2a2"
+        },
+        {
+          "path": "docs/operations/sprint-000-g3-reconciliation.md",
+          "sha256": "fde36f9d8f9451d8c0eda8d610d2d51cd35d3d2df0674afc095207b8aa667114"
+        }
+      ],
+      "id": "CA-S000-02",
+      "mandatory": true,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "S000"
+      },
+      "revision": 6,
+      "statement": "Sprint 000 records the SpecForge tag and verifiable evidence without changing SpecForge.",
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ]
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+        },
+        {
+          "path": "docs/architecture/overview.md",
+          "sha256": "1e83b520b6f70c359e3808b16c2ae4357fc04123bc78322f8c0950fbf2adc77d"
+        },
+        {
+          "path": "docs/operations/authorization-architecture-reconciliation.md",
+          "sha256": "246a23159c06104b34b8849a8b4a001e7d85857f38bf8d5579f53c28a76748a4"
+        },
+        {
+          "path": "docs/operations/authorization-architecture-reconciliation.json",
+          "sha256": "4fa0f04f91a0d4ab25a2a38d4b182d791ae8526aa706f4acc9a104bc60a0f765"
+        },
+        {
+          "path": "docs/operations/sprint-000-acceptance.md",
+          "sha256": "b3ade8bff48fba190a509d7acf2939323bcd9e46ec84697e5853dd02fb6178ed"
+        },
+        {
+          "path": "docs/operations/sprint-000-readiness.json",
+          "sha256": "0bb73ad4c33226f0884be4735ab773eb7be3bba72562cfba0f604e7c7aeb143f"
+        },
+        {
+          "path": ".specforge/discovery.json",
+          "sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d"
+        },
+        {
+          "path": ".specforge/manifest.json",
+          "sha256": "3841eac06d70466145cfd40df88fbba73548782c8e4aec7503c23b80df32396b"
+        },
+        {
+          "path": ".specforge/sprint-000.json",
+          "sha256": "7ba1639cb118decefc2af0987b7d5c310338b4cec4c3d7386dc553ed3c4c35b7"
+        },
+        {
+          "path": ".specforge/sprint-001.json",
+          "sha256": "ca5692fda156e1f2874a391caf9115e49441c54bc0cde87e4a54a00ec9f7ae21"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "a5dd8821ce68f44827bddd94de52f07e26777306b3f83fe72ddba1c99d4be2a2"
+        },
+        {
+          "path": "docs/operations/sprint-000-g3-reconciliation.md",
+          "sha256": "fde36f9d8f9451d8c0eda8d610d2d51cd35d3d2df0674afc095207b8aa667114"
+        }
+      ],
+      "id": "CA-S000-03",
+      "mandatory": true,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "S000"
+      },
+      "revision": 6,
+      "statement": "Architecture, decisions, acceptance criteria, roadmap and next-sprint boundary are explicit.",
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ]
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        {
+          "path": "docs/planning/sprint-000.md",
+          "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+        },
+        {
+          "path": "docs/architecture/overview.md",
+          "sha256": "1e83b520b6f70c359e3808b16c2ae4357fc04123bc78322f8c0950fbf2adc77d"
+        },
+        {
+          "path": "docs/operations/authorization-architecture-reconciliation.md",
+          "sha256": "246a23159c06104b34b8849a8b4a001e7d85857f38bf8d5579f53c28a76748a4"
+        },
+        {
+          "path": "docs/operations/authorization-architecture-reconciliation.json",
+          "sha256": "4fa0f04f91a0d4ab25a2a38d4b182d791ae8526aa706f4acc9a104bc60a0f765"
+        },
+        {
+          "path": "docs/operations/sprint-000-acceptance.md",
+          "sha256": "b3ade8bff48fba190a509d7acf2939323bcd9e46ec84697e5853dd02fb6178ed"
+        },
+        {
+          "path": "docs/operations/sprint-000-readiness.json",
+          "sha256": "0bb73ad4c33226f0884be4735ab773eb7be3bba72562cfba0f604e7c7aeb143f"
+        },
+        {
+          "path": ".specforge/discovery.json",
+          "sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d"
+        },
+        {
+          "path": ".specforge/manifest.json",
+          "sha256": "3841eac06d70466145cfd40df88fbba73548782c8e4aec7503c23b80df32396b"
+        },
+        {
+          "path": ".specforge/sprint-000.json",
+          "sha256": "7ba1639cb118decefc2af0987b7d5c310338b4cec4c3d7386dc553ed3c4c35b7"
+        },
+        {
+          "path": ".specforge/sprint-001.json",
+          "sha256": "ca5692fda156e1f2874a391caf9115e49441c54bc0cde87e4a54a00ec9f7ae21"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "a5dd8821ce68f44827bddd94de52f07e26777306b3f83fe72ddba1c99d4be2a2"
+        },
+        {
+          "path": "docs/operations/sprint-000-g3-reconciliation.md",
+          "sha256": "fde36f9d8f9451d8c0eda8d610d2d51cd35d3d2df0674afc095207b8aa667114"
+        }
+      ],
+      "id": "CA-S000-04",
+      "mandatory": true,
+      "namespace": {
+        "kind": "sprint",
+        "scope": "S000"
+      },
+      "revision": 6,
+      "statement": "Sprint plan is traceable and validated by the pinned SpecForge CLI.",
+      "validation_methods": [
+        "documentary",
+        "static",
+        "inspection"
+      ]
+    }
+  ],
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "schema_version": "1.0.0"
+}

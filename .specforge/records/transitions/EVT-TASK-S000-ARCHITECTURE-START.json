@@ -1,0 +1,29 @@
+{
+  "actor": {
+    "identity": "Codex",
+    "role": "architect"
+  },
+  "approval_reference": null,
+  "entity_id": "TASK-S000-ARCHITECTURE",
+  "entity_type": "task",
+  "event_id": "EVT-TASK-S000-ARCHITECTURE-START",
+  "evidence_refs": [],
+  "from_state": "ready",
+  "occurred_at": "2026-12-07T01:54:20Z",
+  "plan_revision": 3,
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "reason": "Aplicación autorizada del lifecycle canónico S000, transición ready -> in_progress, con evidencia vigente.",
+  "recorded_by": {
+    "identity": "Codex",
+    "role": "implementer"
+  },
+  "schema_version": "1.0.0",
+  "scope_revision": "SCOPE-r1",
+  "sequence": 2,
+  "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+  "sprint_id": "S000",
+  "to_state": "in_progress"
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "checked_at": "2026-12-07T02:47:56Z",
+  "source": "GitHub API via authenticated gh CLI; read-only GET requests",
+  "repository": "SalvadorAndrade/pipelineforge",
+  "visibility": "public",
+  "default_branch": "main",
+  "account": "SalvadorAndrade",
+  "effective_permission": "admin",
+  "role_name": "admin",
+  "workflow_count": 0,
+  "workflows": [],
+  "workflows_executed": false,
+  "limitation": "This records the API response, not a cryptographic identity signature or a SpecForge G2 result.",
+  "description": "AI-powered CI/CD architect and FinOps optimizer. Audit, design, and optimize pipelines with interactive offline dashboards.",
+  "topics": [
+    "cicd",
+    "devops",
+    "finops",
+    "github-actions",
+    "pipeline-optimization",
+    "agent-skills",
+    "ai-agents",
+    "codex",
+    "claude-code",
+    "python",
+    "software-architecture",
+    "spec-driven-development",
+    "cost-optimization",
+    "developer-tools"
+  ],
+  "merge_controls": {
+    "squash_merge_allowed": true,
+    "main_branch_protected": false,
+    "repository_rulesets": [],
+    "pr_state": "OPEN",
+    "pr_draft": true,
+    "required_reviews_observed": 0,
+    "status_checks_observed": 0
+  },
+  "actions": {
+    "workflow_count": 0,
+    "runs_count": 0,
+    "actions_executed": false
+  }
+}

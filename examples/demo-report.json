@@ -1,0 +1,574 @@
+{
+  "costs": {
+    "hosted": {
+      "billable_after_included_usd": null,
+      "billable_minutes_per_job": null,
+      "developer_hourly_rate_usd": null,
+      "developer_wait_estimated_usd": null,
+      "developer_wait_hours": null,
+      "estimated_full_monthly_total_usd": null,
+      "estimated_gross_usd": null,
+      "included_usage_usd": null,
+      "jobs_per_run": 1,
+      "minutes_per_job_input": null,
+      "missing_inputs": [
+        "runs_per_month",
+        "minutes_per_job",
+        "runner",
+        "storage_gb_month",
+        "storage_usd_per_gb_month",
+        "developer_wait_hours",
+        "developer_hourly_rate_usd"
+      ],
+      "queried_at": "2026-12-05",
+      "rate_usd_per_minute": null,
+      "runner": null,
+      "runs_per_month": null,
+      "source": "https://docs.github.com/en/billing/reference/actions-runner-pricing",
+      "status": "unknown",
+      "storage_estimated_usd": null,
+      "storage_gb_month": null,
+      "storage_rate_usd_per_gb_month": null,
+      "total_billable_minutes_estimated": null,
+      "visibility_policy_applied": "account_quota_unknown_or_supplied"
+    },
+    "pricing_snapshot": {
+      "currency": "USD",
+      "hosted_standard_rates_usd_per_minute": {
+        "macos-15": 0.062,
+        "macos-15-intel": 0.062,
+        "macos-26": 0.062,
+        "macos-26-intel": 0.062,
+        "macos-latest": 0.062,
+        "ubuntu-22.04": 0.006,
+        "ubuntu-22.04-arm": 0.005,
+        "ubuntu-24.04": 0.006,
+        "ubuntu-24.04-arm": 0.005,
+        "ubuntu-26.04": 0.006,
+        "ubuntu-26.04-arm": 0.005,
+        "ubuntu-latest": 0.006,
+        "ubuntu-slim": 0.002,
+        "windows-11-arm": 0.008,
+        "windows-11-vs2026-arm": 0.008,
+        "windows-2022": 0.01,
+        "windows-2025": 0.01,
+        "windows-2025-vs2026": 0.01,
+        "windows-latest": 0.01,
+        "xcode-27": 0.062
+      },
+      "license_note": "Pricing facts linked to official public documentation; recheck before use because rates and policies change.",
+      "policy_notes": [
+        "Standard GitHub-hosted runner usage is free for public repositories, including ubuntu-slim; larger runners are not free for public repositories.",
+        "Self-hosted runner minutes have no GitHub runner-minute charge; operating costs remain separate.",
+        "Private repository included compute usage, cache and storage depend on account plan and remain unknown unless supplied.",
+        "Larger runners and custom-image/storage SKUs are not modeled by this snapshot."
+      ],
+      "queried_at": "2026-12-05",
+      "rounding": "GitHub rounds each job's minutes up to the next whole minute.",
+      "source": "https://docs.github.com/en/billing/reference/actions-runner-pricing",
+      "unit": "runner minute",
+      "usage_policy_source": "https://docs.github.com/en/actions/concepts/billing-and-usage"
+    },
+    "self_hosted": {
+      "estimated_monthly_usd": null,
+      "missing_inputs": [
+        "monthly_hardware_usd",
+        "electricity_kwh",
+        "electricity_usd_per_kwh",
+        "maintenance_hours",
+        "hourly_rate_usd"
+      ],
+      "note": "GitHub runner-minute charge is zero for self-hosted; operating cost is unknown until inputs are supplied.",
+      "runner_minutes_github_charge_usd": 0.0,
+      "status": "unknown"
+    },
+    "strategies": [
+      {
+        "cost_usd": null,
+        "status": "unknown",
+        "strategy": "Cloud hosted",
+        "tradeoffs": "Low operations burden; quota, queue and runner availability depend on account and platform."
+      },
+      {
+        "cost_usd": null,
+        "status": "unknown",
+        "strategy": "Self-hosted",
+        "tradeoffs": "Can offer local control; hardware, maintenance, isolation, availability and wait time must be counted."
+      },
+      {
+        "cost_usd": null,
+        "status": "unknown",
+        "strategy": "Hybrid",
+        "tradeoffs": "Use hosted for untrusted or bursty work and isolated own runners only for eligible workloads; split usage is not supplied."
+      }
+    ]
+  },
+  "data_labels": {
+    "findings": "static_evidence_and_inference",
+    "simulation": "not_actual_usage",
+    "usage": "unknown_unless_metrics_requested"
+  },
+  "discovery": {
+    "file_count": 4,
+    "file_limit_reached": false,
+    "has_tests": true,
+    "root_name": "sample-repository",
+    "stacks": [
+      "python"
+    ],
+    "test_signals": [
+      "tests/test_sample.py"
+    ],
+    "workflow_count": 2,
+    "workflows": [
+      ".github/workflows/ci.yml",
+      ".github/workflows/unsafe.yml"
+    ]
+  },
+  "findings": [
+    {
+      "confidence": "high",
+      "evidence": "Top-level permissions is write-all.",
+      "id": "PF-PERMISSIONS-WRITE-ALL-0350a79a",
+      "impact": "Every supported token permission may be writable.",
+      "kind": "fact",
+      "location": {
+        "file": ".github/workflows/unsafe.yml",
+        "line": 10
+      },
+      "recommendation": "Declare only required permissions, preferably read-only by default.",
+      "rollback": null,
+      "rule": "permissions-write-all",
+      "severity": "high",
+      "tradeoffs": "Jobs that publish artifacts/releases may need narrow job-level write scopes."
+    },
+    {
+      "confidence": "high",
+      "evidence": "Workflow subscribes to pull_request_target.",
+      "id": "PF-PULL-REQUEST-TARGET-0fbf0932",
+      "impact": "This event runs with base-repository context and requires careful handling of untrusted PR content.",
+      "kind": "fact",
+      "location": {
+        "file": ".github/workflows/unsafe.yml",
+        "line": 2
+      },
+      "recommendation": "Avoid checking out or executing fork code with privileged context; prefer pull_request where possible.",
+      "rollback": null,
+      "rule": "pull-request-target",
+      "severity": "high",
+      "tradeoffs": "Changing events can affect labeling/comment automation."
+    },
+    {
+      "confidence": "medium",
+      "evidence": "Job 'test' uses self-hosted runner on a workflow with pull request events.",
+      "id": "PF-SELF-HOSTED-UNTRUSTED-PR-f94ca871",
+      "impact": "Untrusted PR code may reach persistent infrastructure or secrets.",
+      "kind": "inference",
+      "location": {
+        "file": ".github/workflows/unsafe.yml",
+        "line": 5
+      },
+      "recommendation": "Use ephemeral isolated runners and restrict fork PRs; never expose privileged credentials to untrusted code.",
+      "rollback": null,
+      "rule": "self-hosted-untrusted-pr",
+      "severity": "high",
+      "tradeoffs": "Isolation increases setup and operating cost."
+    },
+    {
+      "confidence": "medium",
+      "evidence": "A run command interpolates pull request or issue text from github.event.",
+      "id": "PF-UNTRUSTED-EXPRESSION-SHELL-3107e4a7",
+      "impact": "Untrusted event text may become shell syntax.",
+      "kind": "inference",
+      "location": {
+        "file": ".github/workflows/unsafe.yml",
+        "line": 9
+      },
+      "recommendation": "Pass the value through an environment variable and quote it; avoid pull_request_target execution of fork code.",
+      "rollback": null,
+      "rule": "untrusted-expression-shell",
+      "severity": "high",
+      "tradeoffs": "Changing the command interface may require script adjustments."
+    },
+    {
+      "confidence": "high",
+      "evidence": "No top-level concurrency block is present.",
+      "id": "PF-MISSING-CONCURRENCY-570c1d4f",
+      "impact": "Superseded runs may consume runner time and delay useful feedback.",
+      "kind": "fact",
+      "location": {
+        "file": ".github/workflows/unsafe.yml",
+        "line": null
+      },
+      "recommendation": "Add a concurrency group keyed by workflow and ref, with cancel-in-progress for safe CI jobs.",
+      "rollback": null,
+      "rule": "missing-concurrency",
+      "severity": "medium",
+      "tradeoffs": "Do not cancel deployments or release jobs without checking their side effects."
+    },
+    {
+      "confidence": "high",
+      "evidence": "No top-level concurrency block is present.",
+      "id": "PF-MISSING-CONCURRENCY-9bd1c767",
+      "impact": "Superseded runs may consume runner time and delay useful feedback.",
+      "kind": "fact",
+      "location": {
+        "file": ".github/workflows/ci.yml",
+        "line": null
+      },
+      "recommendation": "Add a concurrency group keyed by workflow and ref, with cancel-in-progress for safe CI jobs.",
+      "rollback": null,
+      "rule": "missing-concurrency",
+      "severity": "medium",
+      "tradeoffs": "Do not cancel deployments or release jobs without checking their side effects."
+    },
+    {
+      "confidence": "high",
+      "evidence": "Job 'test' has no timeout-minutes.",
+      "id": "PF-MISSING-TIMEOUT-80cc9683",
+      "impact": "Hung jobs can consume capacity indefinitely within platform limits.",
+      "kind": "fact",
+      "location": {
+        "file": ".github/workflows/unsafe.yml",
+        "line": 5
+      },
+      "recommendation": "Set a job-specific timeout based on observed duration.",
+      "rollback": null,
+      "rule": "missing-timeout",
+      "severity": "medium",
+      "tradeoffs": "Too-low limits can cancel legitimate slow runs."
+    },
+    {
+      "confidence": "high",
+      "evidence": "Job '</script><img src=x onerror=alert(1)>' has no timeout-minutes.",
+      "id": "PF-MISSING-TIMEOUT-f62676c9",
+      "impact": "Hung jobs can consume capacity indefinitely within platform limits.",
+      "kind": "fact",
+      "location": {
+        "file": ".github/workflows/ci.yml",
+        "line": 7
+      },
+      "recommendation": "Set a job-specific timeout based on observed duration.",
+      "rollback": null,
+      "rule": "missing-timeout",
+      "severity": "medium",
+      "tradeoffs": "Too-low limits can cancel legitimate slow runs."
+    },
+    {
+      "confidence": "high",
+      "evidence": "Action reference 'actions/checkout' in job '</script><img src=x onerror=alert(1)>', step 1, is not pinned to a full commit SHA.",
+      "id": "PF-UNPINNED-ACTION-0053486c",
+      "impact": "A movable tag can change code between runs.",
+      "kind": "fact",
+      "location": {
+        "file": ".github/workflows/ci.yml",
+        "line": 10
+      },
+      "recommendation": "Pin third-party actions to a reviewed full commit SHA and update intentionally.",
+      "rollback": null,
+      "rule": "unpinned-action",
+      "severity": "medium",
+      "tradeoffs": "SHA pins need a maintenance process for security updates."
+    },
+    {
+      "confidence": "high",
+      "evidence": "Action reference 'actions/setup-python' in job '</script><img src=x onerror=alert(1)>', step 2, is not pinned to a full commit SHA.",
+      "id": "PF-UNPINNED-ACTION-408bb934",
+      "impact": "A movable tag can change code between runs.",
+      "kind": "fact",
+      "location": {
+        "file": ".github/workflows/ci.yml",
+        "line": 11
+      },
+      "recommendation": "Pin third-party actions to a reviewed full commit SHA and update intentionally.",
+      "rollback": null,
+      "rule": "unpinned-action",
+      "severity": "medium",
+      "tradeoffs": "SHA pins need a maintenance process for security updates."
+    },
+    {
+      "confidence": "high",
+      "evidence": "Action reference 'actions/upload-artifact' in job '</script><img src=x onerror=alert(1)>', step 4, is not pinned to a full commit SHA.",
+      "id": "PF-UNPINNED-ACTION-b504760a",
+      "impact": "A movable tag can change code between runs.",
+      "kind": "fact",
+      "location": {
+        "file": ".github/workflows/ci.yml",
+        "line": 16
+      },
+      "recommendation": "Pin third-party actions to a reviewed full commit SHA and update intentionally.",
+      "rollback": null,
+      "rule": "unpinned-action",
+      "severity": "medium",
+      "tradeoffs": "SHA pins need a maintenance process for security updates."
+    },
+    {
+      "confidence": "high",
+      "evidence": "Artifact retention is 45 days.",
+      "id": "PF-ARTIFACT-RETENTION-42a44000",
+      "impact": "Long retention can increase storage usage.",
+      "kind": "fact",
+      "location": {
+        "file": ".github/workflows/ci.yml",
+        "line": 6
+      },
+      "recommendation": "Use the shortest period compatible with audit and recovery needs.",
+      "rollback": null,
+      "rule": "artifact-retention",
+      "severity": "low",
+      "tradeoffs": "Short retention can remove artifacts needed for investigation."
+    },
+    {
+      "confidence": "medium",
+      "evidence": "Language setup action is present and no cache configuration was found.",
+      "id": "PF-CACHE-ABSENT-f6725942",
+      "impact": "Dependency downloads can repeat across runs.",
+      "kind": "inference",
+      "location": {
+        "file": ".github/workflows/ci.yml",
+        "line": null
+      },
+      "recommendation": "Evaluate the setup action's built-in cache or actions/cache with a lockfile key.",
+      "rollback": null,
+      "rule": "cache-absent",
+      "severity": "low",
+      "tradeoffs": "Cache invalidation and platform-specific keys need maintenance."
+    },
+    {
+      "confidence": "medium",
+      "evidence": "Workflow subscribes to both push and pull_request.",
+      "id": "PF-DUPLICATE-TRIGGER-1bf72476",
+      "impact": "The same commit may run more than once depending on branch/event behavior.",
+      "kind": "inference",
+      "location": {
+        "file": ".github/workflows/ci.yml",
+        "line": 2
+      },
+      "recommendation": "Check whether both events are needed; consider path/branch filters or a single source of truth.",
+      "rollback": null,
+      "rule": "duplicate-trigger",
+      "severity": "low",
+      "tradeoffs": "Removing an event can reduce feedback coverage."
+    },
+    {
+      "confidence": "low",
+      "evidence": "Workflow does not declare token permissions.",
+      "id": "PF-PERMISSIONS-IMPLICIT-e02c8676",
+      "impact": "Effective defaults depend on repository or organization policy.",
+      "kind": "inference",
+      "location": {
+        "file": ".github/workflows/ci.yml",
+        "line": null
+      },
+      "recommendation": "Set explicit least-privilege permissions after confirming required operations.",
+      "rollback": null,
+      "rule": "permissions-implicit",
+      "severity": "low",
+      "tradeoffs": "A read-only declaration may require narrow write permissions for release jobs."
+    },
+    {
+      "confidence": "low",
+      "evidence": "Repository test signals exist, but no job/step name or run command clearly invokes tests.",
+      "id": "PF-TESTS-NOT-IN-WORKFLOW-dcfba0f4",
+      "impact": "The workflow may omit required test validation; custom scripts may not be recognized.",
+      "kind": "inference",
+      "location": {
+        "file": ".github/workflows/unsafe.yml",
+        "line": 4
+      },
+      "recommendation": "Confirm the actual test command and make the required check visible in pull request feedback.",
+      "rollback": null,
+      "rule": "tests-not-in-workflow",
+      "severity": "low",
+      "tradeoffs": "Naming-based detection can miss wrapper scripts or custom commands."
+    }
+  ],
+  "infrastructure_assessment": {
+    "inputs_required": [
+      "monthly_hardware_usd",
+      "electricity_kwh",
+      "electricity_usd_per_kwh",
+      "maintenance_hours",
+      "hourly_rate_usd"
+    ],
+    "security_note": "Do not route untrusted pull request code to persistent privileged runners; isolate and make ephemeral runners where possible.",
+    "status": "operator_input_required"
+  },
+  "limitations": [
+    "Static inspection does not execute workflows or prove runtime behavior.",
+    "Missing account plan, included balance, storage and unobserved run history remain unknown.",
+    "Self-hosted cost omits availability, security, replacement and incident exposure unless separately modeled.",
+    "Rule findings are advisory; validate context before changing a pipeline."
+  ],
+  "metrics": {
+    "status": "not_requested"
+  },
+  "mode": "static_local_analysis",
+  "pipeline_design": {
+    "criticality": "unknown",
+    "inputs": {
+      "hosted_cost_status": "unknown",
+      "self_hosted_cost_status": "unknown"
+    },
+    "monthly_budget_usd": null,
+    "rationale": "Static YAML cannot establish a safe cheapest strategy or developer queue impact.",
+    "recommendation": "Criticality or budget is missing; keep the current workflow and gather only the inputs that change the choice."
+  },
+  "proposed_workflow_yaml": "# PROPOSAL ONLY — official action SHAs checked 2026-12-05; verify runtime and commands before use.\nname: CI proposal\non:\n  pull_request:\n  push:\n    branches: [main]\npermissions:\n  contents: read\nconcurrency:\n  group: ci-${{ github.workflow }}-${{ github.ref }}\n  cancel-in-progress: true\njobs:\n  test:\n    runs-on: ubuntu-latest\n    timeout-minutes: 15\n    steps:\n      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1\n      - name: Set up toolchain\n        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0\n        with:\n          python-version: REPLACE_WITH_REVIEWED_VERSION\n      - name: Install dependencies\n        run: REPLACE_WITH_REVIEWED_INSTALL_COMMAND\n      - name: Run tests\n        run: REPLACE_WITH_REVIEWED_TEST_COMMAND\n",
+  "quality_guidance": [
+    "Keep deterministic lint, type and critical unit tests in pull request feedback.",
+    "Use authorized run metrics before moving slower suites to a schedule; YAML alone cannot establish event frequency or wasted minutes.",
+    "Preserve security checks and required validations when optimizing cost."
+  ],
+  "remediation_plan": [
+    {
+      "action": "Declare only required permissions, preferably read-only by default.",
+      "finding_id": "PF-PERMISSIONS-WRITE-ALL-0350a79a",
+      "priority": "high",
+      "step": 1,
+      "tradeoffs": "Jobs that publish artifacts/releases may need narrow job-level write scopes."
+    },
+    {
+      "action": "Avoid checking out or executing fork code with privileged context; prefer pull_request where possible.",
+      "finding_id": "PF-PULL-REQUEST-TARGET-0fbf0932",
+      "priority": "high",
+      "step": 2,
+      "tradeoffs": "Changing events can affect labeling/comment automation."
+    },
+    {
+      "action": "Use ephemeral isolated runners and restrict fork PRs; never expose privileged credentials to untrusted code.",
+      "finding_id": "PF-SELF-HOSTED-UNTRUSTED-PR-f94ca871",
+      "priority": "high",
+      "step": 3,
+      "tradeoffs": "Isolation increases setup and operating cost."
+    },
+    {
+      "action": "Pass the value through an environment variable and quote it; avoid pull_request_target execution of fork code.",
+      "finding_id": "PF-UNTRUSTED-EXPRESSION-SHELL-3107e4a7",
+      "priority": "high",
+      "step": 4,
+      "tradeoffs": "Changing the command interface may require script adjustments."
+    },
+    {
+      "action": "Add a concurrency group keyed by workflow and ref, with cancel-in-progress for safe CI jobs.",
+      "finding_id": "PF-MISSING-CONCURRENCY-570c1d4f",
+      "priority": "medium",
+      "step": 5,
+      "tradeoffs": "Do not cancel deployments or release jobs without checking their side effects."
+    },
+    {
+      "action": "Add a concurrency group keyed by workflow and ref, with cancel-in-progress for safe CI jobs.",
+      "finding_id": "PF-MISSING-CONCURRENCY-9bd1c767",
+      "priority": "medium",
+      "step": 6,
+      "tradeoffs": "Do not cancel deployments or release jobs without checking their side effects."
+    },
+    {
+      "action": "Set a job-specific timeout based on observed duration.",
+      "finding_id": "PF-MISSING-TIMEOUT-80cc9683",
+      "priority": "medium",
+      "step": 7,
+      "tradeoffs": "Too-low limits can cancel legitimate slow runs."
+    },
+    {
+      "action": "Set a job-specific timeout based on observed duration.",
+      "finding_id": "PF-MISSING-TIMEOUT-f62676c9",
+      "priority": "medium",
+      "step": 8,
+      "tradeoffs": "Too-low limits can cancel legitimate slow runs."
+    },
+    {
+      "action": "Pin third-party actions to a reviewed full commit SHA and update intentionally.",
+      "finding_id": "PF-UNPINNED-ACTION-0053486c",
+      "priority": "medium",
+      "step": 9,
+      "tradeoffs": "SHA pins need a maintenance process for security updates."
+    },
+    {
+      "action": "Pin third-party actions to a reviewed full commit SHA and update intentionally.",
+      "finding_id": "PF-UNPINNED-ACTION-408bb934",
+      "priority": "medium",
+      "step": 10,
+      "tradeoffs": "SHA pins need a maintenance process for security updates."
+    },
+    {
+      "action": "Pin third-party actions to a reviewed full commit SHA and update intentionally.",
+      "finding_id": "PF-UNPINNED-ACTION-b504760a",
+      "priority": "medium",
+      "step": 11,
+      "tradeoffs": "SHA pins need a maintenance process for security updates."
+    },
+    {
+      "action": "Use the shortest period compatible with audit and recovery needs.",
+      "finding_id": "PF-ARTIFACT-RETENTION-42a44000",
+      "priority": "low",
+      "step": 12,
+      "tradeoffs": "Short retention can remove artifacts needed for investigation."
+    },
+    {
+      "action": "Evaluate the setup action's built-in cache or actions/cache with a lockfile key.",
+      "finding_id": "PF-CACHE-ABSENT-f6725942",
+      "priority": "low",
+      "step": 13,
+      "tradeoffs": "Cache invalidation and platform-specific keys need maintenance."
+    },
+    {
+      "action": "Check whether both events are needed; consider path/branch filters or a single source of truth.",
+      "finding_id": "PF-DUPLICATE-TRIGGER-1bf72476",
+      "priority": "low",
+      "step": 14,
+      "tradeoffs": "Removing an event can reduce feedback coverage."
+    },
+    {
+      "action": "Set explicit least-privilege permissions after confirming required operations.",
+      "finding_id": "PF-PERMISSIONS-IMPLICIT-e02c8676",
+      "priority": "low",
+      "step": 15,
+      "tradeoffs": "A read-only declaration may require narrow write permissions for release jobs."
+    },
+    {
+      "action": "Confirm the actual test command and make the required check visible in pull request feedback.",
+      "finding_id": "PF-TESTS-NOT-IN-WORKFLOW-dcfba0f4",
+      "priority": "low",
+      "step": 16,
+      "tradeoffs": "Naming-based detection can miss wrapper scripts or custom commands."
+    }
+  ],
+  "schema_version": "1.0",
+  "target": {
+    "name": "sample-repository"
+  },
+  "tool": {
+    "name": "PipelineForge",
+    "version": "0.1.0"
+  },
+  "workflows": [
+    {
+      "events": [
+        "pull_request",
+        "push"
+      ],
+      "job_count": 1,
+      "job_names": [
+        "</script><img src=x onerror=alert(1)>"
+      ],
+      "path": ".github/workflows/ci.yml",
+      "status": "parsed"
+    },
+    {
+      "events": [
+        "pull_request_target"
+      ],
+      "job_count": 1,
+      "job_names": [
+        "test"
+      ],
+      "path": ".github/workflows/unsafe.yml",
+      "status": "parsed"
+    }
+  ],
+  "write_policy": {
+    "implement_mode": "proposal_only",
+    "target_repository_modified": false
+  }
+}

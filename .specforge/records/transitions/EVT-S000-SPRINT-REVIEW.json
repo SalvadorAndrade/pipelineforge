@@ -1,0 +1,29 @@
+{
+  "actor": {
+    "identity": "Product Owner",
+    "role": "reviewer"
+  },
+  "approval_reference": null,
+  "entity_id": "S000",
+  "entity_type": "sprint",
+  "event_id": "EVT-S000-SPRINT-REVIEW",
+  "evidence_refs": [],
+  "from_state": "active",
+  "occurred_at": "2026-12-07T01:54:23Z",
+  "plan_revision": 3,
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "reason": "Aplicación autorizada del lifecycle canónico S000, transición active -> review, con evidencia vigente.",
+  "recorded_by": {
+    "identity": "Codex",
+    "role": "implementer"
+  },
+  "schema_version": "1.0.0",
+  "scope_revision": "SCOPE-r1",
+  "sequence": 4,
+  "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+  "sprint_id": "S000",
+  "to_state": "review"
+}

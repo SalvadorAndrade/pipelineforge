@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "status": "passed",
+  "command": "/opt/homebrew/bin/python3.12 -m pip wheel --no-deps --wheel-dir /tmp/pipelineforge-v0.1.0-dist .",
+  "python": "3.12.13",
+  "distribution": "pipelineforge",
+  "version": "0.1.0",
+  "file_name": "pipelineforge-0.1.0-py3-none-any.whl",
+  "bytes": 34691,
+  "sha256": "5b668042c54c8743afa222bdd013adb95f6a7df25be7b82f906730c56ad60d64",
+  "build_isolation": true,
+  "dependencies_installed": false,
+  "actions_executed": false,
+  "notes": [
+    "Local wheel build succeeded from pyproject.toml.",
+    "The wheel is retained in /tmp and is not a published release artifact.",
+    "No GitHub Actions, tag, or GitHub Release was run or created."
+  ]
+}

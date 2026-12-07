@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "project": "pipelineforge",
   "sprint": "S000",
-  "recorded_at_utc": "2026-12-05T03:20:00Z",
+  "recorded_at_utc": "2026-12-06T04:26:11Z",
   "specforge_version": "0.1.0",
   "checks": {
     "discovery": {
@@ -32,12 +32,95 @@
     "sprint_plan": {
       "command": "specforge sprint validate --input .specforge/sprint-000.json --json",
       "exit_code": 0,
-      "status": "VALID"
+      "status": "VALID",
+      "revision": 3
     },
     "acceptance_record": {
-      "command": "specforge record save --kind acceptance --input .specforge/records/acceptance/acceptance-r2.json --json",
+      "command": "SpecForge RecordStore.save(kind=acceptance, catalog_revision=8)",
+      "status": "SAVED_LOCAL",
+      "record": ".specforge/records/acceptance/acceptance-r8.json",
+      "authorization_granted": false,
+      "superseded_by": ".specforge/records/acceptance/acceptance-r10.json"
+    },
+    "specifications_r4": {
+      "command": "specforge record save --kind specifications --apply --json (immutable record specifications-r4.json)",
       "exit_code": 0,
-      "status": "PREVIEW_VALID"
+      "status": "SAVED_LOCAL"
+    },
+    "test_definitions": [
+      {
+        "id": "TEST-S000-01",
+        "command": "specforge record save --kind tests --apply --json (TEST-S000-01-r1.json)",
+        "exit_code": 0,
+        "status": "SAVED_LOCAL"
+      },
+      {
+        "id": "TEST-S000-02",
+        "command": "specforge record save --kind tests --apply --json (TEST-S000-02-r1.json)",
+        "exit_code": 0,
+        "status": "SAVED_LOCAL"
+      }
+    ],
+    "g3_pre_close": {
+      "command": "specforge readiness evaluate --gate G3 --input <canonical S000 bundle + current handoff overlay> --stage pre_close --json",
+      "status": "BLOCKED",
+      "traceability_status": "READY",
+      "failed_checks": [
+        "G3-INDEPENDENT-ACCEPTANCE",
+        "G3-SPRINT-STATE"
+      ],
+      "context_status": "READY",
+      "handoff_status": "NOT_APPLICABLE",
+      "close_authorized": false,
+      "merge_authorized": false,
+      "bundle": "docs/operations/sprint-000-g3-preclose-bundle.json",
+      "evaluated_at": "2026-12-06T04:18:37Z",
+      "evaluated_context_commit": "72e4da353265365e4f04b15852a0e4c37fd9fa5d",
+      "evidence_records": [
+        "EVD-S000-DISCOVERY-r1",
+        "EVD-S000-ARCHITECTURE-r2"
+      ],
+      "note": "Both EVD records are VALID; closure remains blocked only by missing independent review acceptance and required sprint/task states. No review or transition was fabricated."
+    },
+    "specification_validation": {
+      "command": "specforge spec validate with current specifications-r4 and acceptance-catalog revision 8",
+      "status": "NEEDS_REVIEW",
+      "note": "Reference hashes for modified working-tree artifacts are rechecked after commit."
+    },
+    "current_specforge_revalidation": {
+      "status": "READY",
+      "report": "docs/operations/sprint-000-current-validation.json",
+      "summary": {
+        "discovery": "COMPLETE",
+        "manifest": "VALID",
+        "g0": "READY",
+        "g1": "READY",
+        "sprint_plan": "VALID",
+        "specification_validation": "READY",
+        "restore": "READY",
+        "context_audit": "READY"
+      }
+    },
+    "g3_final_close": {
+      "command": "specforge readiness evaluate --gate G3 --input <canonical S000 bundle + current handoff overlay> --stage final_close --json",
+      "status": "BLOCKED",
+      "traceability_status": "READY",
+      "failed_checks": [
+        "G3-INDEPENDENT-ACCEPTANCE",
+        "G3-SPRINT-STATE"
+      ],
+      "context_status": "READY",
+      "handoff_status": "PASS",
+      "close_authorized": false,
+      "merge_authorized": false,
+      "bundle": "docs/operations/sprint-000-g3-preclose-bundle.json",
+      "evaluated_at": "2026-12-06T04:18:42Z",
+      "evaluated_context_commit": "72e4da353265365e4f04b15852a0e4c37fd9fa5d",
+      "evidence_records": [
+        "EVD-S000-DISCOVERY-r1",
+        "EVD-S000-ARCHITECTURE-r2"
+      ],
+      "note": "Both EVD records are VALID; closure remains blocked only by missing independent review acceptance and required sprint/task states. No review or transition was fabricated."
     }
   }
 }

@@ -1,0 +1,10 @@
+name: unsafe fixture for static rules
+on:
+  pull_request_target:
+jobs:
+  test:
+    runs-on: [self-hosted, linux]
+    steps:
+      - name: Unsafe expression example
+        run: echo "${{ github.event.pull_request.title }}"
+permissions: write-all

@@ -1,0 +1,80 @@
+{
+  "candidate_format": "pipelineforge-review-candidate/1.0",
+  "status": "UNSIGNED_NONCANONICAL_TEMPLATE",
+  "canonical_record_schema": "SpecForge Core v0.1.0 review-record.schema.json",
+  "canonical_target": {
+    "id": "REV-S001-CORE-PO",
+    "revision": 1
+  },
+  "reviewer_identity": null,
+  "reviewer_role": null,
+  "review_record": {
+    "schema_version": "1.0.0",
+    "id": "REV-S001-CORE-PO",
+    "revision": 1,
+    "project": {
+      "id": "pipelineforge",
+      "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+    },
+    "reviewer": null,
+    "implementer": {
+      "identity": "Codex",
+      "role": "implementer"
+    },
+    "task_ref": {
+      "id": "TASK-S001-CORE",
+      "revision": 1
+    },
+    "decision": null,
+    "criteria": [
+      {
+        "id": "CA-001",
+        "revision": 1,
+        "decision": null
+      },
+      {
+        "id": "CA-002",
+        "revision": 1,
+        "decision": null
+      },
+      {
+        "id": "CA-003",
+        "revision": 1,
+        "decision": null
+      },
+      {
+        "id": "CA-004",
+        "revision": 1,
+        "decision": null
+      },
+      {
+        "id": "CA-007",
+        "revision": 1,
+        "decision": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "id": "EVD-S001-CORE",
+        "revision": 4
+      }
+    ],
+    "rationale": null,
+    "reviewed_at": null,
+    "source_commit": null,
+    "approval_reference": null
+  },
+  "test_refs": [
+    {
+      "id": "TEST-S001-CORE",
+      "revision": 2
+    }
+  ],
+  "evidence_limitations": [
+    "Uses the existing local validation report; no additional tests were run for this evidence record.",
+    "Raw stdout/log bundles are not retained in the validation artifact.",
+    "GitHub Actions and authenticated GitHub metrics were not run or queried.",
+    "Codex/Claude Code host-specific skill discovery was not empirically verified."
+  ],
+  "instruction": "This template is intentionally incomplete and is not a SpecForge record. The Product Owner/reviewer must inspect the artifacts, enter real identity, criterion decisions, rationale, reviewed_at and source_commit. Do not submit until complete; do not infer acceptance from this file."
+}

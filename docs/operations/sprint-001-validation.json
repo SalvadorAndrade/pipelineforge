@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0.0",
+  "project": "pipelineforge",
+  "sprint": "S001",
+  "status": "delivered_for_review",
+  "validation_scope": "local_only",
+  "external_actions": {
+    "github_actions_executed": false,
+    "github_metrics_requested": false,
+    "deployment": false,
+    "target_repository_mutated": false
+  },
+  "tests": {
+    "framework": "unittest",
+    "count": 10,
+    "passed": 10,
+    "failed": 0,
+    "skipped": 0,
+    "rerun_after_proposal_pin_change": true
+  },
+  "checks": {
+    "python_compile": "passed",
+    "cli_analyze_json_html": "passed",
+    "cli_verify": "passed",
+    "cli_proposal": "passed",
+    "offline_dashboard_console_errors": 0,
+    "offline_dashboard_external_resources": 0,
+    "mobile_document_horizontal_overflow_px": 0,
+    "target_tree_changed": false,
+    "sensitive_content_scan": "passed",
+    "package_install_python312_temporary": "passed",
+    "installed_cli_analyze_verify_propose": "passed",
+    "proposal_yaml_syntax": "passed",
+    "official_action_full_sha_refs": "verified",
+    "runner_type_rounding_case": "passed",
+    "codex_cli": "0.159.3 present; skill discovery not verified",
+    "claude_code": "2.1.312 present; skill discovery not verified",
+    "github_metrics": "not_queried",
+    "installed_cli_analyze_verify_propose_after_pricing_update": "passed"
+  },
+  "acceptance_mapping": {
+    "CA-001": "read-only fixture and static-only coverage verified",
+    "CA-002": "finding fields and unique IDs verified",
+    "CA-003": "per-job rounding, quota unknown and sourced price snapshot verified",
+    "CA-004": "hosted/self-hosted/hybrid trade-offs emitted; missing inputs remain unknown",
+    "CA-005": "single-file HTML opened offline with no external resources",
+    "CA-006": "hostile workflow label rendered as text; browser created no injected image; simulator recalculated locally",
+    "CA-007": "output inside analyzed repository rejected; proposal mode writes a separate output file only"
+  },
+  "known_limitations": [
+    "YAML merge-key inheritance is flagged but not expanded.",
+    "Optional GitHub metrics were not queried; wall-clock run duration would not establish billed job minutes.",
+    "Codex and Claude Code skill discovery was not empirically validated in host-specific install paths.",
+    "Generated proposals now pin verified official action commits; runtime version and install/test commands remain placeholders when they cannot be inferred from the analyzed project."
+  ],
+  "proposal_pin_provenance": {
+    "checked_on": "2026-12-05",
+    "checkout": {
+      "tag": "v7.0.1",
+      "sha": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+      "signature_verified": true
+    },
+    "setup_python": {
+      "tag": "v7.1.0",
+      "sha": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+      "signature_verified": true
+    },
+    "setup_node": {
+      "tag": "v7.2.0",
+      "sha": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+      "signature_verified": true
+    }
+  },
+  "cost_focus": {
+    "scenario": {
+      "minutes_per_job": 1.1,
+      "jobs_per_run": 3,
+      "runs": 2,
+      "billable_minutes": 12
+    },
+    "gross_estimated_usd": {
+      "ubuntu-slim": 0.024,
+      "ubuntu-latest": 0.072,
+      "ubuntu-24.04-arm": 0.06,
+      "windows-latest": 0.12,
+      "windows-11-arm": 0.096,
+      "macos-latest": 0.744
+    },
+    "private_quota_unknown_net_usd": null,
+    "public_standard_net_usd": 0,
+    "real_metrics_queried": false
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "allowed_operations": [],
+  "authorized_scope": [
+    "Reconciliar los registros S000 y determinar G3 usando SpecForge Core v0.1.0 sin alterar el framework.",
+    "Preservar y completar el MVP S001 dentro del alcance aprobado.",
+    "Publicar únicamente feature/sprint-001-functional-mvp y crear Draft PR contra main; no merge ni S002.",
+    "Crear README bilingüe, banners SVG, badges veraces, diagramas, capturas reales, GIF del simulador, prompts y caso técnico dentro de la rama vigente, conforme a la autorización directa de portafolio.",
+    "No ampliar funciones; solo corregir la precisión visual de tarifas por minuto en el dashboard existente.",
+    "No declarar cierre ni transición de sprint; publicar los recursos solo si la evaluación SpecForge aplicable permite la operación."
+  ],
+  "blockers": [
+    "La evaluación previa del perfil G2 publish fue NEEDS_REVIEW porque SpecForge no acredita aprobación humana ni permisos efectivos externos. Se repetirá sobre CACCP actual; si persiste, los cambios permanecen locales.",
+    "G3/S000 aún requiere revisión independiente de EVD y transiciones canónicas. No registrar aceptación ni cierre sin aprobación real."
+  ],
+  "completed": [
+    "Showcase preparado localmente y preservado en el commit ed0849925dd08606bb0141c08a1479417059b41a de feature/sprint-001-functional-mvp.",
+    "README en español e inglés, banners y badges estáticos, cuatro diagramas, ocho capturas locales del dashboard, GIF de simulador, casos técnicos y prompts bilingües.",
+    "Validaciones editoriales: 86 enlaces/anchors internos, flags CLI comparados con argparse, siete SVG XML válidos, JSON de demostración válido, dashboard sin errores de consola ni solicitudes externas; escaneo textual sin coincidencias de secretos/rutas locales.",
+    "No se ejecutaron workflows, métricas remotas, ni acciones de despliegue; S002 no fue iniciado. El PR #1 remoto aún no incluye este commit.",
+    "Dashboard ajustado para mostrar la tarifa por minuto con tres decimales; no cambió la lógica de cálculo."
+  ],
+  "constraints": [
+    "Presupuesto adicional USD 0.",
+    "No ejecutar GitHub Actions ni solicitar métricas autenticadas.",
+    "No merge, no S002, no despliegues ni cambios de infraestructura.",
+    "No cambiar visibilidad del repositorio.",
+    "No fabricar evidencia, aprobaciones, identidades o permisos."
+  ],
+  "created_at": "2026-12-06T05:24:02Z",
+  "evidence": [
+    {
+      "reference": "README.md",
+      "summary": "README español del showcase con capturas y GIF."
+    },
+    {
+      "reference": "README.en.md",
+      "summary": "README en inglés."
+    },
+    {
+      "reference": "docs/assets",
+      "summary": "Banners, badges, diagramas, ocho capturas y GIF generados desde la demo sintética local."
+    },
+    {
+      "reference": "docs/case-study.es.md",
+      "summary": "Caso técnico en español con límites explícitos; no declara métricas reales."
+    },
+    {
+      "reference": "docs/case-study.en.md",
+      "summary": "Caso técnico en inglés."
+    },
+    {
+      "reference": "docs/operations/sprint-001-validation.json",
+      "summary": "Resultados y límites de validación anteriores; no se repitieron pruebas sin necesidad."
+    },
+    {
+      "reference": "https://github.com/SalvadorAndrade/pipelineforge/pull/1",
+      "summary": "Draft PR #1 existente, sin incluir el commit local ed08499."
+    }
+  ],
+  "expires_at": null,
+  "git": {
+    "branch": "feature/sprint-001-functional-mvp",
+    "context_commit": "ed0849925dd08606bb0141c08a1479417059b41a"
+  },
+  "handoff_id": "hof-0b12b40b2bc7",
+  "integrity": {
+    "algorithm": "sha256",
+    "digest": "11c10b0baf18c2e71841c11b29806fd87a1fac42413cc601eaacaf8db79e3e61"
+  },
+  "next_action": "Evaluar G2 con CACCP vigente; publicar solo si queda READY. Si no, conservar commit local y entregar el gate exacto pendiente.",
+  "pending": [
+    "Reevaluar G2 publish usando checkpoint chk-3a8f3929647d y el handoff vigente; abstenerse de push o actualizar PR #1 si el resultado no es READY.",
+    "La revisión independiente de evidencias S000 y el lifecycle G3/S000 continúan pendientes; la preparación del showcase no los satisface.",
+    "Revisión independiente del Draft PR #1 y de los materiales del showcase pendiente.",
+    "S002 no se inició formalmente."
+  ],
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "recipient": {
+    "logical_id": "Product-Owner",
+    "role": "product_owner"
+  },
+  "schema_version": "1.1",
+  "sender": {
+    "logical_id": "Codex-PipelineForge-S001",
+    "role": "implementer"
+  },
+  "source_checkpoint": {
+    "checkpoint_id": "chk-3a8f3929647d",
+    "sha256": "5586b646f83b2a97908b99478d3dc0269a7abedcfb4f7ccaad83b5568c27acd0"
+  },
+  "task": "Preparar los materiales del showcase bilingüe de PipelineForge y actualizar PR #1 solamente si SpecForge permite la publicación."
+}

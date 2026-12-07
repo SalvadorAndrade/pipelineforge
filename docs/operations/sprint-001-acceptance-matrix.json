@@ -1,0 +1,1231 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_at": "2026-12-07T05:19:40Z",
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "sprint": {
+    "id": "S001",
+    "revision": 4
+  },
+  "acceptance_catalog_revision": 12,
+  "traceability_status_at_preparation": "READY",
+  "acceptance_status": "pending; no independent review decisions recorded",
+  "rows": [
+    {
+      "task_id": "TASK-S001-CORE",
+      "task_revision": 1,
+      "criterion_id": "CA-001",
+      "criterion_revision": 1,
+      "statement": "Static local discovery and audit do not execute repository code and expose evidence and limitations.",
+      "mandatory": true,
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-009",
+          "revision": 1
+        }
+      ],
+      "evidence_ref": {
+        "id": "EVD-S001-CORE",
+        "revision": 4,
+        "status_at_preparation": "VALID",
+        "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+        "artifacts": [
+          {
+            "path": "docs/operations/sprint-001-validation.json",
+            "purpose": "existing local validation summary; no new test execution",
+            "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-validation.md",
+            "purpose": "existing local validation report",
+            "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/sprint-001.json",
+            "purpose": "canonical S001 plan revision 4",
+            "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/acceptance-catalog.json",
+            "purpose": "canonical acceptance catalog revision 12",
+            "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/records/specifications/specifications-r5.json",
+            "purpose": "task-scoped specifications revision 5",
+            "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+            "purpose": "rationale for task-scoped mapping and mandatory criteria",
+            "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          }
+        ]
+      },
+      "test_ref": {
+        "id": "TEST-S001-CORE",
+        "revision": 2,
+        "method": "static",
+        "statement": "Static validation of discovery, findings, costs, strategy rules, and read-only behavior."
+      },
+      "review_candidate": {
+        "id": "REV-S001-CORE-PO",
+        "revision": 1,
+        "state": "pending; unsigned"
+      },
+      "decision": "pending_independent_review",
+      "criterion_limitations": [
+        "Auditoría estática: no ejecuta el repositorio objetivo. Acceso a métricas GitHub no consultado."
+      ],
+      "record_limitations": [
+        "Uses the existing local validation report; no additional tests were run for this evidence record.",
+        "Raw stdout/log bundles are not retained in the validation artifact.",
+        "GitHub Actions and authenticated GitHub metrics were not run or queried.",
+        "Codex/Claude Code host-specific skill discovery was not empirically verified."
+      ]
+    },
+    {
+      "task_id": "TASK-S001-CORE",
+      "task_revision": 1,
+      "criterion_id": "CA-002",
+      "criterion_revision": 1,
+      "statement": "Every finding has a stable identifier, evidence, location, severity, confidence, impact, recommendation and relevant trade-offs.",
+      "mandatory": true,
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-009",
+          "revision": 1
+        }
+      ],
+      "evidence_ref": {
+        "id": "EVD-S001-CORE",
+        "revision": 4,
+        "status_at_preparation": "VALID",
+        "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+        "artifacts": [
+          {
+            "path": "docs/operations/sprint-001-validation.json",
+            "purpose": "existing local validation summary; no new test execution",
+            "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-validation.md",
+            "purpose": "existing local validation report",
+            "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/sprint-001.json",
+            "purpose": "canonical S001 plan revision 4",
+            "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/acceptance-catalog.json",
+            "purpose": "canonical acceptance catalog revision 12",
+            "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/records/specifications/specifications-r5.json",
+            "purpose": "task-scoped specifications revision 5",
+            "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+            "purpose": "rationale for task-scoped mapping and mandatory criteria",
+            "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          }
+        ]
+      },
+      "test_ref": {
+        "id": "TEST-S001-CORE",
+        "revision": 2,
+        "method": "static",
+        "statement": "Static validation of discovery, findings, costs, strategy rules, and read-only behavior."
+      },
+      "review_candidate": {
+        "id": "REV-S001-CORE-PO",
+        "revision": 1,
+        "state": "pending; unsigned"
+      },
+      "decision": "pending_independent_review",
+      "criterion_limitations": [
+        "Evidencia del fixture/proyecto sintético; ningún hallazgo sobre repositorios de terceros en esta entrega."
+      ],
+      "record_limitations": [
+        "Uses the existing local validation report; no additional tests were run for this evidence record.",
+        "Raw stdout/log bundles are not retained in the validation artifact.",
+        "GitHub Actions and authenticated GitHub metrics were not run or queried.",
+        "Codex/Claude Code host-specific skill discovery was not empirically verified."
+      ]
+    },
+    {
+      "task_id": "TASK-S001-CORE",
+      "task_revision": 1,
+      "criterion_id": "CA-003",
+      "criterion_revision": 1,
+      "statement": "Costs distinguish observed, estimated, simulated and incremental values and preserve source and date for rates.",
+      "mandatory": true,
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-009",
+          "revision": 1
+        }
+      ],
+      "evidence_ref": {
+        "id": "EVD-S001-CORE",
+        "revision": 4,
+        "status_at_preparation": "VALID",
+        "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+        "artifacts": [
+          {
+            "path": "docs/operations/sprint-001-validation.json",
+            "purpose": "existing local validation summary; no new test execution",
+            "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-validation.md",
+            "purpose": "existing local validation report",
+            "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/sprint-001.json",
+            "purpose": "canonical S001 plan revision 4",
+            "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/acceptance-catalog.json",
+            "purpose": "canonical acceptance catalog revision 12",
+            "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/records/specifications/specifications-r5.json",
+            "purpose": "task-scoped specifications revision 5",
+            "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+            "purpose": "rationale for task-scoped mapping and mandatory criteria",
+            "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          }
+        ]
+      },
+      "test_ref": {
+        "id": "TEST-S001-CORE",
+        "revision": 2,
+        "method": "static",
+        "statement": "Static validation of discovery, findings, costs, strategy rules, and read-only behavior."
+      },
+      "review_candidate": {
+        "id": "REV-S001-CORE-PO",
+        "revision": 1,
+        "state": "pending; unsigned"
+      },
+      "decision": "pending_independent_review",
+      "criterion_limitations": [
+        "Minutos se redondean por job. Plan/cuotas/uso real pueden ser desconocidos; no hubo consulta de billing."
+      ],
+      "record_limitations": [
+        "Uses the existing local validation report; no additional tests were run for this evidence record.",
+        "Raw stdout/log bundles are not retained in the validation artifact.",
+        "GitHub Actions and authenticated GitHub metrics were not run or queried.",
+        "Codex/Claude Code host-specific skill discovery was not empirically verified."
+      ]
+    },
+    {
+      "task_id": "TASK-S001-CORE",
+      "task_revision": 1,
+      "criterion_id": "CA-004",
+      "criterion_revision": 1,
+      "statement": "Scenario comparisons retain quality, security and developer wait-time factors.",
+      "mandatory": true,
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-009",
+          "revision": 1
+        }
+      ],
+      "evidence_ref": {
+        "id": "EVD-S001-CORE",
+        "revision": 4,
+        "status_at_preparation": "VALID",
+        "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+        "artifacts": [
+          {
+            "path": "docs/operations/sprint-001-validation.json",
+            "purpose": "existing local validation summary; no new test execution",
+            "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-validation.md",
+            "purpose": "existing local validation report",
+            "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/sprint-001.json",
+            "purpose": "canonical S001 plan revision 4",
+            "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/acceptance-catalog.json",
+            "purpose": "canonical acceptance catalog revision 12",
+            "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/records/specifications/specifications-r5.json",
+            "purpose": "task-scoped specifications revision 5",
+            "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+            "purpose": "rationale for task-scoped mapping and mandatory criteria",
+            "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          }
+        ]
+      },
+      "test_ref": {
+        "id": "TEST-S001-CORE",
+        "revision": 2,
+        "method": "static",
+        "statement": "Static validation of discovery, findings, costs, strategy rules, and read-only behavior."
+      },
+      "review_candidate": {
+        "id": "REV-S001-CORE-PO",
+        "revision": 1,
+        "state": "pending; unsigned"
+      },
+      "decision": "pending_independent_review",
+      "criterion_limitations": [
+        "Costos de self-hosted e impactos de espera dependen de inputs del operador; datos faltantes permanecen unknown."
+      ],
+      "record_limitations": [
+        "Uses the existing local validation report; no additional tests were run for this evidence record.",
+        "Raw stdout/log bundles are not retained in the validation artifact.",
+        "GitHub Actions and authenticated GitHub metrics were not run or queried.",
+        "Codex/Claude Code host-specific skill discovery was not empirically verified."
+      ]
+    },
+    {
+      "task_id": "TASK-S001-CORE",
+      "task_revision": 1,
+      "criterion_id": "CA-007",
+      "criterion_revision": 1,
+      "statement": "Repository writes require explicit scoped authorization; infrastructure and deployment are excluded.",
+      "mandatory": true,
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-009",
+          "revision": 1
+        }
+      ],
+      "evidence_ref": {
+        "id": "EVD-S001-CORE",
+        "revision": 4,
+        "status_at_preparation": "VALID",
+        "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+        "artifacts": [
+          {
+            "path": "docs/operations/sprint-001-validation.json",
+            "purpose": "existing local validation summary; no new test execution",
+            "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-validation.md",
+            "purpose": "existing local validation report",
+            "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/sprint-001.json",
+            "purpose": "canonical S001 plan revision 4",
+            "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/acceptance-catalog.json",
+            "purpose": "canonical acceptance catalog revision 12",
+            "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/records/specifications/specifications-r5.json",
+            "purpose": "task-scoped specifications revision 5",
+            "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+            "purpose": "rationale for task-scoped mapping and mandatory criteria",
+            "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          }
+        ]
+      },
+      "test_ref": {
+        "id": "TEST-S001-CORE",
+        "revision": 2,
+        "method": "static",
+        "statement": "Static validation of discovery, findings, costs, strategy rules, and read-only behavior."
+      },
+      "review_candidate": {
+        "id": "REV-S001-CORE-PO",
+        "revision": 1,
+        "state": "pending; unsigned"
+      },
+      "decision": "pending_independent_review",
+      "criterion_limitations": [
+        "Verificación se hizo con fixture local; la propuesta se escribe fuera del objetivo y no aplica cambios."
+      ],
+      "record_limitations": [
+        "Uses the existing local validation report; no additional tests were run for this evidence record.",
+        "Raw stdout/log bundles are not retained in the validation artifact.",
+        "GitHub Actions and authenticated GitHub metrics were not run or queried.",
+        "Codex/Claude Code host-specific skill discovery was not empirically verified."
+      ]
+    },
+    {
+      "task_id": "TASK-S001-OUTPUTS",
+      "task_revision": 1,
+      "criterion_id": "CA-005",
+      "criterion_revision": 1,
+      "statement": "The HTML dashboard is self-contained and works offline.",
+      "mandatory": true,
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-010",
+          "revision": 1
+        }
+      ],
+      "evidence_ref": {
+        "id": "EVD-S001-OUTPUTS",
+        "revision": 4,
+        "status_at_preparation": "VALID",
+        "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+        "artifacts": [
+          {
+            "path": "docs/operations/sprint-001-validation.json",
+            "purpose": "existing local validation summary; no new test execution",
+            "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-validation.md",
+            "purpose": "existing local validation report",
+            "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/sprint-001.json",
+            "purpose": "canonical S001 plan revision 4",
+            "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/acceptance-catalog.json",
+            "purpose": "canonical acceptance catalog revision 12",
+            "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/records/specifications/specifications-r5.json",
+            "purpose": "task-scoped specifications revision 5",
+            "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+            "purpose": "rationale for task-scoped mapping and mandatory criteria",
+            "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          }
+        ]
+      },
+      "test_ref": {
+        "id": "TEST-S001-OUTPUTS",
+        "revision": 2,
+        "method": "static",
+        "statement": "Static review of HTML/JSON output, escaping, simulator, proposals, and read-only behavior."
+      },
+      "review_candidate": {
+        "id": "REV-S001-OUTPUTS-PO",
+        "revision": 1,
+        "state": "pending; unsigned"
+      },
+      "decision": "pending_independent_review",
+      "criterion_limitations": [
+        "Dashboard self-contained y offline; los datos visibles de demo son sintéticos, no resultados reales."
+      ],
+      "record_limitations": [
+        "Uses the existing local validation report; no additional tests were run for this evidence record.",
+        "Raw stdout/log bundles are not retained in the validation artifact.",
+        "GitHub Actions and authenticated GitHub metrics were not run or queried.",
+        "Codex/Claude Code host-specific skill discovery was not empirically verified."
+      ]
+    },
+    {
+      "task_id": "TASK-S001-OUTPUTS",
+      "task_revision": 1,
+      "criterion_id": "CA-006",
+      "criterion_revision": 1,
+      "statement": "Dashboard output is sanitized and the simulator recalculates locally.",
+      "mandatory": true,
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-010",
+          "revision": 1
+        }
+      ],
+      "evidence_ref": {
+        "id": "EVD-S001-OUTPUTS",
+        "revision": 4,
+        "status_at_preparation": "VALID",
+        "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+        "artifacts": [
+          {
+            "path": "docs/operations/sprint-001-validation.json",
+            "purpose": "existing local validation summary; no new test execution",
+            "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-validation.md",
+            "purpose": "existing local validation report",
+            "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/sprint-001.json",
+            "purpose": "canonical S001 plan revision 4",
+            "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/acceptance-catalog.json",
+            "purpose": "canonical acceptance catalog revision 12",
+            "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/records/specifications/specifications-r5.json",
+            "purpose": "task-scoped specifications revision 5",
+            "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+            "purpose": "rationale for task-scoped mapping and mandatory criteria",
+            "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          }
+        ]
+      },
+      "test_ref": {
+        "id": "TEST-S001-OUTPUTS",
+        "revision": 2,
+        "method": "static",
+        "statement": "Static review of HTML/JSON output, escaping, simulator, proposals, and read-only behavior."
+      },
+      "review_candidate": {
+        "id": "REV-S001-OUTPUTS-PO",
+        "revision": 1,
+        "state": "pending; unsigned"
+      },
+      "decision": "pending_independent_review",
+      "criterion_limitations": [
+        "Prueba documentada con texto hostil sintético; no equivale a auditoría de toda plataforma/host externo."
+      ],
+      "record_limitations": [
+        "Uses the existing local validation report; no additional tests were run for this evidence record.",
+        "Raw stdout/log bundles are not retained in the validation artifact.",
+        "GitHub Actions and authenticated GitHub metrics were not run or queried.",
+        "Codex/Claude Code host-specific skill discovery was not empirically verified."
+      ]
+    },
+    {
+      "task_id": "TASK-S001-OUTPUTS",
+      "task_revision": 1,
+      "criterion_id": "CA-007",
+      "criterion_revision": 1,
+      "statement": "Repository writes require explicit scoped authorization; infrastructure and deployment are excluded.",
+      "mandatory": true,
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-010",
+          "revision": 1
+        }
+      ],
+      "evidence_ref": {
+        "id": "EVD-S001-OUTPUTS",
+        "revision": 4,
+        "status_at_preparation": "VALID",
+        "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+        "artifacts": [
+          {
+            "path": "docs/operations/sprint-001-validation.json",
+            "purpose": "existing local validation summary; no new test execution",
+            "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-validation.md",
+            "purpose": "existing local validation report",
+            "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/sprint-001.json",
+            "purpose": "canonical S001 plan revision 4",
+            "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/acceptance-catalog.json",
+            "purpose": "canonical acceptance catalog revision 12",
+            "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/records/specifications/specifications-r5.json",
+            "purpose": "task-scoped specifications revision 5",
+            "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+            "purpose": "rationale for task-scoped mapping and mandatory criteria",
+            "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          }
+        ]
+      },
+      "test_ref": {
+        "id": "TEST-S001-OUTPUTS",
+        "revision": 2,
+        "method": "static",
+        "statement": "Static review of HTML/JSON output, escaping, simulator, proposals, and read-only behavior."
+      },
+      "review_candidate": {
+        "id": "REV-S001-OUTPUTS-PO",
+        "revision": 1,
+        "state": "pending; unsigned"
+      },
+      "decision": "pending_independent_review",
+      "criterion_limitations": [
+        "Verificación se hizo con fixture local; la propuesta se escribe fuera del objetivo y no aplica cambios."
+      ],
+      "record_limitations": [
+        "Uses the existing local validation report; no additional tests were run for this evidence record.",
+        "Raw stdout/log bundles are not retained in the validation artifact.",
+        "GitHub Actions and authenticated GitHub metrics were not run or queried.",
+        "Codex/Claude Code host-specific skill discovery was not empirically verified."
+      ]
+    },
+    {
+      "task_id": "TASK-S001-VALIDATION",
+      "task_revision": 1,
+      "criterion_id": "CA-001",
+      "criterion_revision": 1,
+      "statement": "Static local discovery and audit do not execute repository code and expose evidence and limitations.",
+      "mandatory": true,
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-011",
+          "revision": 1
+        }
+      ],
+      "evidence_ref": {
+        "id": "EVD-S001-VALIDATION",
+        "revision": 4,
+        "status_at_preparation": "VALID",
+        "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+        "artifacts": [
+          {
+            "path": "docs/operations/sprint-001-validation.json",
+            "purpose": "existing local validation summary; no new test execution",
+            "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-validation.md",
+            "purpose": "existing local validation report",
+            "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/sprint-001.json",
+            "purpose": "canonical S001 plan revision 4",
+            "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/acceptance-catalog.json",
+            "purpose": "canonical acceptance catalog revision 12",
+            "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/records/specifications/specifications-r5.json",
+            "purpose": "task-scoped specifications revision 5",
+            "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+            "purpose": "rationale for task-scoped mapping and mandatory criteria",
+            "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          }
+        ]
+      },
+      "test_ref": {
+        "id": "TEST-S001-E2E",
+        "revision": 2,
+        "method": "documentary",
+        "statement": "Documentary review of the recorded local MVP validation across CLI, offline dashboard, and package."
+      },
+      "review_candidate": {
+        "id": "REV-S001-VALIDATION-PO",
+        "revision": 1,
+        "state": "pending; unsigned"
+      },
+      "decision": "pending_independent_review",
+      "criterion_limitations": [
+        "Auditoría estática: no ejecuta el repositorio objetivo. Acceso a métricas GitHub no consultado."
+      ],
+      "record_limitations": [
+        "Uses the existing local validation report; no additional tests were run for this evidence record.",
+        "Raw stdout/log bundles are not retained in the validation artifact.",
+        "GitHub Actions and authenticated GitHub metrics were not run or queried.",
+        "Codex/Claude Code host-specific skill discovery was not empirically verified."
+      ]
+    },
+    {
+      "task_id": "TASK-S001-VALIDATION",
+      "task_revision": 1,
+      "criterion_id": "CA-002",
+      "criterion_revision": 1,
+      "statement": "Every finding has a stable identifier, evidence, location, severity, confidence, impact, recommendation and relevant trade-offs.",
+      "mandatory": true,
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-011",
+          "revision": 1
+        }
+      ],
+      "evidence_ref": {
+        "id": "EVD-S001-VALIDATION",
+        "revision": 4,
+        "status_at_preparation": "VALID",
+        "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+        "artifacts": [
+          {
+            "path": "docs/operations/sprint-001-validation.json",
+            "purpose": "existing local validation summary; no new test execution",
+            "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-validation.md",
+            "purpose": "existing local validation report",
+            "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/sprint-001.json",
+            "purpose": "canonical S001 plan revision 4",
+            "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/acceptance-catalog.json",
+            "purpose": "canonical acceptance catalog revision 12",
+            "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/records/specifications/specifications-r5.json",
+            "purpose": "task-scoped specifications revision 5",
+            "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+            "purpose": "rationale for task-scoped mapping and mandatory criteria",
+            "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          }
+        ]
+      },
+      "test_ref": {
+        "id": "TEST-S001-E2E",
+        "revision": 2,
+        "method": "documentary",
+        "statement": "Documentary review of the recorded local MVP validation across CLI, offline dashboard, and package."
+      },
+      "review_candidate": {
+        "id": "REV-S001-VALIDATION-PO",
+        "revision": 1,
+        "state": "pending; unsigned"
+      },
+      "decision": "pending_independent_review",
+      "criterion_limitations": [
+        "Evidencia del fixture/proyecto sintético; ningún hallazgo sobre repositorios de terceros en esta entrega."
+      ],
+      "record_limitations": [
+        "Uses the existing local validation report; no additional tests were run for this evidence record.",
+        "Raw stdout/log bundles are not retained in the validation artifact.",
+        "GitHub Actions and authenticated GitHub metrics were not run or queried.",
+        "Codex/Claude Code host-specific skill discovery was not empirically verified."
+      ]
+    },
+    {
+      "task_id": "TASK-S001-VALIDATION",
+      "task_revision": 1,
+      "criterion_id": "CA-003",
+      "criterion_revision": 1,
+      "statement": "Costs distinguish observed, estimated, simulated and incremental values and preserve source and date for rates.",
+      "mandatory": true,
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-011",
+          "revision": 1
+        }
+      ],
+      "evidence_ref": {
+        "id": "EVD-S001-VALIDATION",
+        "revision": 4,
+        "status_at_preparation": "VALID",
+        "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+        "artifacts": [
+          {
+            "path": "docs/operations/sprint-001-validation.json",
+            "purpose": "existing local validation summary; no new test execution",
+            "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-validation.md",
+            "purpose": "existing local validation report",
+            "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/sprint-001.json",
+            "purpose": "canonical S001 plan revision 4",
+            "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/acceptance-catalog.json",
+            "purpose": "canonical acceptance catalog revision 12",
+            "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/records/specifications/specifications-r5.json",
+            "purpose": "task-scoped specifications revision 5",
+            "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+            "purpose": "rationale for task-scoped mapping and mandatory criteria",
+            "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          }
+        ]
+      },
+      "test_ref": {
+        "id": "TEST-S001-E2E",
+        "revision": 2,
+        "method": "documentary",
+        "statement": "Documentary review of the recorded local MVP validation across CLI, offline dashboard, and package."
+      },
+      "review_candidate": {
+        "id": "REV-S001-VALIDATION-PO",
+        "revision": 1,
+        "state": "pending; unsigned"
+      },
+      "decision": "pending_independent_review",
+      "criterion_limitations": [
+        "Minutos se redondean por job. Plan/cuotas/uso real pueden ser desconocidos; no hubo consulta de billing."
+      ],
+      "record_limitations": [
+        "Uses the existing local validation report; no additional tests were run for this evidence record.",
+        "Raw stdout/log bundles are not retained in the validation artifact.",
+        "GitHub Actions and authenticated GitHub metrics were not run or queried.",
+        "Codex/Claude Code host-specific skill discovery was not empirically verified."
+      ]
+    },
+    {
+      "task_id": "TASK-S001-VALIDATION",
+      "task_revision": 1,
+      "criterion_id": "CA-004",
+      "criterion_revision": 1,
+      "statement": "Scenario comparisons retain quality, security and developer wait-time factors.",
+      "mandatory": true,
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-011",
+          "revision": 1
+        }
+      ],
+      "evidence_ref": {
+        "id": "EVD-S001-VALIDATION",
+        "revision": 4,
+        "status_at_preparation": "VALID",
+        "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+        "artifacts": [
+          {
+            "path": "docs/operations/sprint-001-validation.json",
+            "purpose": "existing local validation summary; no new test execution",
+            "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-validation.md",
+            "purpose": "existing local validation report",
+            "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/sprint-001.json",
+            "purpose": "canonical S001 plan revision 4",
+            "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/acceptance-catalog.json",
+            "purpose": "canonical acceptance catalog revision 12",
+            "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/records/specifications/specifications-r5.json",
+            "purpose": "task-scoped specifications revision 5",
+            "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+            "purpose": "rationale for task-scoped mapping and mandatory criteria",
+            "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          }
+        ]
+      },
+      "test_ref": {
+        "id": "TEST-S001-E2E",
+        "revision": 2,
+        "method": "documentary",
+        "statement": "Documentary review of the recorded local MVP validation across CLI, offline dashboard, and package."
+      },
+      "review_candidate": {
+        "id": "REV-S001-VALIDATION-PO",
+        "revision": 1,
+        "state": "pending; unsigned"
+      },
+      "decision": "pending_independent_review",
+      "criterion_limitations": [
+        "Costos de self-hosted e impactos de espera dependen de inputs del operador; datos faltantes permanecen unknown."
+      ],
+      "record_limitations": [
+        "Uses the existing local validation report; no additional tests were run for this evidence record.",
+        "Raw stdout/log bundles are not retained in the validation artifact.",
+        "GitHub Actions and authenticated GitHub metrics were not run or queried.",
+        "Codex/Claude Code host-specific skill discovery was not empirically verified."
+      ]
+    },
+    {
+      "task_id": "TASK-S001-VALIDATION",
+      "task_revision": 1,
+      "criterion_id": "CA-005",
+      "criterion_revision": 1,
+      "statement": "The HTML dashboard is self-contained and works offline.",
+      "mandatory": true,
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-011",
+          "revision": 1
+        }
+      ],
+      "evidence_ref": {
+        "id": "EVD-S001-VALIDATION",
+        "revision": 4,
+        "status_at_preparation": "VALID",
+        "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+        "artifacts": [
+          {
+            "path": "docs/operations/sprint-001-validation.json",
+            "purpose": "existing local validation summary; no new test execution",
+            "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-validation.md",
+            "purpose": "existing local validation report",
+            "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/sprint-001.json",
+            "purpose": "canonical S001 plan revision 4",
+            "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/acceptance-catalog.json",
+            "purpose": "canonical acceptance catalog revision 12",
+            "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/records/specifications/specifications-r5.json",
+            "purpose": "task-scoped specifications revision 5",
+            "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+            "purpose": "rationale for task-scoped mapping and mandatory criteria",
+            "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          }
+        ]
+      },
+      "test_ref": {
+        "id": "TEST-S001-E2E",
+        "revision": 2,
+        "method": "documentary",
+        "statement": "Documentary review of the recorded local MVP validation across CLI, offline dashboard, and package."
+      },
+      "review_candidate": {
+        "id": "REV-S001-VALIDATION-PO",
+        "revision": 1,
+        "state": "pending; unsigned"
+      },
+      "decision": "pending_independent_review",
+      "criterion_limitations": [
+        "Dashboard self-contained y offline; los datos visibles de demo son sintéticos, no resultados reales."
+      ],
+      "record_limitations": [
+        "Uses the existing local validation report; no additional tests were run for this evidence record.",
+        "Raw stdout/log bundles are not retained in the validation artifact.",
+        "GitHub Actions and authenticated GitHub metrics were not run or queried.",
+        "Codex/Claude Code host-specific skill discovery was not empirically verified."
+      ]
+    },
+    {
+      "task_id": "TASK-S001-VALIDATION",
+      "task_revision": 1,
+      "criterion_id": "CA-006",
+      "criterion_revision": 1,
+      "statement": "Dashboard output is sanitized and the simulator recalculates locally.",
+      "mandatory": true,
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-011",
+          "revision": 1
+        }
+      ],
+      "evidence_ref": {
+        "id": "EVD-S001-VALIDATION",
+        "revision": 4,
+        "status_at_preparation": "VALID",
+        "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+        "artifacts": [
+          {
+            "path": "docs/operations/sprint-001-validation.json",
+            "purpose": "existing local validation summary; no new test execution",
+            "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-validation.md",
+            "purpose": "existing local validation report",
+            "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/sprint-001.json",
+            "purpose": "canonical S001 plan revision 4",
+            "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/acceptance-catalog.json",
+            "purpose": "canonical acceptance catalog revision 12",
+            "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/records/specifications/specifications-r5.json",
+            "purpose": "task-scoped specifications revision 5",
+            "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+            "purpose": "rationale for task-scoped mapping and mandatory criteria",
+            "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          }
+        ]
+      },
+      "test_ref": {
+        "id": "TEST-S001-E2E",
+        "revision": 2,
+        "method": "documentary",
+        "statement": "Documentary review of the recorded local MVP validation across CLI, offline dashboard, and package."
+      },
+      "review_candidate": {
+        "id": "REV-S001-VALIDATION-PO",
+        "revision": 1,
+        "state": "pending; unsigned"
+      },
+      "decision": "pending_independent_review",
+      "criterion_limitations": [
+        "Prueba documentada con texto hostil sintético; no equivale a auditoría de toda plataforma/host externo."
+      ],
+      "record_limitations": [
+        "Uses the existing local validation report; no additional tests were run for this evidence record.",
+        "Raw stdout/log bundles are not retained in the validation artifact.",
+        "GitHub Actions and authenticated GitHub metrics were not run or queried.",
+        "Codex/Claude Code host-specific skill discovery was not empirically verified."
+      ]
+    },
+    {
+      "task_id": "TASK-S001-VALIDATION",
+      "task_revision": 1,
+      "criterion_id": "CA-007",
+      "criterion_revision": 1,
+      "statement": "Repository writes require explicit scoped authorization; infrastructure and deployment are excluded.",
+      "mandatory": true,
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-011",
+          "revision": 1
+        }
+      ],
+      "evidence_ref": {
+        "id": "EVD-S001-VALIDATION",
+        "revision": 4,
+        "status_at_preparation": "VALID",
+        "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+        "artifacts": [
+          {
+            "path": "docs/operations/sprint-001-validation.json",
+            "purpose": "existing local validation summary; no new test execution",
+            "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-validation.md",
+            "purpose": "existing local validation report",
+            "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/sprint-001.json",
+            "purpose": "canonical S001 plan revision 4",
+            "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/acceptance-catalog.json",
+            "purpose": "canonical acceptance catalog revision 12",
+            "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": ".specforge/records/specifications/specifications-r5.json",
+            "purpose": "task-scoped specifications revision 5",
+            "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          },
+          {
+            "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+            "purpose": "rationale for task-scoped mapping and mandatory criteria",
+            "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+          }
+        ]
+      },
+      "test_ref": {
+        "id": "TEST-S001-E2E",
+        "revision": 2,
+        "method": "documentary",
+        "statement": "Documentary review of the recorded local MVP validation across CLI, offline dashboard, and package."
+      },
+      "review_candidate": {
+        "id": "REV-S001-VALIDATION-PO",
+        "revision": 1,
+        "state": "pending; unsigned"
+      },
+      "decision": "pending_independent_review",
+      "criterion_limitations": [
+        "Verificación se hizo con fixture local; la propuesta se escribe fuera del objetivo y no aplica cambios."
+      ],
+      "record_limitations": [
+        "Uses the existing local validation report; no additional tests were run for this evidence record.",
+        "Raw stdout/log bundles are not retained in the validation artifact.",
+        "GitHub Actions and authenticated GitHub metrics were not run or queried.",
+        "Codex/Claude Code host-specific skill discovery was not empirically verified."
+      ]
+    }
+  ],
+  "summary": {
+    "task_count": 3,
+    "criterion_task_mappings": 15,
+    "unique_criteria": 7,
+    "tests_reused": true,
+    "previous_test_report": {
+      "count": 10,
+      "passed": 10,
+      "failed": 0,
+      "rerun": false
+    }
+  },
+  "candidate_reviews": [
+    {
+      "id": "REV-S001-CORE-PO",
+      "path": "docs/operations/acceptance-candidates/REV-S001-CORE-PO-candidate.json",
+      "status": "unsigned_noncanonical_template"
+    },
+    {
+      "id": "REV-S001-OUTPUTS-PO",
+      "path": "docs/operations/acceptance-candidates/REV-S001-OUTPUTS-PO-candidate.json",
+      "status": "unsigned_noncanonical_template"
+    },
+    {
+      "id": "REV-S001-VALIDATION-PO",
+      "path": "docs/operations/acceptance-candidates/REV-S001-VALIDATION-PO-candidate.json",
+      "status": "unsigned_noncanonical_template"
+    }
+  ]
+}

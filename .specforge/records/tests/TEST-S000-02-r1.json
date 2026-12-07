@@ -1,0 +1,27 @@
+{
+  "artifacts": [
+    "docs/planning/sprint-000.md",
+    "docs/operations/sprint-000-readiness.json"
+  ],
+  "command": "See docs/operations/sprint-000-readiness.json and CACCP records.",
+  "criterion_refs": [
+    {
+      "id": "CA-S000-03",
+      "revision": 6
+    },
+    {
+      "id": "CA-S000-04",
+      "revision": 6
+    }
+  ],
+  "id": "TEST-S000-02",
+  "method": "documentary",
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "required": true,
+  "revision": 1,
+  "schema_version": "1.0.0",
+  "statement": "Inspect the recorded artifacts for S000 criteria [3, 4]."
+}

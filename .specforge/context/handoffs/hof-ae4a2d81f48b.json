@@ -1,0 +1,80 @@
+{
+  "allowed_operations": [],
+  "authorized_scope": [
+    "Reconciliar los registros S000 y determinar G3 usando SpecForge Core v0.1.0 sin alterar el framework.",
+    "Preservar y completar el MVP S001 dentro del alcance aprobado.",
+    "Publicar únicamente feature/sprint-001-functional-mvp y crear Draft PR contra main; no merge ni S002."
+  ],
+  "blockers": [
+    "S000 G3 requiere reviews independientes para los EVD y transiciones canónicas; no inventar decisiones ni identidades.",
+    "El cierre requiere una declaración válida sprint.close además del final_close G3.",
+    "Portafolio/release de S002 fuera del alcance autorizado para S001."
+  ],
+  "completed": [
+    "Recuperado CACCP vigente; rama feature/sprint-001-functional-mvp estaba limpia y a la par del remoto; fetch no detectó cambios y pull no era necesario.",
+    "Reejecutados SpecForge Core v0.1.0: Discovery COMPLETE, manifest/spec/S000 plan VALID, G0/G1 READY y restore/context-audit READY.",
+    "Guardados por RecordStore EVD-S000-DISCOVERY-r1 y EVD-S000-ARCHITECTURE-r2, ambos con relaciones válidas a tareas, requisitos, especificaciones, criterios y tests; bundle G3 actualizado.",
+    "Revisado PR #1: abierto en Draft contra main, sin reviews/comentarios; no merge ni release."
+  ],
+  "constraints": [
+    "Presupuesto adicional USD 0.",
+    "No ejecutar GitHub Actions ni solicitar métricas autenticadas.",
+    "No merge, no S002, no despliegues ni cambios de infraestructura.",
+    "No cambiar visibilidad del repositorio.",
+    "No fabricar evidencia, aprobaciones, identidades o permisos."
+  ],
+  "created_at": "2026-12-06T04:18:21Z",
+  "evidence": [
+    {
+      "reference": "docs/operations/sprint-000-current-validation.json",
+      "summary": "Resultados de readiness actuales, con comandos, exit codes y statuses."
+    },
+    {
+      "reference": ".specforge/records/evidence/EVD-S000-DISCOVERY-r1.json",
+      "summary": "Evidencia de implementador por criterios S000-01/02; review pendiente."
+    },
+    {
+      "reference": ".specforge/records/evidence/EVD-S000-ARCHITECTURE-r2.json",
+      "summary": "Evidencia de arquitectura por criterios S000-03/04; review pendiente."
+    },
+    {
+      "reference": "https://github.com/SalvadorAndrade/pipelineforge/pull/1",
+      "summary": "Draft PR #1 sin reviews ni comentarios al corte."
+    }
+  ],
+  "expires_at": null,
+  "git": {
+    "branch": "feature/sprint-001-functional-mvp",
+    "context_commit": "17d289bb2572669c79d106f6f6d3658f48c4a9d1"
+  },
+  "handoff_id": "hof-ae4a2d81f48b",
+  "integrity": {
+    "algorithm": "sha256",
+    "digest": "2670d8e788e4de251654ac4385379d74391da41457ca78a4875eae9a3e4239ee"
+  },
+  "next_action": "Entregar al Product Owner la solicitud exacta de review de los criterios S000 y del PR #1; continuar solo tras recibir decisiones reales.",
+  "pending": [
+    "Solicitar a Product Owner decisión independiente accepted/rejected para CA-S000-01..04 sobre los EVD r1/r2 y persistir REV records mediante SpecForge.",
+    "Registrar transiciones válidas sprint/tareas con actor/approval reales; obtener aprobación sprint.close y G3 final_close antes del cierre S000.",
+    "Validar instalación/ejecución de CLI y propuestas; actualizar el Draft PR solo con cambios dentro de S001.",
+    "Portafolio y preparación de release están en el plan S002; no modificar sin autorización de alcance."
+  ],
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "recipient": {
+    "logical_id": "Product-Owner",
+    "role": "product_owner"
+  },
+  "schema_version": "1.1",
+  "sender": {
+    "logical_id": "Codex-PipelineForge-S001",
+    "role": "implementer"
+  },
+  "source_checkpoint": {
+    "checkpoint_id": "chk-c8890d1cf106",
+    "sha256": "bb9ca2b2e48413c5dd111d0d96b70a55aa595bad07588f0125d2821c9cf3e76e"
+  },
+  "task": "Continuar desde el MVP S001 y la reconciliación de gates S000 mediante CACCP."
+}

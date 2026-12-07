@@ -1,0 +1,129 @@
+{
+  "actor": {
+    "identity": "Codex",
+    "role": "implementer"
+  },
+  "artifacts": [
+    {
+      "path": "docs/operations/sprint-001-validation.json",
+      "purpose": "existing local MVP validation summary",
+      "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+      "source_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10"
+    },
+    {
+      "path": "docs/operations/sprint-001-validation.md",
+      "purpose": "existing local MVP validation report",
+      "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+      "source_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10"
+    },
+    {
+      "path": ".specforge/sprint-001.json",
+      "purpose": "canonical S001 plan revision 3",
+      "sha256": "59ae1911015768c045c0990346e97540446696c671332c5cc2cb111806bdeb3b",
+      "source_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "CA-001",
+      "namespace": "sprint:S001",
+      "revision": 1
+    },
+    {
+      "id": "CA-002",
+      "namespace": "sprint:S001",
+      "revision": 1
+    },
+    {
+      "id": "CA-003",
+      "namespace": "sprint:S001",
+      "revision": 1
+    },
+    {
+      "id": "CA-004",
+      "namespace": "sprint:S001",
+      "revision": 1
+    },
+    {
+      "id": "CA-005",
+      "namespace": "sprint:S001",
+      "revision": 1
+    },
+    {
+      "id": "CA-006",
+      "namespace": "sprint:S001",
+      "revision": 1
+    },
+    {
+      "id": "CA-007",
+      "namespace": "sprint:S001",
+      "revision": 1
+    }
+  ],
+  "evidence_class": "execution_recorded",
+  "id": "EVD-S001-VALIDATION",
+  "limitations": [
+    "Uses the existing local validation report; no additional tests were run for this evidence record.",
+    "Raw stdout/log bundles are not retained in the validation artifact.",
+    "GitHub Actions and authenticated GitHub metrics were not run or queried.",
+    "Codex/Claude Code host-specific skill discovery was not empirically verified."
+  ],
+  "outcome": "passed",
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "recorded_at": "2026-12-07T02:19:42Z",
+  "requirement_refs": [
+    {
+      "id": "REQ-PF-001",
+      "revision": 3
+    },
+    {
+      "id": "REQ-PF-002",
+      "revision": 3
+    },
+    {
+      "id": "REQ-PF-003",
+      "revision": 3
+    },
+    {
+      "id": "REQ-PF-004",
+      "revision": 3
+    }
+  ],
+  "revision": 3,
+  "schema_version": "1.0.0",
+  "source_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10",
+  "specification_refs": [
+    {
+      "id": "SPEC-PF-001",
+      "revision": 3
+    },
+    {
+      "id": "SPEC-PF-002",
+      "revision": 3
+    },
+    {
+      "id": "SPEC-PF-003",
+      "revision": 3
+    },
+    {
+      "id": "SPEC-PF-004",
+      "revision": 3
+    }
+  ],
+  "task_ref": {
+    "id": "TASK-S001-VALIDATION",
+    "revision": 1
+  },
+  "test_refs": [
+    {
+      "id": "TEST-S001-E2E",
+      "revision": 2
+    }
+  ],
+  "tool": "PipelineForge local validation",
+  "tool_version": "0.1.0",
+  "validation_method": "documentary"
+}

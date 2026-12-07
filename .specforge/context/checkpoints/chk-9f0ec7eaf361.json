@@ -1,0 +1,192 @@
+{
+  "acceptance_refs": [],
+  "authorized_scope": [
+    "Recuperar CACCP y preparar matriz independiente de aceptación para TASK-S001-CORE, TASK-S001-OUTPUTS y TASK-S001-VALIDATION, vinculada a evidencia vigente.",
+    "Preparar plantillas no canónicas de revisión sin identidad, firmas ni decisiones; documentar limitaciones y la actualización mínima posterior a DEF-001.",
+    "Verificar inventario de README, recursos visuales, documentación y enlaces sin modificar código funcional ni repetir pruebas válidas.",
+    "Actualizar el Draft PR #1 exclusivamente con artefactos de preparación y continuidad CACCP. No merge, tags, release, Actions, despliegues ni S002.",
+    "Presupuesto adicional USD 0."
+  ],
+  "blockers": [],
+  "changes": [
+    {
+      "path": "docs/operations/sprint-001-acceptance-matrix.md / .json",
+      "summary": "Matriz por task y criterio con EVD/test exactos, revisión candidata y limitaciones."
+    },
+    {
+      "path": "docs/operations/acceptance-candidates",
+      "summary": "Tres plantillas JSON no canónicas, deliberadamente sin reviewer ni decisiones."
+    },
+    {
+      "path": "docs/operations/specforge-def001-update-plan.md",
+      "summary": "Secuencia mínima para migración únicamente tras una corrección oficial e inmutable de DEF-001."
+    },
+    {
+      "path": "docs/operations/sprint-001-acceptance-preparation.json",
+      "summary": "Inventario de READMEs/assets/documentación y verificaciones focalizadas reutilizadas."
+    }
+  ],
+  "checkpoint_id": "chk-9f0ec7eaf361",
+  "constraints": [
+    "USD 0 adicional.",
+    "No alterar historial canónico ni resultados G3.",
+    "No aceptar criterios ni atribuir revisiones; las plantillas no son registros canónicos.",
+    "No instalar SpecForge candidate, modificar código funcional, ejecutar Actions, mergear, crear tags/releases ni iniciar S002."
+  ],
+  "created_at": "2026-12-07T05:23:25Z",
+  "decision_refs": [
+    "DC-046"
+  ],
+  "evidence": [
+    {
+      "kind": "command",
+      "path": "docs/operations/sprint-001-model-validation.json",
+      "result": "passed",
+      "summary": "Validaciones existentes y trazabilidad S001 READY, según artefacto previamente registrado; no repetidas."
+    },
+    {
+      "kind": "artifact",
+      "path": "docs/operations/sprint-001-acceptance-matrix.json",
+      "result": "prepared",
+      "summary": "15 filas de trazabilidad para los tres tasks, CA-001..CA-007 y EVD/test/review candidatas."
+    },
+    {
+      "kind": "artifact",
+      "path": "docs/operations/acceptance-candidates",
+      "result": "pending",
+      "summary": "Tres plantillas deliberadamente incompletas; revisión independiente y decisiones humanas siguen pendientes."
+    },
+    {
+      "kind": "command",
+      "path": "docs/operations/sprint-001-acceptance-preparation.json",
+      "result": "passed",
+      "summary": "70 enlaces locales de README comprobados, 0 rotos; 7 SVG parseados sin error; 8 capturas presentes; sin suite de producto nueva."
+    },
+    {
+      "kind": "artifact",
+      "path": "docs/operations/sprint-001-g3-preclose-result.json",
+      "result": "unchanged",
+      "summary": "Resultado G3 preexistente preservado; esta tarea no lo reevalúa ni lo modifica."
+    },
+    {
+      "kind": "command",
+      "path": "GitHub Actions workflows/runs API",
+      "result": "passed",
+      "summary": "Se verificaron 0 workflows configurados y 0 ejecuciones antes de actualizar la rama."
+    }
+  ],
+  "git": {
+    "branch": "feature/sprint-001-functional-mvp",
+    "context_commit": "7019c8ff2ee4d94eeaa7de65fabd05a0856839af",
+    "detached": false,
+    "unpersisted_paths": [
+      "docs/operations/sprint-001-acceptance-matrix.md",
+      "docs/operations/sprint-001-acceptance-matrix.json",
+      "docs/operations/acceptance-candidates/REV-S001-CORE-PO-candidate.json",
+      "docs/operations/acceptance-candidates/REV-S001-OUTPUTS-PO-candidate.json",
+      "docs/operations/acceptance-candidates/REV-S001-VALIDATION-PO-candidate.json",
+      "docs/operations/specforge-def001-update-plan.md",
+      "docs/operations/sprint-001-acceptance-preparation.json"
+    ],
+    "working_tree": "dirty"
+  },
+  "next_action": "Product Owner revisa de forma independiente la matriz, evidencia y limitaciones, registra tres reviews canónicas con decisiones/rationale reales; no iniciar S002. Tras corrección oficial de DEF-001, seguir el plan de actualización documentado.",
+  "non_persisted_information": [],
+  "objective": "Preparar y publicar en PR #1 los artefactos de aceptación independiente de S001 y recuperación CACCP, sin declarar aceptación ni alterar código funcional.",
+  "pending": [
+    {
+      "owner": "Product Owner",
+      "phase": "S001 independent acceptance",
+      "summary": "Revisar TASK-S001-CORE, TASK-S001-OUTPUTS y TASK-S001-VALIDATION con matriz/evidencia; decidir CA-001..CA-007 y registrar reviews auténticas."
+    },
+    {
+      "owner": "SpecForge maintainer / Product Owner",
+      "phase": "framework lifecycle",
+      "summary": "Esperar release oficial que corrija DEF-001 antes de instalar o migrar; DEF-002 también permanece pendiente según contexto reportado por PO."
+    },
+    {
+      "owner": "Product Owner / implementer",
+      "phase": "S001 integration",
+      "summary": "Mantener PR #1 Draft y no mergear hasta satisfacer gates aplicables y controles canónicos."
+    }
+  ],
+  "persistence": {
+    "revision": 1,
+    "state": "local"
+  },
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "references": [
+    {
+      "path": ".specforge/sprint-001.json",
+      "purpose": "plan S001 vigente r4",
+      "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393"
+    },
+    {
+      "path": ".specforge/acceptance-catalog.json",
+      "purpose": "catálogo vigente r12",
+      "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad"
+    },
+    {
+      "path": ".specforge/records/specifications/specifications-r5.json",
+      "purpose": "especificaciones task-scoped r5",
+      "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a"
+    },
+    {
+      "path": ".specforge/records/evidence/EVD-S001-CORE-r4.json",
+      "purpose": "evidencia CORE r4",
+      "sha256": "f218fab280dfb29e3c548e3a6329afc3e1f4e3da88a869b79ecd9acf295e79b1"
+    },
+    {
+      "path": ".specforge/records/evidence/EVD-S001-OUTPUTS-r4.json",
+      "purpose": "evidencia OUTPUTS r4",
+      "sha256": "82029cce156051855a4b08b871874200f0083d078f2834b1b510f67e0eac6b9f"
+    },
+    {
+      "path": ".specforge/records/evidence/EVD-S001-VALIDATION-r4.json",
+      "purpose": "evidencia VALIDATION r4",
+      "sha256": "2c9d7e80fa6f7122f69095c1ad77494ad212a80b9d636424c6eec66011b76cca"
+    },
+    {
+      "path": "docs/operations/sprint-001-validation.json",
+      "purpose": "validaciones previamente ejecutadas; suite no repetida",
+      "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a"
+    },
+    {
+      "path": "docs/operations/sprint-001-g3-preclose-result.json",
+      "purpose": "resultado G3 existente; sin modificación",
+      "sha256": "8b58cd4402f84bf128f535d1b15fd645c435c852582a475cd1befc4d8e8f50dd"
+    },
+    {
+      "path": "docs/operations/sprint-001-acceptance-matrix.json",
+      "purpose": "matriz preparada",
+      "sha256": "4a79205111263bd1821b30536258bf6252424b3027637c32029b81f0db88028c"
+    },
+    {
+      "path": "docs/operations/sprint-001-acceptance-matrix.md",
+      "purpose": "matriz legible",
+      "sha256": "1dfb07b351c0456da4c0ab44b2588527722155183a3d64baf7e11397de122f7d"
+    },
+    {
+      "path": "docs/operations/sprint-001-acceptance-preparation.json",
+      "purpose": "inventario y checks focalizados de documentación",
+      "sha256": "64a13c11b3d1a423e92cd21bd32226ccf41e4c304ad879b5efc450a579dbe160"
+    },
+    {
+      "path": "docs/operations/specforge-def001-update-plan.md",
+      "purpose": "plan condicionado a corrección oficial DEF-001",
+      "sha256": "eaab710fe54eb1e30b52b98c918285a8c1e13d1c3dab50065d9d32a2394e36bc"
+    }
+  ],
+  "schema_version": "1.0",
+  "session": {
+    "actor_role": "implementer",
+    "session_id": "pipelineforge-s001-acceptance-preparation"
+  },
+  "sprint": {
+    "id": "S001",
+    "task_id": null
+  }
+}

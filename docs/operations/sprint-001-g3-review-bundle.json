@@ -1,0 +1,1125 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "spec_records": {
+    "project": {
+      "id": "pipelineforge",
+      "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+    },
+    "record_revision": 5,
+    "requirements": [
+      {
+        "constraints": [
+          "Never execute or modify the analyzed repository",
+          "GitHub Actions is the only native provider in v0.1.0"
+        ],
+        "decision_refs": [
+          "DC-001"
+        ],
+        "description": "Discover local repositories and statically audit GitHub Actions without executing target code; report evidence and limitations.",
+        "id": "REQ-PF-001",
+        "origin": {
+          "kind": "product_owner",
+          "reference": ".specforge/discovery.json"
+        },
+        "priority": "must",
+        "revision": 3,
+        "scope": [
+          "v0.1.0",
+          "Sprint 001"
+        ],
+        "status": "approved"
+      },
+      {
+        "constraints": [
+          "No invented prices or metrics",
+          "USD 0 additional budget"
+        ],
+        "decision_refs": [
+          "DC-002"
+        ],
+        "description": "Compare CI/CD strategies using reproducible actual, estimated, simulated and incremental costs while preserving security, quality and developer-time considerations.",
+        "id": "REQ-PF-002",
+        "origin": {
+          "kind": "product_owner",
+          "reference": ".specforge/discovery.json"
+        },
+        "priority": "must",
+        "revision": 3,
+        "scope": [
+          "v0.1.0",
+          "Sprint 001",
+          "Sprint 002"
+        ],
+        "status": "approved"
+      },
+      {
+        "constraints": [
+          "No CDN or remote service",
+          "No secrets in outputs"
+        ],
+        "decision_refs": [
+          "DC-003"
+        ],
+        "description": "Generate structured JSON and an interactive portable offline HTML dashboard with local budget simulation and sanitized repository-derived content.",
+        "id": "REQ-PF-003",
+        "origin": {
+          "kind": "product_owner",
+          "reference": ".specforge/discovery.json"
+        },
+        "priority": "must",
+        "revision": 3,
+        "scope": [
+          "v0.1.0",
+          "Sprint 001"
+        ],
+        "status": "approved"
+      },
+      {
+        "constraints": [
+          "No implicit permission",
+          "IMPLEMENT creates proposals only in v0.1.0"
+        ],
+        "decision_refs": [
+          "DC-004"
+        ],
+        "description": "Keep analyzed repositories read-only in v0.1.0; generate reviewable proposals/diffs only, never apply changes or alter infrastructure/deployments.",
+        "id": "REQ-PF-004",
+        "origin": {
+          "kind": "policy",
+          "reference": "AGENTS.md"
+        },
+        "priority": "must",
+        "revision": 3,
+        "scope": [
+          "v0.1.0"
+        ],
+        "status": "approved"
+      }
+    ],
+    "schema_version": "1.0.0",
+    "specifications": [
+      {
+        "acceptance_refs": [
+          "CA-001",
+          "CA-002",
+          "CA-003",
+          "CA-004",
+          "CA-007"
+        ],
+        "cases": [
+          "Known workflow finding",
+          "Missing or malformed workflow",
+          "Out-of-root symlink",
+          "No metrics access",
+          "Rate snapshot changes",
+          "Missing run duration",
+          "GitHub included usage unknown",
+          "Self-hosted labor and electricity scenario",
+          "Read-only audit",
+          "Proposal generation",
+          "No writes to target repository",
+          "Deployment request"
+        ],
+        "expected_behavior": [
+          "Discovery inventories declared signals without executing the inspected project.",
+          "Audit findings have stable IDs, evidence, location, severity, confidence, impact, recommendation, trade-offs and applicable reversal steps.",
+          "Without authorized GitHub metrics, output explicitly reports static-only coverage and unknown historical usage.",
+          "A dated price source and declared usage produce repeatable cost calculations.",
+          "Missing price or usage remains unknown or is modeled through explicit low/base/high scenarios.",
+          "Scenario comparisons include developer wait and self-hosted operating costs where input data is available.",
+          "Default operations never modify the target repository.",
+          "IMPLEMENT outputs reviewable proposals/diffs/plans only in v0.1.0.",
+          "No operation deploys or changes infrastructure."
+        ],
+        "functional_constraints": [
+          "Support GitHub Actions only in the first native provider implementation.",
+          "Do not hardcode a supposedly current rate as timeless.",
+          "No apply/write pathway to the target repository in v0.1.0."
+        ],
+        "id": "SPEC-PF-009",
+        "nonfunctional_constraints": [
+          "Local-first and deterministic.",
+          "Calculation is deterministic and unit-labeled.",
+          "Record reversibility, evidence and limitations."
+        ],
+        "requirement_refs": [
+          {
+            "id": "REQ-PF-001",
+            "revision": 3
+          },
+          {
+            "id": "REQ-PF-002",
+            "revision": 3
+          },
+          {
+            "id": "REQ-PF-004",
+            "revision": 3
+          }
+        ],
+        "revision": 1,
+        "status": "approved"
+      },
+      {
+        "acceptance_refs": [
+          "CA-005",
+          "CA-006",
+          "CA-007"
+        ],
+        "cases": [
+          "Offline open",
+          "Malicious markup in repository metadata",
+          "Secret-like value in synthetic fixture",
+          "Simulator inputs change",
+          "Read-only audit",
+          "Proposal generation",
+          "No writes to target repository",
+          "Deployment request"
+        ],
+        "expected_behavior": [
+          "JSON and offline interactive HTML render from the same report model.",
+          "Simulator inputs recalculate locally.",
+          "Repository-derived text is safely escaped and potential secrets are excluded or redacted.",
+          "Default operations never modify the target repository.",
+          "IMPLEMENT outputs reviewable proposals/diffs/plans only in v0.1.0.",
+          "No operation deploys or changes infrastructure."
+        ],
+        "functional_constraints": [
+          "No external assets, CDN, backend, or remote request in the generated dashboard.",
+          "No apply/write pathway to the target repository in v0.1.0."
+        ],
+        "id": "SPEC-PF-010",
+        "nonfunctional_constraints": [
+          "Responsive, keyboard-accessible and portable offline.",
+          "Record reversibility, evidence and limitations."
+        ],
+        "requirement_refs": [
+          {
+            "id": "REQ-PF-003",
+            "revision": 3
+          },
+          {
+            "id": "REQ-PF-004",
+            "revision": 3
+          }
+        ],
+        "revision": 1,
+        "status": "approved"
+      },
+      {
+        "acceptance_refs": [
+          "CA-001",
+          "CA-002",
+          "CA-003",
+          "CA-004",
+          "CA-005",
+          "CA-006",
+          "CA-007"
+        ],
+        "cases": [
+          "Known workflow finding",
+          "Missing or malformed workflow",
+          "Out-of-root symlink",
+          "No metrics access",
+          "Rate snapshot changes",
+          "Missing run duration",
+          "GitHub included usage unknown",
+          "Self-hosted labor and electricity scenario",
+          "Offline open",
+          "Malicious markup in repository metadata",
+          "Secret-like value in synthetic fixture",
+          "Simulator inputs change",
+          "Read-only audit",
+          "Proposal generation",
+          "No writes to target repository",
+          "Deployment request"
+        ],
+        "expected_behavior": [
+          "Discovery inventories declared signals without executing the inspected project.",
+          "Audit findings have stable IDs, evidence, location, severity, confidence, impact, recommendation, trade-offs and applicable reversal steps.",
+          "Without authorized GitHub metrics, output explicitly reports static-only coverage and unknown historical usage.",
+          "A dated price source and declared usage produce repeatable cost calculations.",
+          "Missing price or usage remains unknown or is modeled through explicit low/base/high scenarios.",
+          "Scenario comparisons include developer wait and self-hosted operating costs where input data is available.",
+          "JSON and offline interactive HTML render from the same report model.",
+          "Simulator inputs recalculate locally.",
+          "Repository-derived text is safely escaped and potential secrets are excluded or redacted.",
+          "Default operations never modify the target repository.",
+          "IMPLEMENT outputs reviewable proposals/diffs/plans only in v0.1.0.",
+          "No operation deploys or changes infrastructure."
+        ],
+        "functional_constraints": [
+          "Support GitHub Actions only in the first native provider implementation.",
+          "Do not hardcode a supposedly current rate as timeless.",
+          "No external assets, CDN, backend, or remote request in the generated dashboard.",
+          "No apply/write pathway to the target repository in v0.1.0."
+        ],
+        "id": "SPEC-PF-011",
+        "nonfunctional_constraints": [
+          "Local-first and deterministic.",
+          "Calculation is deterministic and unit-labeled.",
+          "Responsive, keyboard-accessible and portable offline.",
+          "Record reversibility, evidence and limitations."
+        ],
+        "requirement_refs": [
+          {
+            "id": "REQ-PF-001",
+            "revision": 3
+          },
+          {
+            "id": "REQ-PF-002",
+            "revision": 3
+          },
+          {
+            "id": "REQ-PF-003",
+            "revision": 3
+          },
+          {
+            "id": "REQ-PF-004",
+            "revision": 3
+          }
+        ],
+        "revision": 1,
+        "status": "approved"
+      }
+    ]
+  },
+  "acceptance_catalog": {
+    "catalog_revision": 12,
+    "criteria": [
+      {
+        "applicability": "applicable",
+        "evidence": [
+          {
+            "path": "docs/planning/sprint-000.md",
+            "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+          }
+        ],
+        "id": "CA-001",
+        "mandatory": true,
+        "namespace": {
+          "kind": "sprint",
+          "scope": "v0.1.0"
+        },
+        "revision": 1,
+        "statement": "Static local discovery and audit do not execute repository code and expose evidence and limitations.",
+        "validation_methods": [
+          "documentary",
+          "static",
+          "inspection"
+        ]
+      },
+      {
+        "applicability": "applicable",
+        "evidence": [
+          {
+            "path": "docs/planning/sprint-000.md",
+            "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+          }
+        ],
+        "id": "CA-002",
+        "mandatory": true,
+        "namespace": {
+          "kind": "sprint",
+          "scope": "v0.1.0"
+        },
+        "revision": 1,
+        "statement": "Every finding has a stable identifier, evidence, location, severity, confidence, impact, recommendation and relevant trade-offs.",
+        "validation_methods": [
+          "documentary",
+          "static",
+          "inspection"
+        ]
+      },
+      {
+        "applicability": "applicable",
+        "evidence": [
+          {
+            "path": "docs/planning/sprint-000.md",
+            "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+          }
+        ],
+        "id": "CA-003",
+        "mandatory": true,
+        "namespace": {
+          "kind": "sprint",
+          "scope": "v0.1.0"
+        },
+        "revision": 1,
+        "statement": "Costs distinguish observed, estimated, simulated and incremental values and preserve source and date for rates.",
+        "validation_methods": [
+          "documentary",
+          "static",
+          "inspection"
+        ]
+      },
+      {
+        "applicability": "applicable",
+        "evidence": [
+          {
+            "path": "docs/planning/sprint-000.md",
+            "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+          }
+        ],
+        "id": "CA-004",
+        "mandatory": true,
+        "namespace": {
+          "kind": "sprint",
+          "scope": "v0.1.0"
+        },
+        "revision": 1,
+        "statement": "Scenario comparisons retain quality, security and developer wait-time factors.",
+        "validation_methods": [
+          "documentary",
+          "static",
+          "inspection"
+        ]
+      },
+      {
+        "applicability": "applicable",
+        "evidence": [
+          {
+            "path": "docs/planning/sprint-000.md",
+            "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+          }
+        ],
+        "id": "CA-005",
+        "mandatory": true,
+        "namespace": {
+          "kind": "sprint",
+          "scope": "v0.1.0"
+        },
+        "revision": 1,
+        "statement": "The HTML dashboard is self-contained and works offline.",
+        "validation_methods": [
+          "documentary",
+          "static",
+          "inspection"
+        ]
+      },
+      {
+        "applicability": "applicable",
+        "evidence": [
+          {
+            "path": "docs/planning/sprint-000.md",
+            "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+          }
+        ],
+        "id": "CA-006",
+        "mandatory": true,
+        "namespace": {
+          "kind": "sprint",
+          "scope": "v0.1.0"
+        },
+        "revision": 1,
+        "statement": "Dashboard output is sanitized and the simulator recalculates locally.",
+        "validation_methods": [
+          "documentary",
+          "static",
+          "inspection"
+        ]
+      },
+      {
+        "applicability": "applicable",
+        "evidence": [
+          {
+            "path": "docs/planning/sprint-000.md",
+            "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233"
+          }
+        ],
+        "id": "CA-007",
+        "mandatory": true,
+        "namespace": {
+          "kind": "sprint",
+          "scope": "v0.1.0"
+        },
+        "revision": 1,
+        "statement": "Repository writes require explicit scoped authorization; infrastructure and deployment are excluded.",
+        "validation_methods": [
+          "documentary",
+          "static",
+          "inspection"
+        ]
+      }
+    ],
+    "project": {
+      "id": "pipelineforge",
+      "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+    },
+    "schema_version": "1.0.0"
+  },
+  "acceptance_catalog_path": "docs/operations/sprint-001-acceptance-catalog.json",
+  "sprint_plan": {
+    "approval_reference": "docs/operations/authorization-architecture-reconciliation.json",
+    "global_scope_reference": null,
+    "integration_policy": "none",
+    "project": {
+      "id": "pipelineforge",
+      "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+    },
+    "schema_version": "1.0.0",
+    "scope_revision": "SCOPE-r2",
+    "sprint": {
+      "id": "S001",
+      "revision": 4,
+      "title": "Functional MVP"
+    },
+    "tasks": [
+      {
+        "acceptance_refs": [
+          "CA-001",
+          "CA-002",
+          "CA-003",
+          "CA-004",
+          "CA-007"
+        ],
+        "assigned_actor": "Codex",
+        "assigned_role": "implementer",
+        "dependencies": [],
+        "effort_weight": 45,
+        "id": "TASK-S001-CORE",
+        "required_for_closure": true,
+        "requirement_refs": [
+          {
+            "id": "REQ-PF-001",
+            "revision": 3
+          },
+          {
+            "id": "REQ-PF-002",
+            "revision": 3
+          },
+          {
+            "id": "REQ-PF-004",
+            "revision": 3
+          }
+        ],
+        "reviewer_actors": [
+          "Product Owner"
+        ],
+        "revision": 1,
+        "specification_refs": [
+          {
+            "id": "SPEC-PF-009",
+            "revision": 1
+          }
+        ],
+        "test_refs": [
+          {
+            "id": "TEST-S001-CORE",
+            "revision": 2
+          }
+        ],
+        "title": "Implement local discovery, Actions audit, rules, cost and strategy core",
+        "validation_methods": [
+          "static",
+          "functional",
+          "security"
+        ]
+      },
+      {
+        "acceptance_refs": [
+          "CA-005",
+          "CA-006",
+          "CA-007"
+        ],
+        "assigned_actor": "Codex",
+        "assigned_role": "implementer",
+        "dependencies": [
+          "TASK-S001-CORE"
+        ],
+        "effort_weight": 35,
+        "id": "TASK-S001-OUTPUTS",
+        "required_for_closure": true,
+        "requirement_refs": [
+          {
+            "id": "REQ-PF-003",
+            "revision": 3
+          },
+          {
+            "id": "REQ-PF-004",
+            "revision": 3
+          }
+        ],
+        "reviewer_actors": [
+          "Product Owner"
+        ],
+        "revision": 1,
+        "specification_refs": [
+          {
+            "id": "SPEC-PF-010",
+            "revision": 1
+          }
+        ],
+        "test_refs": [
+          {
+            "id": "TEST-S001-OUTPUTS",
+            "revision": 2
+          }
+        ],
+        "title": "Deliver CLI, JSON, offline dashboard, proposals and shared Agent Skill",
+        "validation_methods": [
+          "static",
+          "functional",
+          "security"
+        ]
+      },
+      {
+        "acceptance_refs": [
+          "CA-001",
+          "CA-002",
+          "CA-003",
+          "CA-004",
+          "CA-005",
+          "CA-006",
+          "CA-007"
+        ],
+        "assigned_actor": "Codex",
+        "assigned_role": "implementer",
+        "dependencies": [
+          "TASK-S001-OUTPUTS"
+        ],
+        "effort_weight": 20,
+        "id": "TASK-S001-VALIDATION",
+        "required_for_closure": true,
+        "requirement_refs": [
+          {
+            "id": "REQ-PF-001",
+            "revision": 3
+          },
+          {
+            "id": "REQ-PF-002",
+            "revision": 3
+          },
+          {
+            "id": "REQ-PF-003",
+            "revision": 3
+          },
+          {
+            "id": "REQ-PF-004",
+            "revision": 3
+          }
+        ],
+        "reviewer_actors": [
+          "Product Owner"
+        ],
+        "revision": 1,
+        "specification_refs": [
+          {
+            "id": "SPEC-PF-011",
+            "revision": 1
+          }
+        ],
+        "test_refs": [
+          {
+            "id": "TEST-S001-E2E",
+            "revision": 2
+          }
+        ],
+        "title": "Run focused local end-to-end and security validation; document limits",
+        "validation_methods": [
+          "functional",
+          "security",
+          "documentary"
+        ]
+      }
+    ]
+  },
+  "test_definitions": [
+    {
+      "artifacts": [
+        "docs/operations/sprint-001-validation.json",
+        "docs/operations/sprint-001-validation.md"
+      ],
+      "command": "See docs/operations/sprint-001-validation.json and docs/operations/sprint-001-validation.md; this record reuses recorded evidence and does not execute the checks.",
+      "criterion_refs": [
+        {
+          "id": "CA-001",
+          "revision": 1
+        },
+        {
+          "id": "CA-002",
+          "revision": 1
+        },
+        {
+          "id": "CA-003",
+          "revision": 1
+        },
+        {
+          "id": "CA-004",
+          "revision": 1
+        },
+        {
+          "id": "CA-007",
+          "revision": 1
+        }
+      ],
+      "id": "TEST-S001-CORE",
+      "method": "static",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "required": true,
+      "revision": 2,
+      "schema_version": "1.0.0",
+      "statement": "Static validation of discovery, findings, costs, strategy rules, and read-only behavior."
+    },
+    {
+      "artifacts": [
+        "docs/operations/sprint-001-validation.json",
+        "docs/operations/sprint-001-validation.md"
+      ],
+      "command": "See docs/operations/sprint-001-validation.json and docs/operations/sprint-001-validation.md; this record reuses recorded evidence and does not execute the checks.",
+      "criterion_refs": [
+        {
+          "id": "CA-005",
+          "revision": 1
+        },
+        {
+          "id": "CA-006",
+          "revision": 1
+        },
+        {
+          "id": "CA-007",
+          "revision": 1
+        }
+      ],
+      "id": "TEST-S001-OUTPUTS",
+      "method": "static",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "required": true,
+      "revision": 2,
+      "schema_version": "1.0.0",
+      "statement": "Static review of HTML/JSON output, escaping, simulator, proposals, and read-only behavior."
+    },
+    {
+      "artifacts": [
+        "docs/operations/sprint-001-validation.json",
+        "docs/operations/sprint-001-validation.md"
+      ],
+      "command": "See docs/operations/sprint-001-validation.json and docs/operations/sprint-001-validation.md; this record reuses recorded evidence and does not execute the checks.",
+      "criterion_refs": [
+        {
+          "id": "CA-001",
+          "revision": 1
+        },
+        {
+          "id": "CA-002",
+          "revision": 1
+        },
+        {
+          "id": "CA-003",
+          "revision": 1
+        },
+        {
+          "id": "CA-004",
+          "revision": 1
+        },
+        {
+          "id": "CA-005",
+          "revision": 1
+        },
+        {
+          "id": "CA-006",
+          "revision": 1
+        },
+        {
+          "id": "CA-007",
+          "revision": 1
+        }
+      ],
+      "id": "TEST-S001-E2E",
+      "method": "documentary",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "required": true,
+      "revision": 2,
+      "schema_version": "1.0.0",
+      "statement": "Documentary review of the recorded local MVP validation across CLI, offline dashboard, and package."
+    }
+  ],
+  "evidence": [
+    {
+      "actor": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "artifacts": [
+        {
+          "path": "docs/operations/sprint-001-validation.json",
+          "purpose": "existing local validation summary; no new test execution",
+          "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+        },
+        {
+          "path": "docs/operations/sprint-001-validation.md",
+          "purpose": "existing local validation report",
+          "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+        },
+        {
+          "path": ".specforge/sprint-001.json",
+          "purpose": "canonical S001 plan revision 4",
+          "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+        },
+        {
+          "path": ".specforge/acceptance-catalog.json",
+          "purpose": "canonical acceptance catalog revision 12",
+          "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+        },
+        {
+          "path": ".specforge/records/specifications/specifications-r5.json",
+          "purpose": "task-scoped specifications revision 5",
+          "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+        },
+        {
+          "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+          "purpose": "rationale for task-scoped mapping and mandatory criteria",
+          "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "CA-001",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-002",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-003",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-004",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-007",
+          "namespace": "sprint:S001",
+          "revision": 1
+        }
+      ],
+      "evidence_class": "execution_recorded",
+      "id": "EVD-S001-CORE",
+      "limitations": [
+        "Uses the existing local validation report; no additional tests were run for this evidence record.",
+        "Raw stdout/log bundles are not retained in the validation artifact.",
+        "GitHub Actions and authenticated GitHub metrics were not run or queried.",
+        "Codex/Claude Code host-specific skill discovery was not empirically verified."
+      ],
+      "outcome": "passed",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "recorded_at": "2026-12-07T02:39:32Z",
+      "requirement_refs": [
+        {
+          "id": "REQ-PF-001",
+          "revision": 3
+        },
+        {
+          "id": "REQ-PF-002",
+          "revision": 3
+        },
+        {
+          "id": "REQ-PF-004",
+          "revision": 3
+        }
+      ],
+      "revision": 4,
+      "schema_version": "1.0.0",
+      "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-009",
+          "revision": 1
+        }
+      ],
+      "task_ref": {
+        "id": "TASK-S001-CORE",
+        "revision": 1
+      },
+      "test_refs": [
+        {
+          "id": "TEST-S001-CORE",
+          "revision": 2
+        }
+      ],
+      "tool": "PipelineForge local validation",
+      "tool_version": "0.1.0",
+      "validation_method": "static"
+    },
+    {
+      "actor": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "artifacts": [
+        {
+          "path": "docs/operations/sprint-001-validation.json",
+          "purpose": "existing local validation summary; no new test execution",
+          "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+        },
+        {
+          "path": "docs/operations/sprint-001-validation.md",
+          "purpose": "existing local validation report",
+          "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+        },
+        {
+          "path": ".specforge/sprint-001.json",
+          "purpose": "canonical S001 plan revision 4",
+          "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+        },
+        {
+          "path": ".specforge/acceptance-catalog.json",
+          "purpose": "canonical acceptance catalog revision 12",
+          "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+        },
+        {
+          "path": ".specforge/records/specifications/specifications-r5.json",
+          "purpose": "task-scoped specifications revision 5",
+          "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+        },
+        {
+          "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+          "purpose": "rationale for task-scoped mapping and mandatory criteria",
+          "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "CA-005",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-006",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-007",
+          "namespace": "sprint:S001",
+          "revision": 1
+        }
+      ],
+      "evidence_class": "execution_recorded",
+      "id": "EVD-S001-OUTPUTS",
+      "limitations": [
+        "Uses the existing local validation report; no additional tests were run for this evidence record.",
+        "Raw stdout/log bundles are not retained in the validation artifact.",
+        "GitHub Actions and authenticated GitHub metrics were not run or queried.",
+        "Codex/Claude Code host-specific skill discovery was not empirically verified."
+      ],
+      "outcome": "passed",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "recorded_at": "2026-12-07T02:39:32Z",
+      "requirement_refs": [
+        {
+          "id": "REQ-PF-003",
+          "revision": 3
+        },
+        {
+          "id": "REQ-PF-004",
+          "revision": 3
+        }
+      ],
+      "revision": 4,
+      "schema_version": "1.0.0",
+      "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-010",
+          "revision": 1
+        }
+      ],
+      "task_ref": {
+        "id": "TASK-S001-OUTPUTS",
+        "revision": 1
+      },
+      "test_refs": [
+        {
+          "id": "TEST-S001-OUTPUTS",
+          "revision": 2
+        }
+      ],
+      "tool": "PipelineForge local validation",
+      "tool_version": "0.1.0",
+      "validation_method": "static"
+    },
+    {
+      "actor": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "artifacts": [
+        {
+          "path": "docs/operations/sprint-001-validation.json",
+          "purpose": "existing local validation summary; no new test execution",
+          "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+        },
+        {
+          "path": "docs/operations/sprint-001-validation.md",
+          "purpose": "existing local validation report",
+          "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+        },
+        {
+          "path": ".specforge/sprint-001.json",
+          "purpose": "canonical S001 plan revision 4",
+          "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+        },
+        {
+          "path": ".specforge/acceptance-catalog.json",
+          "purpose": "canonical acceptance catalog revision 12",
+          "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+        },
+        {
+          "path": ".specforge/records/specifications/specifications-r5.json",
+          "purpose": "task-scoped specifications revision 5",
+          "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+        },
+        {
+          "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+          "purpose": "rationale for task-scoped mapping and mandatory criteria",
+          "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "CA-001",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-002",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-003",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-004",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-005",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-006",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-007",
+          "namespace": "sprint:S001",
+          "revision": 1
+        }
+      ],
+      "evidence_class": "execution_recorded",
+      "id": "EVD-S001-VALIDATION",
+      "limitations": [
+        "Uses the existing local validation report; no additional tests were run for this evidence record.",
+        "Raw stdout/log bundles are not retained in the validation artifact.",
+        "GitHub Actions and authenticated GitHub metrics were not run or queried.",
+        "Codex/Claude Code host-specific skill discovery was not empirically verified."
+      ],
+      "outcome": "passed",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "recorded_at": "2026-12-07T02:39:32Z",
+      "requirement_refs": [
+        {
+          "id": "REQ-PF-001",
+          "revision": 3
+        },
+        {
+          "id": "REQ-PF-002",
+          "revision": 3
+        },
+        {
+          "id": "REQ-PF-003",
+          "revision": 3
+        },
+        {
+          "id": "REQ-PF-004",
+          "revision": 3
+        }
+      ],
+      "revision": 4,
+      "schema_version": "1.0.0",
+      "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+      "specification_refs": [
+        {
+          "id": "SPEC-PF-011",
+          "revision": 1
+        }
+      ],
+      "task_ref": {
+        "id": "TASK-S001-VALIDATION",
+        "revision": 1
+      },
+      "test_refs": [
+        {
+          "id": "TEST-S001-E2E",
+          "revision": 2
+        }
+      ],
+      "tool": "PipelineForge local validation",
+      "tool_version": "0.1.0",
+      "validation_method": "documentary"
+    }
+  ],
+  "reviews": [],
+  "transition_events": [],
+  "scope_revisions": [],
+  "resource_records": [],
+  "sprint_evaluations": [],
+  "readiness_inputs": null,
+  "readiness_result": null,
+  "readiness_status": null,
+  "blockers": [],
+  "context": null,
+  "evaluated_at": "2026-12-07T02:39:56Z"
+}

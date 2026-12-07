@@ -25,9 +25,9 @@ Las decisiones vigentes, límites de confianza y roadmap de tres sprints están 
 | G0 Discovery | `READY` | Identidad, objetivo, usuarios, presupuesto, visibilidad pública intencional, límites y preguntas no bloqueantes en `.specforge/discovery.json`; contradicción CON-001 resuelta por autorización expresa. |
 | G1 Arquitectura | `READY` | Manifest, arquitectura simplificada, dependencias mínimas y roadmap de tres sprints. |
 | G2 Implementación | Aplicable a S001; no es gate de cierre S000 | La autorización S001 existe y tiene alcance limitado en el registro de reconciliación; no habilita Actions, despliegue, infraestructura ni gasto. |
-| G3 Cierre | Pendiente de evaluación | Evaluar con aceptación/evidencia y estado canónico antes del cierre. |
+| G3 Cierre | Requiere evaluación final de `pre_close` | Plan S000-r3, especificaciones r4 y pruebas TEST-S000 ya fueron reconciliados con registros append-only; falta evidencia de ejecución, revisión independiente y transiciones válidas. Véase [reconciliación G3](../operations/sprint-000-g3-reconciliation.md). |
 
-Un gate no reemplaza evidencia ni amplía permisos. Si una condición falla, no publicar la baseline.
+No se requieren todos los gates en toda fase: G0/G1 preceden la definición del proyecto; G2 gobierna preparación/implementación y operaciones externas; G3 evalúa `pre_close` y `final_close`. G3 no es prerrequisito para abrir un Draft PR cuyo propósito sea obtener revisión independiente, pero sí para el cierre formal del sprint. Un gate no amplía permisos ni reemplaza evidencia.
 
 ## Criterios de aceptación de S000
 
@@ -43,7 +43,7 @@ Un gate no reemplaza evidencia ni amplía permisos. Si una condición falla, no 
 - `CON-001` se resolvió: pública intencional y autorizada. No abrir de nuevo salvo nueva instrucción del dueño.
 - Inputs de uso, tarifa de cuenta, duración/volumen, retención y costo operativo self-hosted no se conocen; el motor debe declararlos desconocidos o pedirlos.
 - No ejecutar workflows ni acceder ahora a métricas privadas.
-- No se identifican bloqueos críticos de S000 si validación documental, SpecForge y escaneo previo de publicación pasan.
+- Bloqueo real de cierre S000: faltan registros de evidencia de ejecución y revisión independiente por criterio, además de transiciones de ciclo de vida sustentadas. No se simulan para obtener `READY`.
 
 ## Roadmap y límites
 

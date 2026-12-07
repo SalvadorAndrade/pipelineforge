@@ -1,0 +1,69 @@
+{
+  "approval_reference": "Codex conversation authorization: PipelineForge — Final Publication Authorization, 2026-12-07.",
+  "criteria": [
+    {
+      "decision": "accepted",
+      "id": "CA-001",
+      "revision": 1
+    },
+    {
+      "decision": "accepted",
+      "id": "CA-002",
+      "revision": 1
+    },
+    {
+      "decision": "accepted",
+      "id": "CA-003",
+      "revision": 1
+    },
+    {
+      "decision": "accepted",
+      "id": "CA-004",
+      "revision": 1
+    },
+    {
+      "decision": "accepted",
+      "id": "CA-005",
+      "revision": 1
+    },
+    {
+      "decision": "accepted",
+      "id": "CA-006",
+      "revision": 1
+    },
+    {
+      "decision": "accepted",
+      "id": "CA-007",
+      "revision": 1
+    }
+  ],
+  "decision": "accepted",
+  "evidence_refs": [
+    {
+      "id": "EVD-S001-VALIDATION",
+      "revision": 4
+    }
+  ],
+  "id": "REV-S001-VALIDATION-PO",
+  "implementer": {
+    "identity": "Codex",
+    "role": "implementer"
+  },
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "rationale": "Decisión accepted basada en EVD-S001-VALIDATION-r4, TEST-S001-E2E-r2 y el informe local docs/operations/sprint-001-validation.json. CA-001/002: la evidencia existente recorre discovery/auditoría estática y estructura de hallazgos. CA-003/004: las validaciones cubren redondeo por job, datos unknown y trade-offs de estrategias sin afirmar métricas reales. CA-005/006: el dashboard offline, la salida de contenido hostil y el simulador local se verificaron en los casos registrados. CA-007: los hashes del fixture permanecen iguales tras analyze, escrituras al objetivo se rechazan y propose produce una salida separada. La suite registrada reporta 10/10 pruebas; no se repite en esta decisión. La detección host-specific de Agent Skill y las métricas reales permanecen no verificadas.",
+  "reviewed_at": "2026-12-07T06:50:50Z",
+  "reviewer": {
+    "identity": "Salvador Martínez Andrade",
+    "role": "product_owner"
+  },
+  "revision": 1,
+  "schema_version": "1.0.0",
+  "source_commit": "bab15588a6c3498513364c5e59faed8f68c54a69",
+  "task_ref": {
+    "id": "TASK-S001-VALIDATION",
+    "revision": 1
+  }
+}

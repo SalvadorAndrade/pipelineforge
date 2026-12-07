@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "sprint": "S000",
+  "observed_context_commit": "2c755ac79eec5cad7b0d450151c0dcf7a6fe61e2",
+  "specforge_source": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "commit": "3129e4f6f0ff7c98617d803f8213039d31a9cb95"
+  },
+  "evaluations": {
+    "version": {
+      "command": "specforge --version",
+      "exit_code": 0,
+      "version": "specforge 0.1.0"
+    },
+    "discover": {
+      "command": "specforge discover --input .specforge/discovery.json --profile .specforge/readiness-profile.json --json",
+      "exit_code": 0,
+      "status": "COMPLETE"
+    },
+    "manifest": {
+      "command": "specforge manifest validate --input .specforge/manifest.json --json",
+      "exit_code": 0,
+      "status": "VALID"
+    },
+    "g0": {
+      "command": "specforge readiness evaluate --gate G0 --profile .specforge/readiness-profile.json --discovery .specforge/discovery.json --manifest .specforge/manifest.json --json",
+      "exit_code": 0,
+      "status": "READY",
+      "evaluated_at": "2026-12-06T04:13:06Z",
+      "checks": [
+        {
+          "id": "G0-DISCOVERY-SCHEMA",
+          "status": "PASS"
+        },
+        {
+          "id": "G0-PROFILE-PROJECT_TYPE",
+          "status": "PASS"
+        },
+        {
+          "id": "G0-PROFILE-MATURITY",
+          "status": "PASS"
+        },
+        {
+          "id": "G0-PROFILE-RISK_CLASSIFICATION",
+          "status": "PASS"
+        },
+        {
+          "id": "G0-OPTIONAL-PROJECT_CONTEXT",
+          "status": "NOT_APPLICABLE"
+        },
+        {
+          "id": "G0-OPTIONAL-USAGE_METRICS",
+          "status": "NOT_APPLICABLE"
+        },
+        {
+          "id": "G0-OPTIONAL-YAML_DEPENDENCY_VERSION",
+          "status": "NOT_APPLICABLE"
+        },
+        {
+          "id": "G0-DECISION-EVIDENCE-DC-001",
+          "status": "PASS"
+        },
+        {
+          "id": "G0-DECISION-EVIDENCE-DC-002",
+          "status": "PASS"
+        },
+        {
+          "id": "G0-DECISION-EVIDENCE-DC-003",
+          "status": "PASS"
+        },
+        {
+          "id": "G0-DECISION-EVIDENCE-DC-004",
+          "status": "PASS"
+        },
+        {
+          "id": "G0-ADDITIONAL-BUDGET",
+          "status": "PASS"
+        },
+        {
+          "id": "G0-REQUIRED-INPUTS",
+          "status": "PASS"
+        }
+      ]
+    },
+    "g1": {
+      "command": "specforge readiness evaluate --gate G1 --profile .specforge/readiness-profile.json --discovery .specforge/discovery.json --manifest .specforge/manifest.json --json",
+      "exit_code": 0,
+      "status": "READY",
+      "evaluated_at": "2026-12-06T04:13:06Z",
+      "checks": [
+        {
+          "id": "G1-MANIFEST-VALID",
+          "status": "PASS"
+        },
+        {
+          "id": "G1-PROFILE-PROJECT_TYPE",
+          "status": "PASS"
+        },
+        {
+          "id": "G1-PROFILE-MATURITY",
+          "status": "PASS"
+        },
+        {
+          "id": "G1-PROFILE-RISK_CLASSIFICATION",
+          "status": "PASS"
+        },
+        {
+          "id": "G1-PROJECT-STATE",
+          "status": "PASS"
+        },
+        {
+          "id": "G1-DISCOVERY-CONSISTENCY",
+          "status": "PASS"
+        },
+        {
+          "id": "G1-PROFILE-REFERENCE",
+          "status": "PASS"
+        },
+        {
+          "id": "G1-STACK",
+          "status": "NOT_APPLICABLE"
+        },
+        {
+          "id": "G1-DEPLOYMENT",
+          "status": "NOT_APPLICABLE"
+        },
+        {
+          "id": "G1-STARTER",
+          "status": "NOT_APPLICABLE"
+        },
+        {
+          "id": "G1-APPROVAL-DECLARATIONS",
+          "status": "PASS"
+        }
+      ]
+    },
+    "sprint": {
+      "command": "specforge sprint validate --input .specforge/sprint-000.json --json",
+      "exit_code": 0,
+      "status": "VALID"
+    },
+    "spec": {
+      "command": "specforge spec validate --input <current-records-and-catalog> --json",
+      "exit_code": 0,
+      "status": "READY"
+    },
+    "restore": {
+      "command": "specforge restore --json",
+      "exit_code": 0,
+      "status": "READY",
+      "checkpoint_id": "chk-7fd7392023f8"
+    },
+    "audit": {
+      "command": "specforge context-audit --json",
+      "exit_code": 0,
+      "status": "READY",
+      "checkpoint_id": null
+    }
+  },
+  "limitations": [
+    "These current structural and readiness checks do not supply independent review or lifecycle transitions.",
+    "No GitHub Actions, workflows, deployments, or authenticated usage metrics were run or queried."
+  ]
+}

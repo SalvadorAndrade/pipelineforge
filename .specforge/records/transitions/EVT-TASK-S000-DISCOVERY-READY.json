@@ -1,0 +1,29 @@
+{
+  "actor": {
+    "identity": "Product Owner",
+    "role": "product_owner"
+  },
+  "approval_reference": "docs/operations/authorization-sprint-000.json",
+  "entity_id": "TASK-S000-DISCOVERY",
+  "entity_type": "task",
+  "event_id": "EVT-TASK-S000-DISCOVERY-READY",
+  "evidence_refs": [],
+  "from_state": "proposed",
+  "occurred_at": "2026-12-07T01:54:15Z",
+  "plan_revision": 3,
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "reason": "Aplicación autorizada del lifecycle canónico S000, transición proposed -> ready, con evidencia vigente.",
+  "recorded_by": {
+    "identity": "Codex",
+    "role": "implementer"
+  },
+  "schema_version": "1.0.0",
+  "scope_revision": "SCOPE-r1",
+  "sequence": 1,
+  "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+  "sprint_id": "S000",
+  "to_state": "ready"
+}

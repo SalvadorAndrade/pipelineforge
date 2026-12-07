@@ -1,0 +1,86 @@
+{
+  "allowed_operations": [],
+  "authorized_scope": [
+    "Aceptar DC-001, DC-002, DC-003 y DC-004, y registrar la procedencia de las decisiones del Product Owner.",
+    "Aceptar CA-S000-01..03 y CA-S000-04 únicamente tras verificar hashes originales; registrar reviews y transiciones canónicas para cierre S000 si G3 queda READY.",
+    "Revisar y preparar evidencias de aceptación S001 sin confundir autorización con aceptación funcional.",
+    "Iniciar S002 solo si los gates aplicables lo permiten; preparar README bilingüe, recursos visuales, CHANGELOG, release notes, paquete e instrucciones de publicación.",
+    "Publicar cambios en ramas autorizadas si los controles aplicables lo permiten; no merge, no tags y no release final.",
+    "No ejecutar Actions, desplegar, gastar, modificar SpecForge Core ni ampliar funcionalidades."
+  ],
+  "blockers": [
+    "Aceptación funcional de S001 pendiente de revisión y decisiones PO auténticas.",
+    "Trazabilidad S001 permanece BLOCKED por comprobaciones task-spec del SpecForge Core v0.1.0."
+  ],
+  "completed": [
+    "S000 está cerrado; sus hashes EVD históricos coinciden y G3 pre_close/final_close quedaron READY al cierre.",
+    "EVD S001 r3, TEST r2 y plan r3 guardados de forma canónica; las tres EVD validan.",
+    "Portfolio bilingüe y paquete 0.1.0 preparados localmente; publicación final del release no realizada.",
+    "GitHub API GET confirma repositorio público, permiso admin, cero workflows y PR #1 abierto Draft."
+  ],
+  "constraints": [
+    "USD 0 adicional.",
+    "No Actions, merge, tags, release final, despliegues, modificaciones a SpecForge ni cambios funcionales.",
+    "No presentar reportes de revisión como hash verificaciones del revisor.",
+    "No falsificar identidades, firmas, approvals o estados de aceptación."
+  ],
+  "created_at": "2026-12-07T02:26:30Z",
+  "evidence": [
+    {
+      "reference": "docs/operations/sprint-000-integrity-verification.json; docs/operations/sprint-000-closure-result.md",
+      "summary": "Ocho hashes EVD S000 coinciden con bytes de sus commits históricos; cierre canónico S000 registrado."
+    },
+    {
+      "reference": "docs/operations/sprint-001-g3-review-bundle.json; docs/operations/sprint-001-trace-result.json; docs/operations/sprint-001-g3-preclose-result.json",
+      "summary": "Bundle trazabilidad S001; EVD r3 válidas y gates bloqueados por mismatch task/spec y falta de review de aceptación."
+    },
+    {
+      "reference": "docs/operations/sprint-001-validation.json",
+      "summary": "Reporte local existente de validación S001: 10/10 tests reportados, sin reejecución en esta continuación."
+    },
+    {
+      "reference": "docs/operations/github-publication-access-verification.json",
+      "summary": "Repositorio y permisos consultados por GitHub API, cero workflows configurados, no Actions ejecutados."
+    },
+    {
+      "reference": "docs/operations/package-build.json",
+      "summary": "Wheel pipelineforge 0.1.0 construido localmente, no publicado."
+    }
+  ],
+  "expires_at": null,
+  "git": {
+    "branch": "feature/sprint-001-functional-mvp",
+    "context_commit": "fafae6280962529467675fba454bb4ceae55b7ad"
+  },
+  "handoff_id": "hof-4d227c56b28c",
+  "integrity": {
+    "algorithm": "sha256",
+    "digest": "4b936b1b93adb924360d93b4b362ff7fff7c27b8df8c208418c90ca5836c6fe3"
+  },
+  "next_action": "Revisar los artefactos EVD-S001-* r3, TEST-S001-* r2 y el bundle; guardar REV-* con las decisiones reales de CA-001..CA-007. Resolver el mapeo de especificaciones que acepta el protocolo, reevaluar G3 y decidir si S002 puede iniciarse.",
+  "pending": [
+    "Reviews canónicas PO para CA-001..CA-007, con justificación por criterio.",
+    "Decidir semántica de CA mandatory:false frente a tasks required_for_closure:true.",
+    "Resolver TASK_SPEC_REQUIREMENT_MISMATCH / TASK_SPEC_CRITERION_MISMATCH en la traza S001 sin cambiar SpecForge Core ni falsear cobertura.",
+    "Reevaluar G3 después de corregir revisiones/decisiones y cerrar S001 antes de iniciar S002.",
+    "No publicar tag ni release final sin autorización."
+  ],
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "recipient": {
+    "logical_id": "Product-Owner",
+    "role": "product_owner"
+  },
+  "schema_version": "1.1",
+  "sender": {
+    "logical_id": "Codex-PipelineForge-S001",
+    "role": "implementer"
+  },
+  "source_checkpoint": {
+    "checkpoint_id": "chk-78d730782ae8",
+    "sha256": "48610b5d4bb7e1713ef14f560d8de92dbb46a2a524729c59d91d64b7e14eeb57"
+  },
+  "task": "Cerrar la preparación del release v0.1.0 y dejar S001 en revisión; no iniciar S002."
+}

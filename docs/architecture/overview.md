@@ -6,7 +6,7 @@
 
 - CLI Python sobre biblioteca estándar (`argparse`, `pathlib`, `json`, `html`, `unittest`).
 - Un paquete `pipelineforge` contiene discovery, parseo, reglas, costos, diseño y reportes; módulos son límites de código, no servicios ni plugins.
-- PyYAML es la única dependencia de ejecución propuesta: parsing YAML mantenido y seguro es preferible a implementar un parser propio. Usar `SafeLoader`, límites de tamaño y manejo explícito de claves duplicadas. PyYAML declara licencia MIT ([fuente del proyecto](https://github.com/yaml/pyyaml/)); fijar versión en el lock durante S001.
+- PyYAML 6.0.4 es la única dependencia de ejecución: un parser mantenido y seguro es preferible a implementar YAML propio. El loader simple solo construye mapas/listas/escalars; se limitan tamaño y estructura, se detectan claves duplicadas y se rechazan tags de objetos Python. Las claves de merge `<<` se marcan porque no se expanden. PyYAML declara licencia MIT ([fuente del proyecto](https://github.com/yaml/pyyaml/)).
 - Dashboard como HTML, CSS y JavaScript nativos autocontenidos. Skill bajo `skills/pipelineforge/SKILL.md`; Codex y Claude Code invocan la misma CLI/núcleo.
 - Sin base de datos, backend permanente, Docker obligatorio, CDN, MCP server, infraestructura ni framework web.
 

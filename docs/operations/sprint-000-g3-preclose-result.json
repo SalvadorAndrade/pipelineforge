@@ -1,0 +1,1061 @@
+{
+  "authorization_granted": false,
+  "checks": [
+    {
+      "applicability": "applicable",
+      "evidence": [
+        "docs/operations/authorization-sprint-000.json"
+      ],
+      "gate": "G3",
+      "id": "G3-APPROVED-SCOPE",
+      "owner": "implementer",
+      "reason": "approved sprint scope, weights and dependencies are valid",
+      "recovery": null,
+      "severity": "informational",
+      "status": "PASS"
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        "REQ→SPEC→AC→TASK→TEST→EVD→REVIEW"
+      ],
+      "gate": "G3",
+      "id": "G3-TRACEABILITY",
+      "owner": "implementer",
+      "reason": "traceability audit reports READY",
+      "recovery": null,
+      "severity": "informational",
+      "status": "PASS"
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        "exact task, criterion, evidence and review revisions"
+      ],
+      "gate": "G3",
+      "id": "G3-INDEPENDENT-ACCEPTANCE",
+      "owner": "implementer",
+      "reason": "0 closure-required task(s) lack exact current criterion/evidence/review acceptance; displayed effort is 100.00%",
+      "recovery": null,
+      "severity": "informational",
+      "status": "PASS"
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        "canonical transition history"
+      ],
+      "gate": "G3",
+      "id": "G3-SPRINT-STATE",
+      "owner": "implementer",
+      "reason": "effective sprint state is accepted; pre_close requires one of ['accepted', 'active', 'review']",
+      "recovery": null,
+      "severity": "informational",
+      "status": "PASS"
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        "SCOPE-r1"
+      ],
+      "gate": "G3",
+      "id": "G3-EFFECTIVE-SCOPE",
+      "owner": "implementer",
+      "reason": "one approved, ordered effective scope revision is in force",
+      "recovery": null,
+      "severity": "informational",
+      "status": "PASS"
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        "no resource execution records declared"
+      ],
+      "gate": "G3",
+      "id": "G3-RESOURCE-LIMITS",
+      "owner": "implementer",
+      "reason": "applicable resource records satisfy their linked plans and limits",
+      "recovery": null,
+      "severity": "informational",
+      "status": "PASS"
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        "SCOPE-r1"
+      ],
+      "gate": "G3",
+      "id": "G3-CLOSURE-SCOPE",
+      "owner": "implementer",
+      "reason": "no closure-required task is excluded by an approved scope revision",
+      "recovery": null,
+      "severity": "informational",
+      "status": "PASS"
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        "current checkpoint",
+        "linked references"
+      ],
+      "gate": "G3",
+      "id": "G3-CONTEXT-CONTINUITY",
+      "owner": "implementer",
+      "reason": "Context Engine restore reports READY",
+      "recovery": null,
+      "severity": "informational",
+      "status": "PASS"
+    }
+  ],
+  "close_authorized": false,
+  "context_status": "READY",
+  "declared_input_fingerprint": "7c502b85ff3d24140f1a5e87485ee6d8f071307287ab5f03ff34596de76053b8",
+  "effective_permissions": "not_checked",
+  "evaluated_at": "2026-12-07T02:00:02Z",
+  "evaluation_bundle_sha256": "d10429f6e23929264ed31d3e976254f8d24c0eddc2a940fe7e994260e1e84c69",
+  "evaluation_identity": {
+    "authorization_granted": false,
+    "branch": "feature/sprint-001-functional-mvp",
+    "context_commit": "798c69106d47c390850fdefda840bd5f62c22e68",
+    "declared_input_fingerprint": "7c502b85ff3d24140f1a5e87485ee6d8f071307287ab5f03ff34596de76053b8",
+    "effective_evaluation_id": "1b7492bf5555a803738a7fb5cf884a9099f8e16e29f08e2ae0cbfdf58ef81666",
+    "evaluated_at": "2026-12-07T02:00:02Z",
+    "evaluation_id": "1b7492bf5555a803738a7fb5cf884a9099f8e16e29f08e2ae0cbfdf58ef81666",
+    "evaluation_status": "READY",
+    "evidence_observations": {},
+    "evidence_references": [],
+    "gate": "G3",
+    "input_digests": {
+      "acceptance_catalog_sha256": null,
+      "discovery_brief_sha256": null,
+      "evaluation_bundle_sha256": "d10429f6e23929264ed31d3e976254f8d24c0eddc2a940fe7e994260e1e84c69",
+      "evidence_sha256": null,
+      "project_manifest_sha256": null,
+      "readiness_profile_sha256": null
+    },
+    "input_fingerprint": "7c502b85ff3d24140f1a5e87485ee6d8f071307287ab5f03ff34596de76053b8",
+    "input_paths": {
+      "acceptance_catalog": null
+    },
+    "policy": {
+      "controls": null,
+      "id": "specforge-core-readiness-minimums",
+      "version": "1.0.0"
+    },
+    "project_id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git",
+    "validity": "point_in_time_only; re-evaluate after any relevant input, evidence, policy, or context change"
+  },
+  "gate": "G3",
+  "implemented": true,
+  "input_fingerprint": "7c502b85ff3d24140f1a5e87485ee6d8f071307287ab5f03ff34596de76053b8",
+  "merge_authorized": false,
+  "plan": {
+    "approval": {
+      "action": "sprint.approve",
+      "approval_id": "po-approval-pipelineforge-s000-2026-12-04",
+      "authenticity": "not_verified",
+      "declared_role": "product_owner",
+      "destination_verified": true,
+      "effective_permission": "not_verified",
+      "permission_granted": false,
+      "reason": null,
+      "reference": "docs/operations/authorization-sprint-000.json",
+      "status": "DECLARATION_VALID"
+    },
+    "authorization_granted": false,
+    "dependencies": {
+      "TASK-S000-ARCHITECTURE": [
+        "TASK-S000-DISCOVERY"
+      ],
+      "TASK-S000-DISCOVERY": []
+    },
+    "effective_permissions": "not_checked",
+    "errors": [],
+    "issues": [],
+    "project": {
+      "id": "pipelineforge",
+      "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+    },
+    "scope_revision": "SCOPE-r1",
+    "sprint": {
+      "id": "S000",
+      "revision": 3,
+      "title": "Discovery and Architecture"
+    },
+    "status": "VALID",
+    "task_count": 2,
+    "weight_total": "100"
+  },
+  "policy": {
+    "controls": null,
+    "id": "specforge-core-readiness-minimums",
+    "version": "1.0.0"
+  },
+  "progress": {
+    "authorization_granted": false,
+    "blockers": {
+      "count": 0,
+      "items": [],
+      "next_action": null
+    },
+    "progress": {
+      "acceptance_coverage": {
+        "applicable": 4,
+        "criteria_ids": [
+          "CA-S000-01",
+          "CA-S000-02",
+          "CA-S000-03",
+          "CA-S000-04"
+        ],
+        "criteria_satisfaction": "exact task/evidence/review tuples only",
+        "satisfied": 4
+      },
+      "accepted": {
+        "denominator": "100",
+        "numerator": "100",
+        "percent": "100.00"
+      },
+      "global_mvp_release": {
+        "authorization_granted": false,
+        "percent": null,
+        "reason": "no approved global MVP/release work-unit denominator is supplied",
+        "status": "UNKNOWN"
+      },
+      "implementation": {
+        "denominator": "100",
+        "numerator": "100",
+        "percent": "100.00"
+      },
+      "verified": {
+        "denominator": "100",
+        "numerator": "100",
+        "percent": "100.00"
+      }
+    },
+    "readiness": "separate gate result; not a percentage",
+    "scope": {
+      "baseline_revision": 3,
+      "canceled_task_ids": [],
+      "canceled_weight_retained": "0",
+      "denominator": "100",
+      "revision": "SCOPE-r1",
+      "scope_resolution": {
+        "authorization_granted": false,
+        "baseline_revision": "SCOPE-r1",
+        "cancelled_task_ids": [],
+        "denominator": "100",
+        "effective_plan": {
+          "approval_reference": "docs/operations/authorization-sprint-000.json",
+          "global_scope_reference": null,
+          "integration_policy": "none",
+          "project": {
+            "id": "pipelineforge",
+            "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+          },
+          "schema_version": "1.0.0",
+          "scope_revision": "SCOPE-r1",
+          "sprint": {
+            "id": "S000",
+            "revision": 3,
+            "title": "Discovery and Architecture"
+          },
+          "tasks": [
+            {
+              "acceptance_refs": [
+                "CA-S000-01",
+                "CA-S000-02"
+              ],
+              "assigned_actor": "Codex",
+              "assigned_role": "implementer",
+              "dependencies": [],
+              "effort_weight": 40,
+              "id": "TASK-S000-DISCOVERY",
+              "required_for_closure": true,
+              "requirement_refs": [
+                {
+                  "id": "REQ-PF-005",
+                  "revision": 1
+                },
+                {
+                  "id": "REQ-PF-006",
+                  "revision": 1
+                }
+              ],
+              "reviewer_actors": [
+                "Product Owner"
+              ],
+              "revision": 3,
+              "specification_refs": [
+                {
+                  "id": "SPEC-PF-005",
+                  "revision": 2
+                },
+                {
+                  "id": "SPEC-PF-006",
+                  "revision": 2
+                }
+              ],
+              "test_refs": [
+                {
+                  "id": "TEST-S000-01",
+                  "revision": 1
+                }
+              ],
+              "title": "Discover product, risks and current repository state",
+              "validation_methods": [
+                "documentary",
+                "static",
+                "inspection"
+              ]
+            },
+            {
+              "acceptance_refs": [
+                "CA-S000-03",
+                "CA-S000-04"
+              ],
+              "assigned_actor": "Codex",
+              "assigned_role": "architect",
+              "dependencies": [
+                "TASK-S000-DISCOVERY"
+              ],
+              "effort_weight": 60,
+              "id": "TASK-S000-ARCHITECTURE",
+              "required_for_closure": true,
+              "requirement_refs": [
+                {
+                  "id": "REQ-PF-007",
+                  "revision": 1
+                },
+                {
+                  "id": "REQ-PF-008",
+                  "revision": 1
+                }
+              ],
+              "reviewer_actors": [
+                "Product Owner"
+              ],
+              "revision": 3,
+              "specification_refs": [
+                {
+                  "id": "SPEC-PF-007",
+                  "revision": 2
+                },
+                {
+                  "id": "SPEC-PF-008",
+                  "revision": 2
+                }
+              ],
+              "test_refs": [
+                {
+                  "id": "TEST-S000-02",
+                  "revision": 1
+                }
+              ],
+              "title": "Prepare architecture, acceptance criteria and sprint plan",
+              "validation_methods": [
+                "documentary",
+                "static",
+                "inspection"
+              ]
+            }
+          ]
+        },
+        "reports": [],
+        "revision": "SCOPE-r1",
+        "revision_chain": [
+          "SCOPE-r1"
+        ],
+        "status": "VALID"
+      }
+    },
+    "sprint_id": "S000",
+    "status": "CALCULATED",
+    "tasks": [
+      {
+        "accepted": true,
+        "accepted_contribution": "40",
+        "accepted_criteria": [
+          "CA-S000-01@r6",
+          "CA-S000-02@r6"
+        ],
+        "canceled_in_current_scope": false,
+        "evidenced_criteria": [
+          "CA-S000-01@r6",
+          "CA-S000-02@r6"
+        ],
+        "implementation_contribution": "40",
+        "implementation_recorded": true,
+        "reason": "implementation requires a valid submission transition; verification requires current task-scoped evidence; acceptance requires an exact independent review of evidence for every mandatory criterion",
+        "required_criteria": [
+          "CA-S000-01@r6",
+          "CA-S000-02@r6"
+        ],
+        "required_for_closure": true,
+        "revision": 3,
+        "state": "accepted",
+        "task_id": "TASK-S000-DISCOVERY",
+        "valid_evidence_refs": [
+          {
+            "id": "EVD-S000-DISCOVERY",
+            "revision": 1
+          }
+        ],
+        "verified": true,
+        "verified_contribution": "40",
+        "weight": "40"
+      },
+      {
+        "accepted": true,
+        "accepted_contribution": "60",
+        "accepted_criteria": [
+          "CA-S000-03@r6",
+          "CA-S000-04@r6"
+        ],
+        "canceled_in_current_scope": false,
+        "evidenced_criteria": [
+          "CA-S000-03@r6",
+          "CA-S000-04@r6"
+        ],
+        "implementation_contribution": "60",
+        "implementation_recorded": true,
+        "reason": "implementation requires a valid submission transition; verification requires current task-scoped evidence; acceptance requires an exact independent review of evidence for every mandatory criterion",
+        "required_criteria": [
+          "CA-S000-03@r6",
+          "CA-S000-04@r6"
+        ],
+        "required_for_closure": true,
+        "revision": 3,
+        "state": "accepted",
+        "task_id": "TASK-S000-ARCHITECTURE",
+        "valid_evidence_refs": [
+          {
+            "id": "EVD-S000-ARCHITECTURE",
+            "revision": 2
+          }
+        ],
+        "verified": true,
+        "verified_contribution": "60",
+        "weight": "60"
+      }
+    ],
+    "traceability_status": "READY"
+  },
+  "stage": "pre_close",
+  "status": "READY",
+  "traceability": {
+    "accepted_criterion_ids_from_reviews": [
+      "CA-S000-01",
+      "CA-S000-02",
+      "CA-S000-03",
+      "CA-S000-04"
+    ],
+    "accepted_evidence_matrix": [
+      {
+        "criterion": {
+          "id": "CA-S000-01",
+          "revision": 6
+        },
+        "evidence_ref": {
+          "id": "EVD-S000-DISCOVERY",
+          "revision": 1
+        },
+        "review_refs": [
+          {
+            "id": "REV-S000-DISCOVERY-PO",
+            "revision": 1
+          }
+        ],
+        "task_ref": {
+          "id": "TASK-S000-DISCOVERY",
+          "revision": 3
+        }
+      },
+      {
+        "criterion": {
+          "id": "CA-S000-02",
+          "revision": 6
+        },
+        "evidence_ref": {
+          "id": "EVD-S000-DISCOVERY",
+          "revision": 1
+        },
+        "review_refs": [
+          {
+            "id": "REV-S000-DISCOVERY-PO",
+            "revision": 1
+          }
+        ],
+        "task_ref": {
+          "id": "TASK-S000-DISCOVERY",
+          "revision": 3
+        }
+      },
+      {
+        "criterion": {
+          "id": "CA-S000-03",
+          "revision": 6
+        },
+        "evidence_ref": {
+          "id": "EVD-S000-ARCHITECTURE",
+          "revision": 2
+        },
+        "review_refs": [
+          {
+            "id": "REV-S000-ARCHITECTURE-PO",
+            "revision": 1
+          }
+        ],
+        "task_ref": {
+          "id": "TASK-S000-ARCHITECTURE",
+          "revision": 3
+        }
+      },
+      {
+        "criterion": {
+          "id": "CA-S000-04",
+          "revision": 6
+        },
+        "evidence_ref": {
+          "id": "EVD-S000-ARCHITECTURE",
+          "revision": 2
+        },
+        "review_refs": [
+          {
+            "id": "REV-S000-ARCHITECTURE-PO",
+            "revision": 1
+          }
+        ],
+        "task_ref": {
+          "id": "TASK-S000-ARCHITECTURE",
+          "revision": 3
+        }
+      }
+    ],
+    "authenticity": "not_verified",
+    "authorization_granted": false,
+    "chain": [
+      "REQ",
+      "SPEC",
+      "AC",
+      "TASK",
+      "TEST",
+      "EVD",
+      "REVIEW"
+    ],
+    "conflicting_review_scopes": [],
+    "counts": {
+      "criteria": 11,
+      "evidence": 2,
+      "requirements": 8,
+      "reviews": 2,
+      "specifications": 8,
+      "tasks": 2,
+      "tests": 2
+    },
+    "effective_plan": {
+      "approval_reference": "docs/operations/authorization-sprint-000.json",
+      "global_scope_reference": null,
+      "integration_policy": "none",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "schema_version": "1.0.0",
+      "scope_revision": "SCOPE-r1",
+      "sprint": {
+        "id": "S000",
+        "revision": 3,
+        "title": "Discovery and Architecture"
+      },
+      "tasks": [
+        {
+          "acceptance_refs": [
+            "CA-S000-01",
+            "CA-S000-02"
+          ],
+          "assigned_actor": "Codex",
+          "assigned_role": "implementer",
+          "dependencies": [],
+          "effort_weight": 40,
+          "id": "TASK-S000-DISCOVERY",
+          "required_for_closure": true,
+          "requirement_refs": [
+            {
+              "id": "REQ-PF-005",
+              "revision": 1
+            },
+            {
+              "id": "REQ-PF-006",
+              "revision": 1
+            }
+          ],
+          "reviewer_actors": [
+            "Product Owner"
+          ],
+          "revision": 3,
+          "specification_refs": [
+            {
+              "id": "SPEC-PF-005",
+              "revision": 2
+            },
+            {
+              "id": "SPEC-PF-006",
+              "revision": 2
+            }
+          ],
+          "test_refs": [
+            {
+              "id": "TEST-S000-01",
+              "revision": 1
+            }
+          ],
+          "title": "Discover product, risks and current repository state",
+          "validation_methods": [
+            "documentary",
+            "static",
+            "inspection"
+          ]
+        },
+        {
+          "acceptance_refs": [
+            "CA-S000-03",
+            "CA-S000-04"
+          ],
+          "assigned_actor": "Codex",
+          "assigned_role": "architect",
+          "dependencies": [
+            "TASK-S000-DISCOVERY"
+          ],
+          "effort_weight": 60,
+          "id": "TASK-S000-ARCHITECTURE",
+          "required_for_closure": true,
+          "requirement_refs": [
+            {
+              "id": "REQ-PF-007",
+              "revision": 1
+            },
+            {
+              "id": "REQ-PF-008",
+              "revision": 1
+            }
+          ],
+          "reviewer_actors": [
+            "Product Owner"
+          ],
+          "revision": 3,
+          "specification_refs": [
+            {
+              "id": "SPEC-PF-007",
+              "revision": 2
+            },
+            {
+              "id": "SPEC-PF-008",
+              "revision": 2
+            }
+          ],
+          "test_refs": [
+            {
+              "id": "TEST-S000-02",
+              "revision": 1
+            }
+          ],
+          "title": "Prepare architecture, acceptance criteria and sprint plan",
+          "validation_methods": [
+            "documentary",
+            "static",
+            "inspection"
+          ]
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "artifacts": [
+          {
+            "path": ".specforge/discovery.json",
+            "purpose": "Canonical Discovery record",
+            "sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d",
+            "source_commit": "305b9091526e8aee484c18add4b4a2ac07eb95f7",
+            "source_sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d",
+            "status": "READY"
+          },
+          {
+            "path": "docs/planning/sprint-000.md",
+            "purpose": "S000 context and constraints",
+            "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+            "source_commit": "305b9091526e8aee484c18add4b4a2ac07eb95f7",
+            "source_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+            "status": "READY"
+          },
+          {
+            "path": "docs/operations/sprint-000-current-validation.json",
+            "purpose": "Current SpecForge discovery, manifest, G0/G1 and schema evaluation output",
+            "sha256": "ae431f401a7f4a0931dbf612fd39eb93feba8c49f31abfe7cc676d73d9010f9b",
+            "source_commit": "305b9091526e8aee484c18add4b4a2ac07eb95f7",
+            "source_sha256": "ae431f401a7f4a0931dbf612fd39eb93feba8c49f31abfe7cc676d73d9010f9b",
+            "status": "READY"
+          }
+        ],
+        "authenticity": "not_verified",
+        "context_commit": "798c69106d47c390850fdefda840bd5f62c22e68",
+        "criterion_refs": [
+          {
+            "id": "CA-S000-01",
+            "namespace": "sprint:S000",
+            "revision": 6
+          },
+          {
+            "id": "CA-S000-02",
+            "namespace": "sprint:S000",
+            "revision": 6
+          }
+        ],
+        "errors": [],
+        "evidence_class": "execution_recorded",
+        "id": "EVD-S000-DISCOVERY",
+        "outcome": "passed",
+        "revision": 1,
+        "satisfaction": "not_assessed",
+        "source_commit": "305b9091526e8aee484c18add4b4a2ac07eb95f7",
+        "status": "VALID",
+        "superseded": false
+      },
+      {
+        "artifacts": [
+          {
+            "path": "docs/architecture/overview.md",
+            "purpose": "MVP architecture, scope and decisions",
+            "sha256": "1e83b520b6f70c359e3808b16c2ae4357fc04123bc78322f8c0950fbf2adc77d",
+            "source_commit": "b80da8a863f786a88b707e84125974e52063b6db",
+            "source_sha256": "1e83b520b6f70c359e3808b16c2ae4357fc04123bc78322f8c0950fbf2adc77d",
+            "status": "READY"
+          },
+          {
+            "path": "docs/planning/sprint-000.md",
+            "purpose": "S000 acceptance criteria and roadmap boundaries",
+            "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+            "source_commit": "b80da8a863f786a88b707e84125974e52063b6db",
+            "source_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+            "status": "READY"
+          },
+          {
+            "path": ".specforge/sprint-000.json",
+            "purpose": "Canonical S000 plan and task traceability",
+            "sha256": "7ba1639cb118decefc2af0987b7d5c310338b4cec4c3d7386dc553ed3c4c35b7",
+            "source_commit": "b80da8a863f786a88b707e84125974e52063b6db",
+            "source_sha256": "7ba1639cb118decefc2af0987b7d5c310338b4cec4c3d7386dc553ed3c4c35b7",
+            "status": "READY"
+          },
+          {
+            "path": "docs/operations/sprint-000-current-validation.json",
+            "purpose": "Current plan, specification and CACCP validation outputs",
+            "sha256": "ae431f401a7f4a0931dbf612fd39eb93feba8c49f31abfe7cc676d73d9010f9b",
+            "source_commit": "b80da8a863f786a88b707e84125974e52063b6db",
+            "source_sha256": "ae431f401a7f4a0931dbf612fd39eb93feba8c49f31abfe7cc676d73d9010f9b",
+            "status": "READY"
+          },
+          {
+            "path": ".specforge/context/checkpoints/chk-7fd7392023f8.json",
+            "purpose": "Current CACCP checkpoint selected before this evidence record",
+            "sha256": "e3e3effa93a4abd4a23f7d12c29d549cba2d8c522b41a649260e98e43a872437",
+            "source_commit": "b80da8a863f786a88b707e84125974e52063b6db",
+            "source_sha256": "e3e3effa93a4abd4a23f7d12c29d549cba2d8c522b41a649260e98e43a872437",
+            "status": "READY"
+          }
+        ],
+        "authenticity": "not_verified",
+        "context_commit": "798c69106d47c390850fdefda840bd5f62c22e68",
+        "criterion_refs": [
+          {
+            "id": "CA-S000-03",
+            "namespace": "sprint:S000",
+            "revision": 6
+          },
+          {
+            "id": "CA-S000-04",
+            "namespace": "sprint:S000",
+            "revision": 6
+          }
+        ],
+        "errors": [],
+        "evidence_class": "execution_recorded",
+        "id": "EVD-S000-ARCHITECTURE",
+        "outcome": "passed",
+        "revision": 2,
+        "satisfaction": "not_assessed",
+        "source_commit": "b80da8a863f786a88b707e84125974e52063b6db",
+        "status": "VALID",
+        "superseded": false
+      }
+    ],
+    "issues": [],
+    "project": {
+      "id": "pipelineforge",
+      "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+    },
+    "resource_results": [],
+    "review_results": [
+      {
+        "authenticity": "not_verified",
+        "criteria": [
+          {
+            "decision": "accepted",
+            "id": "CA-S000-01",
+            "revision": 6
+          },
+          {
+            "decision": "accepted",
+            "id": "CA-S000-02",
+            "revision": 6
+          }
+        ],
+        "decision": "accepted",
+        "evidence_refs": [
+          {
+            "id": "EVD-S000-DISCOVERY",
+            "revision": 1
+          }
+        ],
+        "id": "REV-S000-DISCOVERY-PO",
+        "revision": 1,
+        "status": "VALID",
+        "superseded": false
+      },
+      {
+        "authenticity": "not_verified",
+        "criteria": [
+          {
+            "decision": "accepted",
+            "id": "CA-S000-03",
+            "revision": 6
+          },
+          {
+            "decision": "accepted",
+            "id": "CA-S000-04",
+            "revision": 6
+          }
+        ],
+        "decision": "accepted",
+        "evidence_refs": [
+          {
+            "id": "EVD-S000-ARCHITECTURE",
+            "revision": 2
+          }
+        ],
+        "id": "REV-S000-ARCHITECTURE-PO",
+        "revision": 1,
+        "status": "VALID",
+        "superseded": false
+      }
+    ],
+    "scope_resolution": {
+      "authorization_granted": false,
+      "baseline_revision": "SCOPE-r1",
+      "cancelled_task_ids": [],
+      "denominator": "100",
+      "effective_plan": {
+        "approval_reference": "docs/operations/authorization-sprint-000.json",
+        "global_scope_reference": null,
+        "integration_policy": "none",
+        "project": {
+          "id": "pipelineforge",
+          "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+        },
+        "schema_version": "1.0.0",
+        "scope_revision": "SCOPE-r1",
+        "sprint": {
+          "id": "S000",
+          "revision": 3,
+          "title": "Discovery and Architecture"
+        },
+        "tasks": [
+          {
+            "acceptance_refs": [
+              "CA-S000-01",
+              "CA-S000-02"
+            ],
+            "assigned_actor": "Codex",
+            "assigned_role": "implementer",
+            "dependencies": [],
+            "effort_weight": 40,
+            "id": "TASK-S000-DISCOVERY",
+            "required_for_closure": true,
+            "requirement_refs": [
+              {
+                "id": "REQ-PF-005",
+                "revision": 1
+              },
+              {
+                "id": "REQ-PF-006",
+                "revision": 1
+              }
+            ],
+            "reviewer_actors": [
+              "Product Owner"
+            ],
+            "revision": 3,
+            "specification_refs": [
+              {
+                "id": "SPEC-PF-005",
+                "revision": 2
+              },
+              {
+                "id": "SPEC-PF-006",
+                "revision": 2
+              }
+            ],
+            "test_refs": [
+              {
+                "id": "TEST-S000-01",
+                "revision": 1
+              }
+            ],
+            "title": "Discover product, risks and current repository state",
+            "validation_methods": [
+              "documentary",
+              "static",
+              "inspection"
+            ]
+          },
+          {
+            "acceptance_refs": [
+              "CA-S000-03",
+              "CA-S000-04"
+            ],
+            "assigned_actor": "Codex",
+            "assigned_role": "architect",
+            "dependencies": [
+              "TASK-S000-DISCOVERY"
+            ],
+            "effort_weight": 60,
+            "id": "TASK-S000-ARCHITECTURE",
+            "required_for_closure": true,
+            "requirement_refs": [
+              {
+                "id": "REQ-PF-007",
+                "revision": 1
+              },
+              {
+                "id": "REQ-PF-008",
+                "revision": 1
+              }
+            ],
+            "reviewer_actors": [
+              "Product Owner"
+            ],
+            "revision": 3,
+            "specification_refs": [
+              {
+                "id": "SPEC-PF-007",
+                "revision": 2
+              },
+              {
+                "id": "SPEC-PF-008",
+                "revision": 2
+              }
+            ],
+            "test_refs": [
+              {
+                "id": "TEST-S000-02",
+                "revision": 1
+              }
+            ],
+            "title": "Prepare architecture, acceptance criteria and sprint plan",
+            "validation_methods": [
+              "documentary",
+              "static",
+              "inspection"
+            ]
+          }
+        ]
+      },
+      "reports": [],
+      "revision": "SCOPE-r1",
+      "revision_chain": [
+        "SCOPE-r1"
+      ],
+      "status": "VALID"
+    },
+    "scope_revisions": [],
+    "sprint_plan": {
+      "approval": {
+        "action": "sprint.approve",
+        "approval_id": "po-approval-pipelineforge-s000-2026-12-04",
+        "authenticity": "not_verified",
+        "declared_role": "product_owner",
+        "destination_verified": true,
+        "effective_permission": "not_verified",
+        "permission_granted": false,
+        "reason": null,
+        "reference": "docs/operations/authorization-sprint-000.json",
+        "status": "DECLARATION_VALID"
+      },
+      "authorization_granted": false,
+      "dependencies": {
+        "TASK-S000-ARCHITECTURE": [
+          "TASK-S000-DISCOVERY"
+        ],
+        "TASK-S000-DISCOVERY": []
+      },
+      "effective_permissions": "not_checked",
+      "errors": [],
+      "issues": [],
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "scope_revision": "SCOPE-r1",
+      "sprint": {
+        "id": "S000",
+        "revision": 3,
+        "title": "Discovery and Architecture"
+      },
+      "status": "VALID",
+      "task_count": 2,
+      "weight_total": "100"
+    },
+    "status": "READY",
+    "structural_coverage": {
+      "satisfaction": "not_assessed_by_structural_trace",
+      "specification_criterion_ids": [
+        "CA-001",
+        "CA-002",
+        "CA-003",
+        "CA-004",
+        "CA-005",
+        "CA-006",
+        "CA-007",
+        "CA-S000-01",
+        "CA-S000-02",
+        "CA-S000-03",
+        "CA-S000-04"
+      ],
+      "task_criterion_ids": [
+        "CA-S000-01",
+        "CA-S000-02",
+        "CA-S000-03",
+        "CA-S000-04"
+      ]
+    },
+    "transition_history": {
+      "implementation_recorded": {
+        "TASK-S000-ARCHITECTURE": true,
+        "TASK-S000-DISCOVERY": true
+      },
+      "issues": [],
+      "recovered_entities": [],
+      "stale_event_ids": [],
+      "states": {
+        "evidence:EVD-S000-ARCHITECTURE@r2": "accepted",
+        "evidence:EVD-S000-DISCOVERY@r1": "accepted",
+        "review:REV-S000-ARCHITECTURE-PO@r1": "accepted",
+        "review:REV-S000-DISCOVERY-PO@r1": "accepted",
+        "sprint:S000": "accepted",
+        "task:TASK-S000-ARCHITECTURE": "accepted",
+        "task:TASK-S000-DISCOVERY": "accepted"
+      },
+      "status": "VALID"
+    }
+  }
+}

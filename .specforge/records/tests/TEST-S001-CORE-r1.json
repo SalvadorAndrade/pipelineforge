@@ -1,0 +1,39 @@
+{
+  "artifacts": [
+    "docs/operations/sprint-001-validation.json",
+    "docs/operations/sprint-001-validation.md"
+  ],
+  "command": "See docs/operations/sprint-001-validation.json and docs/operations/sprint-001-validation.md; no checks are rerun by this record.",
+  "criterion_refs": [
+    {
+      "id": "CA-001",
+      "revision": 1
+    },
+    {
+      "id": "CA-002",
+      "revision": 1
+    },
+    {
+      "id": "CA-003",
+      "revision": 1
+    },
+    {
+      "id": "CA-004",
+      "revision": 1
+    },
+    {
+      "id": "CA-007",
+      "revision": 1
+    }
+  ],
+  "id": "TEST-S001-CORE",
+  "method": "functional",
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "required": true,
+  "revision": 1,
+  "schema_version": "1.0.0",
+  "statement": "Automated and focused validation of discovery, findings, cost calculation, strategy rules, and read-only behavior."
+}

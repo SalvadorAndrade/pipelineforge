@@ -1,0 +1,1439 @@
+{
+  "acceptance_catalog": {
+    "catalog_project": {
+      "id": "pipelineforge",
+      "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+    },
+    "catalog_schema": "acceptance-catalog.schema.json@1.0.0",
+    "criteria": [
+      {
+        "applicability": "applicable",
+        "evidence": [
+          {
+            "path": "docs/planning/sprint-000.md",
+            "purpose": "acceptance evidence for CA-001",
+            "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+            "source_commit": null,
+            "status": "READY"
+          }
+        ],
+        "id": "CA-001",
+        "rationale": null,
+        "reason": "criterion identity and evidence references resolve; applicability and criterion satisfaction are not independently assessed by this evaluator",
+        "statement": "Static local discovery and audit do not execute repository code and expose evidence and limitations.",
+        "status": "PASS"
+      },
+      {
+        "applicability": "applicable",
+        "evidence": [
+          {
+            "path": "docs/planning/sprint-000.md",
+            "purpose": "acceptance evidence for CA-002",
+            "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+            "source_commit": null,
+            "status": "READY"
+          }
+        ],
+        "id": "CA-002",
+        "rationale": null,
+        "reason": "criterion identity and evidence references resolve; applicability and criterion satisfaction are not independently assessed by this evaluator",
+        "statement": "Every finding has a stable identifier, evidence, location, severity, confidence, impact, recommendation and relevant trade-offs.",
+        "status": "PASS"
+      },
+      {
+        "applicability": "applicable",
+        "evidence": [
+          {
+            "path": "docs/planning/sprint-000.md",
+            "purpose": "acceptance evidence for CA-003",
+            "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+            "source_commit": null,
+            "status": "READY"
+          }
+        ],
+        "id": "CA-003",
+        "rationale": null,
+        "reason": "criterion identity and evidence references resolve; applicability and criterion satisfaction are not independently assessed by this evaluator",
+        "statement": "Costs distinguish observed, estimated, simulated and incremental values and preserve source and date for rates.",
+        "status": "PASS"
+      },
+      {
+        "applicability": "applicable",
+        "evidence": [
+          {
+            "path": "docs/planning/sprint-000.md",
+            "purpose": "acceptance evidence for CA-004",
+            "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+            "source_commit": null,
+            "status": "READY"
+          }
+        ],
+        "id": "CA-004",
+        "rationale": null,
+        "reason": "criterion identity and evidence references resolve; applicability and criterion satisfaction are not independently assessed by this evaluator",
+        "statement": "Scenario comparisons retain quality, security and developer wait-time factors.",
+        "status": "PASS"
+      },
+      {
+        "applicability": "applicable",
+        "evidence": [
+          {
+            "path": "docs/planning/sprint-000.md",
+            "purpose": "acceptance evidence for CA-005",
+            "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+            "source_commit": null,
+            "status": "READY"
+          }
+        ],
+        "id": "CA-005",
+        "rationale": null,
+        "reason": "criterion identity and evidence references resolve; applicability and criterion satisfaction are not independently assessed by this evaluator",
+        "statement": "The HTML dashboard is self-contained and works offline.",
+        "status": "PASS"
+      },
+      {
+        "applicability": "applicable",
+        "evidence": [
+          {
+            "path": "docs/planning/sprint-000.md",
+            "purpose": "acceptance evidence for CA-006",
+            "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+            "source_commit": null,
+            "status": "READY"
+          }
+        ],
+        "id": "CA-006",
+        "rationale": null,
+        "reason": "criterion identity and evidence references resolve; applicability and criterion satisfaction are not independently assessed by this evaluator",
+        "statement": "Dashboard output is sanitized and the simulator recalculates locally.",
+        "status": "PASS"
+      },
+      {
+        "applicability": "applicable",
+        "evidence": [
+          {
+            "path": "docs/planning/sprint-000.md",
+            "purpose": "acceptance evidence for CA-007",
+            "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+            "source_commit": null,
+            "status": "READY"
+          }
+        ],
+        "id": "CA-007",
+        "rationale": null,
+        "reason": "criterion identity and evidence references resolve; applicability and criterion satisfaction are not independently assessed by this evaluator",
+        "statement": "Repository writes require explicit scoped authorization; infrastructure and deployment are excluded.",
+        "status": "PASS"
+      }
+    ],
+    "criteria_satisfaction": "not_assessed",
+    "status": "READY"
+  },
+  "activity": "publish",
+  "authorization_granted": false,
+  "checks": [
+    {
+      "applicability": "applicable",
+      "evidence": [
+        "G0"
+      ],
+      "gate": "G2",
+      "id": "G2-PREREQUISITE-G0",
+      "owner": "implementer",
+      "reason": "G0 result is READY",
+      "recovery": null,
+      "severity": "informational",
+      "status": "PASS"
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        "G1"
+      ],
+      "gate": "G2",
+      "id": "G2-PREREQUISITE-G1",
+      "owner": "implementer",
+      "reason": "G1 result is READY",
+      "recovery": null,
+      "severity": "informational",
+      "status": "PASS"
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        "Python runtime",
+        "readiness policy"
+      ],
+      "gate": "G2",
+      "id": "G2-RUNTIME",
+      "owner": "implementer",
+      "reason": "Python runtime is 3.12; effective policy requires 3.12+",
+      "recovery": null,
+      "severity": "informational",
+      "status": "PASS"
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        "CA-001",
+        "CA-002",
+        "CA-003",
+        "CA-004",
+        "CA-005",
+        "CA-006",
+        "CA-007"
+      ],
+      "gate": "G2",
+      "id": "G2-ACCEPTANCE-CRITERIA",
+      "owner": "implementer/architect",
+      "reason": "exact criterion IDs, project identity and digest-bound evidence resolve; applicability and criterion satisfaction are not independently assessed",
+      "recovery": null,
+      "severity": "informational",
+      "status": "PASS"
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        "platform ACL required"
+      ],
+      "gate": "G2",
+      "id": "G2-EFFECTIVE-PERMISSION",
+      "owner": "product_owner/platform",
+      "reason": "effective platform permissions for publish are not inspected by this local engine",
+      "recovery": "Supply or correct the linked evidence, then re-evaluate this gate.",
+      "severity": "blocking",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        ".specforge/records/approvals/publish-s001.json"
+      ],
+      "gate": "G2",
+      "id": "G2-OPERATION-AUTHORIZATION",
+      "owner": "product_owner/architect",
+      "reason": "scope/expiry declaration is valid; authenticity and effective platform permission remain unverified",
+      "recovery": "Supply or correct the linked evidence, then re-evaluate this gate.",
+      "severity": "blocking",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        ".specforge/context/current.json",
+        ".specforge/context/checkpoints/"
+      ],
+      "gate": "G2",
+      "id": "G2-CURRENT-CONTEXT",
+      "owner": "implementer",
+      "reason": "Context Engine restore reports READY",
+      "recovery": null,
+      "severity": "informational",
+      "status": "PASS"
+    },
+    {
+      "applicability": "applicable",
+      "evidence": [
+        ".specforge/records/approvals/publish-s001.json",
+        "docs/operations/github-publication-access-verification.json",
+        "docs/operations/sprint-000-closure-result.md",
+        "docs/operations/sprint-001-g3-review-bundle.json"
+      ],
+      "gate": "G2",
+      "id": "G2-REFERENCED-EVIDENCE",
+      "owner": "implementer",
+      "reason": "reference audit reports READY",
+      "recovery": null,
+      "severity": "informational",
+      "status": "PASS"
+    }
+  ],
+  "declared_input_fingerprint": "b5ec5b5bbf5a8c65cef4e56e2733c6c9b65bd88713f5a1f802ff7073dfd95a36",
+  "effective_controls": {
+    "activity": "publish",
+    "conditional_discovery_fields": [],
+    "minimum_python": [
+      3,
+      12
+    ],
+    "non_waivable_discovery_fields": [
+      "project.id",
+      "project.type",
+      "project.risk_classification",
+      "project.visibility",
+      "success_criteria"
+    ],
+    "require_acceptance": true,
+    "require_authorization": true,
+    "require_context": true,
+    "require_deployment": false,
+    "require_evidence": true,
+    "require_stack": false,
+    "require_starter": false,
+    "required_acceptance_refs": [
+      "CA-001",
+      "CA-002",
+      "CA-003",
+      "CA-004",
+      "CA-005",
+      "CA-006",
+      "CA-007"
+    ],
+    "required_discovery_fields": [
+      "project.id",
+      "project.type",
+      "project.risk_classification",
+      "project.visibility",
+      "success_criteria"
+    ],
+    "risk_classification": "moderate"
+  },
+  "effective_permissions": "not_checked",
+  "evaluated_at": "2026-12-07T02:28:34Z",
+  "evaluation_identity": {
+    "authorization_granted": false,
+    "branch": "feature/sprint-001-functional-mvp",
+    "context_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919",
+    "declared_input_fingerprint": "b5ec5b5bbf5a8c65cef4e56e2733c6c9b65bd88713f5a1f802ff7073dfd95a36",
+    "effective_evaluation_id": "207e51273937e4fff1cb0935e47980993d3dc4389cddbe9b8aadd10b32e36e44",
+    "evaluated_at": "2026-12-07T02:28:34Z",
+    "evaluation_id": "207e51273937e4fff1cb0935e47980993d3dc4389cddbe9b8aadd10b32e36e44",
+    "evaluation_status": "NEEDS_REVIEW",
+    "evidence_observations": {
+      "acceptance_criteria": {
+        "criteria": [
+          {
+            "criterion_id": "CA-001",
+            "evidence": [
+              {
+                "declared_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+                "observed_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+                "path": "docs/planning/sprint-000.md",
+                "source_commit": null,
+                "source_sha256": null,
+                "validation_status": "READY"
+              }
+            ],
+            "status": "PASS"
+          },
+          {
+            "criterion_id": "CA-002",
+            "evidence": [
+              {
+                "declared_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+                "observed_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+                "path": "docs/planning/sprint-000.md",
+                "source_commit": null,
+                "source_sha256": null,
+                "validation_status": "READY"
+              }
+            ],
+            "status": "PASS"
+          },
+          {
+            "criterion_id": "CA-003",
+            "evidence": [
+              {
+                "declared_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+                "observed_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+                "path": "docs/planning/sprint-000.md",
+                "source_commit": null,
+                "source_sha256": null,
+                "validation_status": "READY"
+              }
+            ],
+            "status": "PASS"
+          },
+          {
+            "criterion_id": "CA-004",
+            "evidence": [
+              {
+                "declared_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+                "observed_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+                "path": "docs/planning/sprint-000.md",
+                "source_commit": null,
+                "source_sha256": null,
+                "validation_status": "READY"
+              }
+            ],
+            "status": "PASS"
+          },
+          {
+            "criterion_id": "CA-005",
+            "evidence": [
+              {
+                "declared_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+                "observed_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+                "path": "docs/planning/sprint-000.md",
+                "source_commit": null,
+                "source_sha256": null,
+                "validation_status": "READY"
+              }
+            ],
+            "status": "PASS"
+          },
+          {
+            "criterion_id": "CA-006",
+            "evidence": [
+              {
+                "declared_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+                "observed_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+                "path": "docs/planning/sprint-000.md",
+                "source_commit": null,
+                "source_sha256": null,
+                "validation_status": "READY"
+              }
+            ],
+            "status": "PASS"
+          },
+          {
+            "criterion_id": "CA-007",
+            "evidence": [
+              {
+                "declared_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+                "observed_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+                "path": "docs/planning/sprint-000.md",
+                "source_commit": null,
+                "source_sha256": null,
+                "validation_status": "READY"
+              }
+            ],
+            "status": "PASS"
+          }
+        ],
+        "status": "READY"
+      },
+      "context": {
+        "checkpoint_id": "chk-78d730782ae8",
+        "context_commit": "fafae6280962529467675fba454bb4ceae55b7ad",
+        "references": [
+          {
+            "declared_sha256": "4c2a6cdab296682f1e371a91810b6b10c64f02cc0aae2a04e948879f79812af7",
+            "observed_sha256": "4c2a6cdab296682f1e371a91810b6b10c64f02cc0aae2a04e948879f79812af7",
+            "path": "docs/operations/po-authorization-consolidated-2026-12-06.md",
+            "purpose": "alcance autorizado y procedencia declarada",
+            "validation_status": "MATCH"
+          },
+          {
+            "declared_sha256": "13e18186ab4c7046b3db04f14d1c26fdb6953dba39ac1c1ed0232b433a69fc67",
+            "observed_sha256": "13e18186ab4c7046b3db04f14d1c26fdb6953dba39ac1c1ed0232b433a69fc67",
+            "path": "docs/operations/sprint-000-closure-result.md",
+            "purpose": "resultado del cierre de S000",
+            "validation_status": "MATCH"
+          },
+          {
+            "declared_sha256": "3811275b7af0eded67814186cb1338f42964a77a857939c0a79bd9947b73b47a",
+            "observed_sha256": "3811275b7af0eded67814186cb1338f42964a77a857939c0a79bd9947b73b47a",
+            "path": ".specforge/records/sprints/S001-r3.json",
+            "purpose": "plan canónico vigente S001",
+            "validation_status": "MATCH"
+          },
+          {
+            "declared_sha256": "03a648351e9c28bf5ff7c8250d655812fe15c63c6c182c7c6a0ad97a13dcde7c",
+            "observed_sha256": "03a648351e9c28bf5ff7c8250d655812fe15c63c6c182c7c6a0ad97a13dcde7c",
+            "path": ".specforge/records/tests/TEST-S001-CORE-r2.json",
+            "purpose": "test canónico core",
+            "validation_status": "MATCH"
+          },
+          {
+            "declared_sha256": "bdb372aa750771c6029c84f41412799054cf4dadcbf324424f585509f3dc3da4",
+            "observed_sha256": "bdb372aa750771c6029c84f41412799054cf4dadcbf324424f585509f3dc3da4",
+            "path": ".specforge/records/tests/TEST-S001-OUTPUTS-r2.json",
+            "purpose": "test canónico outputs",
+            "validation_status": "MATCH"
+          },
+          {
+            "declared_sha256": "083083e93036162b9f85bd3ef022c34f7d76a6487704b57ca3d622090ac86ec7",
+            "observed_sha256": "083083e93036162b9f85bd3ef022c34f7d76a6487704b57ca3d622090ac86ec7",
+            "path": ".specforge/records/tests/TEST-S001-E2E-r2.json",
+            "purpose": "test canónico documental",
+            "validation_status": "MATCH"
+          },
+          {
+            "declared_sha256": "75de06de5a864d280c64e1e1ad55f4c8979d54332bc3e0d1c8726bc4d9bb47aa",
+            "observed_sha256": "75de06de5a864d280c64e1e1ad55f4c8979d54332bc3e0d1c8726bc4d9bb47aa",
+            "path": ".specforge/records/evidence/EVD-S001-CORE-r3.json",
+            "purpose": "evidencia canónica del core",
+            "validation_status": "MATCH"
+          },
+          {
+            "declared_sha256": "df91c521a8ae205f61c5d9fb45c20745bff1641b3dfa001bdbe73ef2e2a49095",
+            "observed_sha256": "df91c521a8ae205f61c5d9fb45c20745bff1641b3dfa001bdbe73ef2e2a49095",
+            "path": ".specforge/records/evidence/EVD-S001-OUTPUTS-r3.json",
+            "purpose": "evidencia canónica de outputs",
+            "validation_status": "MATCH"
+          },
+          {
+            "declared_sha256": "ddb59653a20c1c087b79e2f42cd9c6226f4326ac8b7e102f77d1d95330e87070",
+            "observed_sha256": "ddb59653a20c1c087b79e2f42cd9c6226f4326ac8b7e102f77d1d95330e87070",
+            "path": ".specforge/records/evidence/EVD-S001-VALIDATION-r3.json",
+            "purpose": "evidencia canónica de validación",
+            "validation_status": "MATCH"
+          },
+          {
+            "declared_sha256": "41d6a34a7ab6a82c688d7551280402e62337927866bf0789bc2890f7e5c08601",
+            "observed_sha256": "41d6a34a7ab6a82c688d7551280402e62337927866bf0789bc2890f7e5c08601",
+            "path": "docs/operations/sprint-001-review-request.md",
+            "purpose": "decisiones de aceptación pendientes",
+            "validation_status": "MATCH"
+          },
+          {
+            "declared_sha256": "31530bee174118a1f1329fd48902a3dc4d260510dcea0fe911612a0018f003e9",
+            "observed_sha256": "31530bee174118a1f1329fd48902a3dc4d260510dcea0fe911612a0018f003e9",
+            "path": "docs/operations/sprint-001-g3-review-bundle.json",
+            "purpose": "bundle trazabilidad para revisión",
+            "validation_status": "MATCH"
+          },
+          {
+            "declared_sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "observed_sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "path": "docs/operations/sprint-001-validation.json",
+            "purpose": "resumen existente de validaciones S001",
+            "validation_status": "MATCH"
+          },
+          {
+            "declared_sha256": "35d139e6139229d1dfe71ca9968069864292d418e850d6331167f798b7d598e3",
+            "observed_sha256": "35d139e6139229d1dfe71ca9968069864292d418e850d6331167f798b7d598e3",
+            "path": "docs/operations/package-build.json",
+            "purpose": "build local del paquete 0.1.0",
+            "validation_status": "MATCH"
+          },
+          {
+            "declared_sha256": "1d3bea85c865715b1ef2eda3a19ed7d9dfa01a0091f3daccfd0d498d6737c891",
+            "observed_sha256": "1d3bea85c865715b1ef2eda3a19ed7d9dfa01a0091f3daccfd0d498d6737c891",
+            "path": "docs/operations/release-checklist.md",
+            "purpose": "checklist del release draft",
+            "validation_status": "MATCH"
+          },
+          {
+            "declared_sha256": "d0c6c2a9b935b32613ab071da827fc4caa54fdc8dfe9af4cef4cbfd763334fbe",
+            "observed_sha256": "d0c6c2a9b935b32613ab071da827fc4caa54fdc8dfe9af4cef4cbfd763334fbe",
+            "path": "README.md",
+            "purpose": "README español",
+            "validation_status": "MATCH"
+          },
+          {
+            "declared_sha256": "dfdf5885febab9eecce1e51c151312fc54c77461e1d71385b58331cbed58e317",
+            "observed_sha256": "dfdf5885febab9eecce1e51c151312fc54c77461e1d71385b58331cbed58e317",
+            "path": "README.en.md",
+            "purpose": "README inglés",
+            "validation_status": "MATCH"
+          },
+          {
+            "declared_sha256": "b271fb469ef161afc8c102b2cf7f130070436618bba86f90bb1f910fefadb790",
+            "observed_sha256": "b271fb469ef161afc8c102b2cf7f130070436618bba86f90bb1f910fefadb790",
+            "path": "CHANGELOG.md",
+            "purpose": "changelog",
+            "validation_status": "MATCH"
+          },
+          {
+            "declared_sha256": "6807e794d8ace74be04ea6c7bd0958fa5e59ec7e8844e15725b5c70640ad4ce3",
+            "observed_sha256": "6807e794d8ace74be04ea6c7bd0958fa5e59ec7e8844e15725b5c70640ad4ce3",
+            "path": "docs/releases/v0.1.0.md",
+            "purpose": "notas draft de release",
+            "validation_status": "MATCH"
+          },
+          {
+            "declared_sha256": "8b9ebcdd2641893dbbbaf97cc7cd5c4353ce39f1734d15f77af377f808ae3d03",
+            "observed_sha256": "8b9ebcdd2641893dbbbaf97cc7cd5c4353ce39f1734d15f77af377f808ae3d03",
+            "path": "docs/operations/github-publication-access-verification.json",
+            "purpose": "permisos y revisión de workflows vía API",
+            "validation_status": "MATCH"
+          }
+        ],
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git",
+        "status": "READY"
+      },
+      "declared_references": {
+        "commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919",
+        "references": [
+          {
+            "declared_sha256": "80d2f542ecfeb824e44ba73f1666bd9de12341090a1bea4379778c48dcdba8c0",
+            "observed_sha256": "80d2f542ecfeb824e44ba73f1666bd9de12341090a1bea4379778c48dcdba8c0",
+            "path": ".specforge/records/approvals/publish-s001.json",
+            "purpose": "explicit Product Owner declaration covering branch push and Draft PR",
+            "reason": null,
+            "source_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919",
+            "source_sha256": "80d2f542ecfeb824e44ba73f1666bd9de12341090a1bea4379778c48dcdba8c0",
+            "validation_status": "READY"
+          },
+          {
+            "declared_sha256": "8b9ebcdd2641893dbbbaf97cc7cd5c4353ce39f1734d15f77af377f808ae3d03",
+            "observed_sha256": "8b9ebcdd2641893dbbbaf97cc7cd5c4353ce39f1734d15f77af377f808ae3d03",
+            "path": "docs/operations/github-publication-access-verification.json",
+            "purpose": "read-only GitHub API evidence for public repo, admin permission and no workflows",
+            "reason": null,
+            "source_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919",
+            "source_sha256": "8b9ebcdd2641893dbbbaf97cc7cd5c4353ce39f1734d15f77af377f808ae3d03",
+            "validation_status": "READY"
+          },
+          {
+            "declared_sha256": "13e18186ab4c7046b3db04f14d1c26fdb6953dba39ac1c1ed0232b433a69fc67",
+            "observed_sha256": "13e18186ab4c7046b3db04f14d1c26fdb6953dba39ac1c1ed0232b433a69fc67",
+            "path": "docs/operations/sprint-000-closure-result.md",
+            "purpose": "completed S000 gate/closure record",
+            "reason": null,
+            "source_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919",
+            "source_sha256": "13e18186ab4c7046b3db04f14d1c26fdb6953dba39ac1c1ed0232b433a69fc67",
+            "validation_status": "READY"
+          },
+          {
+            "declared_sha256": "31530bee174118a1f1329fd48902a3dc4d260510dcea0fe911612a0018f003e9",
+            "observed_sha256": "31530bee174118a1f1329fd48902a3dc4d260510dcea0fe911612a0018f003e9",
+            "path": "docs/operations/sprint-001-g3-review-bundle.json",
+            "purpose": "current S001 review bundle",
+            "reason": null,
+            "source_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919",
+            "source_sha256": "31530bee174118a1f1329fd48902a3dc4d260510dcea0fe911612a0018f003e9",
+            "validation_status": "READY"
+          }
+        ],
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git",
+        "status": "READY"
+      }
+    },
+    "evidence_references": [
+      {
+        "path": ".specforge/records/approvals/publish-s001.json",
+        "sha256": "80d2f542ecfeb824e44ba73f1666bd9de12341090a1bea4379778c48dcdba8c0",
+        "source_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919"
+      },
+      {
+        "path": "docs/operations/github-publication-access-verification.json",
+        "sha256": "8b9ebcdd2641893dbbbaf97cc7cd5c4353ce39f1734d15f77af377f808ae3d03",
+        "source_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919"
+      },
+      {
+        "path": "docs/operations/sprint-000-closure-result.md",
+        "sha256": "13e18186ab4c7046b3db04f14d1c26fdb6953dba39ac1c1ed0232b433a69fc67",
+        "source_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919"
+      },
+      {
+        "path": "docs/operations/sprint-001-g3-review-bundle.json",
+        "sha256": "31530bee174118a1f1329fd48902a3dc4d260510dcea0fe911612a0018f003e9",
+        "source_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919"
+      },
+      {
+        "criterion_id": "CA-001",
+        "path": "docs/planning/sprint-000.md",
+        "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-002",
+        "path": "docs/planning/sprint-000.md",
+        "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-003",
+        "path": "docs/planning/sprint-000.md",
+        "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-004",
+        "path": "docs/planning/sprint-000.md",
+        "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-005",
+        "path": "docs/planning/sprint-000.md",
+        "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-006",
+        "path": "docs/planning/sprint-000.md",
+        "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-007",
+        "path": "docs/planning/sprint-000.md",
+        "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-01",
+        "path": "docs/planning/sprint-000.md",
+        "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-01",
+        "path": "docs/architecture/overview.md",
+        "sha256": "1e83b520b6f70c359e3808b16c2ae4357fc04123bc78322f8c0950fbf2adc77d",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-01",
+        "path": "docs/operations/authorization-architecture-reconciliation.md",
+        "sha256": "246a23159c06104b34b8849a8b4a001e7d85857f38bf8d5579f53c28a76748a4",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-01",
+        "path": "docs/operations/authorization-architecture-reconciliation.json",
+        "sha256": "4fa0f04f91a0d4ab25a2a38d4b182d791ae8526aa706f4acc9a104bc60a0f765",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-01",
+        "path": "docs/operations/sprint-000-acceptance.md",
+        "sha256": "b3ade8bff48fba190a509d7acf2939323bcd9e46ec84697e5853dd02fb6178ed",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-01",
+        "path": "docs/operations/sprint-000-readiness.json",
+        "sha256": "b42ab25882a9e7eaeb752f2b7a892b8c18c638a9cee5822cc49a0dd963d47aec",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-01",
+        "path": ".specforge/discovery.json",
+        "sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-01",
+        "path": ".specforge/manifest.json",
+        "sha256": "3841eac06d70466145cfd40df88fbba73548782c8e4aec7503c23b80df32396b",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-01",
+        "path": ".specforge/sprint-000.json",
+        "sha256": "7ba1639cb118decefc2af0987b7d5c310338b4cec4c3d7386dc553ed3c4c35b7",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-01",
+        "path": ".specforge/sprint-001.json",
+        "sha256": "ca5692fda156e1f2874a391caf9115e49441c54bc0cde87e4a54a00ec9f7ae21",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-01",
+        "path": "LICENSE",
+        "sha256": "a5dd8821ce68f44827bddd94de52f07e26777306b3f83fe72ddba1c99d4be2a2",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-01",
+        "path": "docs/operations/sprint-000-g3-reconciliation.md",
+        "sha256": "09e465a3f0fc4acd5ceccf9a80a8076121a9057703468c74252adf954ff2b416",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-02",
+        "path": "docs/planning/sprint-000.md",
+        "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-02",
+        "path": "docs/architecture/overview.md",
+        "sha256": "1e83b520b6f70c359e3808b16c2ae4357fc04123bc78322f8c0950fbf2adc77d",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-02",
+        "path": "docs/operations/authorization-architecture-reconciliation.md",
+        "sha256": "246a23159c06104b34b8849a8b4a001e7d85857f38bf8d5579f53c28a76748a4",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-02",
+        "path": "docs/operations/authorization-architecture-reconciliation.json",
+        "sha256": "4fa0f04f91a0d4ab25a2a38d4b182d791ae8526aa706f4acc9a104bc60a0f765",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-02",
+        "path": "docs/operations/sprint-000-acceptance.md",
+        "sha256": "b3ade8bff48fba190a509d7acf2939323bcd9e46ec84697e5853dd02fb6178ed",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-02",
+        "path": "docs/operations/sprint-000-readiness.json",
+        "sha256": "b42ab25882a9e7eaeb752f2b7a892b8c18c638a9cee5822cc49a0dd963d47aec",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-02",
+        "path": ".specforge/discovery.json",
+        "sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-02",
+        "path": ".specforge/manifest.json",
+        "sha256": "3841eac06d70466145cfd40df88fbba73548782c8e4aec7503c23b80df32396b",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-02",
+        "path": ".specforge/sprint-000.json",
+        "sha256": "7ba1639cb118decefc2af0987b7d5c310338b4cec4c3d7386dc553ed3c4c35b7",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-02",
+        "path": ".specforge/sprint-001.json",
+        "sha256": "ca5692fda156e1f2874a391caf9115e49441c54bc0cde87e4a54a00ec9f7ae21",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-02",
+        "path": "LICENSE",
+        "sha256": "a5dd8821ce68f44827bddd94de52f07e26777306b3f83fe72ddba1c99d4be2a2",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-02",
+        "path": "docs/operations/sprint-000-g3-reconciliation.md",
+        "sha256": "09e465a3f0fc4acd5ceccf9a80a8076121a9057703468c74252adf954ff2b416",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-03",
+        "path": "docs/planning/sprint-000.md",
+        "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-03",
+        "path": "docs/architecture/overview.md",
+        "sha256": "1e83b520b6f70c359e3808b16c2ae4357fc04123bc78322f8c0950fbf2adc77d",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-03",
+        "path": "docs/operations/authorization-architecture-reconciliation.md",
+        "sha256": "246a23159c06104b34b8849a8b4a001e7d85857f38bf8d5579f53c28a76748a4",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-03",
+        "path": "docs/operations/authorization-architecture-reconciliation.json",
+        "sha256": "4fa0f04f91a0d4ab25a2a38d4b182d791ae8526aa706f4acc9a104bc60a0f765",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-03",
+        "path": "docs/operations/sprint-000-acceptance.md",
+        "sha256": "b3ade8bff48fba190a509d7acf2939323bcd9e46ec84697e5853dd02fb6178ed",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-03",
+        "path": "docs/operations/sprint-000-readiness.json",
+        "sha256": "b42ab25882a9e7eaeb752f2b7a892b8c18c638a9cee5822cc49a0dd963d47aec",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-03",
+        "path": ".specforge/discovery.json",
+        "sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-03",
+        "path": ".specforge/manifest.json",
+        "sha256": "3841eac06d70466145cfd40df88fbba73548782c8e4aec7503c23b80df32396b",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-03",
+        "path": ".specforge/sprint-000.json",
+        "sha256": "7ba1639cb118decefc2af0987b7d5c310338b4cec4c3d7386dc553ed3c4c35b7",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-03",
+        "path": ".specforge/sprint-001.json",
+        "sha256": "ca5692fda156e1f2874a391caf9115e49441c54bc0cde87e4a54a00ec9f7ae21",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-03",
+        "path": "LICENSE",
+        "sha256": "a5dd8821ce68f44827bddd94de52f07e26777306b3f83fe72ddba1c99d4be2a2",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-03",
+        "path": "docs/operations/sprint-000-g3-reconciliation.md",
+        "sha256": "09e465a3f0fc4acd5ceccf9a80a8076121a9057703468c74252adf954ff2b416",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-04",
+        "path": "docs/planning/sprint-000.md",
+        "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-04",
+        "path": "docs/architecture/overview.md",
+        "sha256": "1e83b520b6f70c359e3808b16c2ae4357fc04123bc78322f8c0950fbf2adc77d",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-04",
+        "path": "docs/operations/authorization-architecture-reconciliation.md",
+        "sha256": "246a23159c06104b34b8849a8b4a001e7d85857f38bf8d5579f53c28a76748a4",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-04",
+        "path": "docs/operations/authorization-architecture-reconciliation.json",
+        "sha256": "4fa0f04f91a0d4ab25a2a38d4b182d791ae8526aa706f4acc9a104bc60a0f765",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-04",
+        "path": "docs/operations/sprint-000-acceptance.md",
+        "sha256": "b3ade8bff48fba190a509d7acf2939323bcd9e46ec84697e5853dd02fb6178ed",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-04",
+        "path": "docs/operations/sprint-000-readiness.json",
+        "sha256": "b42ab25882a9e7eaeb752f2b7a892b8c18c638a9cee5822cc49a0dd963d47aec",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-04",
+        "path": ".specforge/discovery.json",
+        "sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-04",
+        "path": ".specforge/manifest.json",
+        "sha256": "3841eac06d70466145cfd40df88fbba73548782c8e4aec7503c23b80df32396b",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-04",
+        "path": ".specforge/sprint-000.json",
+        "sha256": "7ba1639cb118decefc2af0987b7d5c310338b4cec4c3d7386dc553ed3c4c35b7",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-04",
+        "path": ".specforge/sprint-001.json",
+        "sha256": "ca5692fda156e1f2874a391caf9115e49441c54bc0cde87e4a54a00ec9f7ae21",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-04",
+        "path": "LICENSE",
+        "sha256": "a5dd8821ce68f44827bddd94de52f07e26777306b3f83fe72ddba1c99d4be2a2",
+        "source_commit": null
+      },
+      {
+        "criterion_id": "CA-S000-04",
+        "path": "docs/operations/sprint-000-g3-reconciliation.md",
+        "sha256": "09e465a3f0fc4acd5ceccf9a80a8076121a9057703468c74252adf954ff2b416",
+        "source_commit": null
+      }
+    ],
+    "gate": "G2",
+    "input_digests": {
+      "acceptance_catalog_sha256": "e1a0a0dd34bb94b7698971b9fc09b012b2bdc40f4f347ea278c1b169dd491d67",
+      "discovery_brief_sha256": "24e304327e0ebe0ee975ac791aa3a54da77d1f6e62ae76685f594e2db4b47816",
+      "evaluation_bundle_sha256": null,
+      "evidence_sha256": "5e1f80701b2a58e137fb91ba2bfc4076fcf4e63966a807c167a60fbd202efb90",
+      "project_manifest_sha256": "e441ff229a83380e225d7e740b753ef73956944113dab1f9d49df5b2ce55cb51",
+      "readiness_profile_sha256": "50ccc3b045bdc779259dc362d67247801e537be1deef00e5beb45d3737d78412"
+    },
+    "input_fingerprint": "b5ec5b5bbf5a8c65cef4e56e2733c6c9b65bd88713f5a1f802ff7073dfd95a36",
+    "input_paths": {
+      "acceptance_catalog": ".specforge/acceptance-catalog.json"
+    },
+    "policy": {
+      "controls": {
+        "conditional": {
+          "deployment": {
+            "applies_when": [
+              "deploy"
+            ],
+            "required": false
+          },
+          "effective_platform_permission_review": {
+            "applies_when": [
+              "deploy",
+              "merge",
+              "publish"
+            ],
+            "required": true
+          },
+          "high_critical_risk": {
+            "applies_when": [
+              "high",
+              "critical"
+            ],
+            "context_and_evidence_required": false
+          },
+          "scope_authorization": {
+            "applies_when": [
+              "deploy",
+              "implementation",
+              "initialize",
+              "merge",
+              "publish"
+            ],
+            "required": true
+          },
+          "starter": {
+            "applies_when": [
+              "initialize"
+            ],
+            "required": false
+          }
+        },
+        "minimum_mandatory": {
+          "non_waivable_discovery_fields": [
+            "project.id",
+            "project.type",
+            "project.risk_classification",
+            "project.visibility",
+            "success_criteria"
+          ],
+          "require_acceptance": true,
+          "require_authorization": true,
+          "require_context": true,
+          "require_deployment": false,
+          "require_evidence": true,
+          "require_stack": false,
+          "require_starter": false,
+          "required_discovery_fields": [
+            "project.id",
+            "project.type",
+            "project.risk_classification",
+            "project.visibility",
+            "success_criteria"
+          ]
+        },
+        "not_applicable": [
+          "deployment",
+          "starter"
+        ],
+        "profile_additions": {
+          "require_context": false,
+          "require_evidence": false,
+          "require_stack": false,
+          "required_acceptance_refs": [
+            "CA-001",
+            "CA-002",
+            "CA-003",
+            "CA-004",
+            "CA-005",
+            "CA-006",
+            "CA-007"
+          ],
+          "required_discovery_fields": []
+        }
+      },
+      "id": "specforge-core-readiness-minimums",
+      "version": "1.0.0"
+    },
+    "project_id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git",
+    "validity": "point_in_time_only; re-evaluate after any relevant input, evidence, policy, or context change"
+  },
+  "evidence_observations": {
+    "acceptance_criteria": {
+      "criteria": [
+        {
+          "criterion_id": "CA-001",
+          "evidence": [
+            {
+              "declared_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "observed_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "path": "docs/planning/sprint-000.md",
+              "source_commit": null,
+              "source_sha256": null,
+              "validation_status": "READY"
+            }
+          ],
+          "status": "PASS"
+        },
+        {
+          "criterion_id": "CA-002",
+          "evidence": [
+            {
+              "declared_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "observed_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "path": "docs/planning/sprint-000.md",
+              "source_commit": null,
+              "source_sha256": null,
+              "validation_status": "READY"
+            }
+          ],
+          "status": "PASS"
+        },
+        {
+          "criterion_id": "CA-003",
+          "evidence": [
+            {
+              "declared_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "observed_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "path": "docs/planning/sprint-000.md",
+              "source_commit": null,
+              "source_sha256": null,
+              "validation_status": "READY"
+            }
+          ],
+          "status": "PASS"
+        },
+        {
+          "criterion_id": "CA-004",
+          "evidence": [
+            {
+              "declared_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "observed_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "path": "docs/planning/sprint-000.md",
+              "source_commit": null,
+              "source_sha256": null,
+              "validation_status": "READY"
+            }
+          ],
+          "status": "PASS"
+        },
+        {
+          "criterion_id": "CA-005",
+          "evidence": [
+            {
+              "declared_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "observed_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "path": "docs/planning/sprint-000.md",
+              "source_commit": null,
+              "source_sha256": null,
+              "validation_status": "READY"
+            }
+          ],
+          "status": "PASS"
+        },
+        {
+          "criterion_id": "CA-006",
+          "evidence": [
+            {
+              "declared_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "observed_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "path": "docs/planning/sprint-000.md",
+              "source_commit": null,
+              "source_sha256": null,
+              "validation_status": "READY"
+            }
+          ],
+          "status": "PASS"
+        },
+        {
+          "criterion_id": "CA-007",
+          "evidence": [
+            {
+              "declared_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "observed_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "path": "docs/planning/sprint-000.md",
+              "source_commit": null,
+              "source_sha256": null,
+              "validation_status": "READY"
+            }
+          ],
+          "status": "PASS"
+        }
+      ],
+      "status": "READY"
+    },
+    "context": {
+      "checkpoint_id": "chk-78d730782ae8",
+      "context_commit": "fafae6280962529467675fba454bb4ceae55b7ad",
+      "references": [
+        {
+          "declared_sha256": "4c2a6cdab296682f1e371a91810b6b10c64f02cc0aae2a04e948879f79812af7",
+          "observed_sha256": "4c2a6cdab296682f1e371a91810b6b10c64f02cc0aae2a04e948879f79812af7",
+          "path": "docs/operations/po-authorization-consolidated-2026-12-06.md",
+          "purpose": "alcance autorizado y procedencia declarada",
+          "validation_status": "MATCH"
+        },
+        {
+          "declared_sha256": "13e18186ab4c7046b3db04f14d1c26fdb6953dba39ac1c1ed0232b433a69fc67",
+          "observed_sha256": "13e18186ab4c7046b3db04f14d1c26fdb6953dba39ac1c1ed0232b433a69fc67",
+          "path": "docs/operations/sprint-000-closure-result.md",
+          "purpose": "resultado del cierre de S000",
+          "validation_status": "MATCH"
+        },
+        {
+          "declared_sha256": "3811275b7af0eded67814186cb1338f42964a77a857939c0a79bd9947b73b47a",
+          "observed_sha256": "3811275b7af0eded67814186cb1338f42964a77a857939c0a79bd9947b73b47a",
+          "path": ".specforge/records/sprints/S001-r3.json",
+          "purpose": "plan canónico vigente S001",
+          "validation_status": "MATCH"
+        },
+        {
+          "declared_sha256": "03a648351e9c28bf5ff7c8250d655812fe15c63c6c182c7c6a0ad97a13dcde7c",
+          "observed_sha256": "03a648351e9c28bf5ff7c8250d655812fe15c63c6c182c7c6a0ad97a13dcde7c",
+          "path": ".specforge/records/tests/TEST-S001-CORE-r2.json",
+          "purpose": "test canónico core",
+          "validation_status": "MATCH"
+        },
+        {
+          "declared_sha256": "bdb372aa750771c6029c84f41412799054cf4dadcbf324424f585509f3dc3da4",
+          "observed_sha256": "bdb372aa750771c6029c84f41412799054cf4dadcbf324424f585509f3dc3da4",
+          "path": ".specforge/records/tests/TEST-S001-OUTPUTS-r2.json",
+          "purpose": "test canónico outputs",
+          "validation_status": "MATCH"
+        },
+        {
+          "declared_sha256": "083083e93036162b9f85bd3ef022c34f7d76a6487704b57ca3d622090ac86ec7",
+          "observed_sha256": "083083e93036162b9f85bd3ef022c34f7d76a6487704b57ca3d622090ac86ec7",
+          "path": ".specforge/records/tests/TEST-S001-E2E-r2.json",
+          "purpose": "test canónico documental",
+          "validation_status": "MATCH"
+        },
+        {
+          "declared_sha256": "75de06de5a864d280c64e1e1ad55f4c8979d54332bc3e0d1c8726bc4d9bb47aa",
+          "observed_sha256": "75de06de5a864d280c64e1e1ad55f4c8979d54332bc3e0d1c8726bc4d9bb47aa",
+          "path": ".specforge/records/evidence/EVD-S001-CORE-r3.json",
+          "purpose": "evidencia canónica del core",
+          "validation_status": "MATCH"
+        },
+        {
+          "declared_sha256": "df91c521a8ae205f61c5d9fb45c20745bff1641b3dfa001bdbe73ef2e2a49095",
+          "observed_sha256": "df91c521a8ae205f61c5d9fb45c20745bff1641b3dfa001bdbe73ef2e2a49095",
+          "path": ".specforge/records/evidence/EVD-S001-OUTPUTS-r3.json",
+          "purpose": "evidencia canónica de outputs",
+          "validation_status": "MATCH"
+        },
+        {
+          "declared_sha256": "ddb59653a20c1c087b79e2f42cd9c6226f4326ac8b7e102f77d1d95330e87070",
+          "observed_sha256": "ddb59653a20c1c087b79e2f42cd9c6226f4326ac8b7e102f77d1d95330e87070",
+          "path": ".specforge/records/evidence/EVD-S001-VALIDATION-r3.json",
+          "purpose": "evidencia canónica de validación",
+          "validation_status": "MATCH"
+        },
+        {
+          "declared_sha256": "41d6a34a7ab6a82c688d7551280402e62337927866bf0789bc2890f7e5c08601",
+          "observed_sha256": "41d6a34a7ab6a82c688d7551280402e62337927866bf0789bc2890f7e5c08601",
+          "path": "docs/operations/sprint-001-review-request.md",
+          "purpose": "decisiones de aceptación pendientes",
+          "validation_status": "MATCH"
+        },
+        {
+          "declared_sha256": "31530bee174118a1f1329fd48902a3dc4d260510dcea0fe911612a0018f003e9",
+          "observed_sha256": "31530bee174118a1f1329fd48902a3dc4d260510dcea0fe911612a0018f003e9",
+          "path": "docs/operations/sprint-001-g3-review-bundle.json",
+          "purpose": "bundle trazabilidad para revisión",
+          "validation_status": "MATCH"
+        },
+        {
+          "declared_sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+          "observed_sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+          "path": "docs/operations/sprint-001-validation.json",
+          "purpose": "resumen existente de validaciones S001",
+          "validation_status": "MATCH"
+        },
+        {
+          "declared_sha256": "35d139e6139229d1dfe71ca9968069864292d418e850d6331167f798b7d598e3",
+          "observed_sha256": "35d139e6139229d1dfe71ca9968069864292d418e850d6331167f798b7d598e3",
+          "path": "docs/operations/package-build.json",
+          "purpose": "build local del paquete 0.1.0",
+          "validation_status": "MATCH"
+        },
+        {
+          "declared_sha256": "1d3bea85c865715b1ef2eda3a19ed7d9dfa01a0091f3daccfd0d498d6737c891",
+          "observed_sha256": "1d3bea85c865715b1ef2eda3a19ed7d9dfa01a0091f3daccfd0d498d6737c891",
+          "path": "docs/operations/release-checklist.md",
+          "purpose": "checklist del release draft",
+          "validation_status": "MATCH"
+        },
+        {
+          "declared_sha256": "d0c6c2a9b935b32613ab071da827fc4caa54fdc8dfe9af4cef4cbfd763334fbe",
+          "observed_sha256": "d0c6c2a9b935b32613ab071da827fc4caa54fdc8dfe9af4cef4cbfd763334fbe",
+          "path": "README.md",
+          "purpose": "README español",
+          "validation_status": "MATCH"
+        },
+        {
+          "declared_sha256": "dfdf5885febab9eecce1e51c151312fc54c77461e1d71385b58331cbed58e317",
+          "observed_sha256": "dfdf5885febab9eecce1e51c151312fc54c77461e1d71385b58331cbed58e317",
+          "path": "README.en.md",
+          "purpose": "README inglés",
+          "validation_status": "MATCH"
+        },
+        {
+          "declared_sha256": "b271fb469ef161afc8c102b2cf7f130070436618bba86f90bb1f910fefadb790",
+          "observed_sha256": "b271fb469ef161afc8c102b2cf7f130070436618bba86f90bb1f910fefadb790",
+          "path": "CHANGELOG.md",
+          "purpose": "changelog",
+          "validation_status": "MATCH"
+        },
+        {
+          "declared_sha256": "6807e794d8ace74be04ea6c7bd0958fa5e59ec7e8844e15725b5c70640ad4ce3",
+          "observed_sha256": "6807e794d8ace74be04ea6c7bd0958fa5e59ec7e8844e15725b5c70640ad4ce3",
+          "path": "docs/releases/v0.1.0.md",
+          "purpose": "notas draft de release",
+          "validation_status": "MATCH"
+        },
+        {
+          "declared_sha256": "8b9ebcdd2641893dbbbaf97cc7cd5c4353ce39f1734d15f77af377f808ae3d03",
+          "observed_sha256": "8b9ebcdd2641893dbbbaf97cc7cd5c4353ce39f1734d15f77af377f808ae3d03",
+          "path": "docs/operations/github-publication-access-verification.json",
+          "purpose": "permisos y revisión de workflows vía API",
+          "validation_status": "MATCH"
+        }
+      ],
+      "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git",
+      "status": "READY"
+    },
+    "declared_references": {
+      "commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919",
+      "references": [
+        {
+          "declared_sha256": "80d2f542ecfeb824e44ba73f1666bd9de12341090a1bea4379778c48dcdba8c0",
+          "observed_sha256": "80d2f542ecfeb824e44ba73f1666bd9de12341090a1bea4379778c48dcdba8c0",
+          "path": ".specforge/records/approvals/publish-s001.json",
+          "purpose": "explicit Product Owner declaration covering branch push and Draft PR",
+          "reason": null,
+          "source_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919",
+          "source_sha256": "80d2f542ecfeb824e44ba73f1666bd9de12341090a1bea4379778c48dcdba8c0",
+          "validation_status": "READY"
+        },
+        {
+          "declared_sha256": "8b9ebcdd2641893dbbbaf97cc7cd5c4353ce39f1734d15f77af377f808ae3d03",
+          "observed_sha256": "8b9ebcdd2641893dbbbaf97cc7cd5c4353ce39f1734d15f77af377f808ae3d03",
+          "path": "docs/operations/github-publication-access-verification.json",
+          "purpose": "read-only GitHub API evidence for public repo, admin permission and no workflows",
+          "reason": null,
+          "source_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919",
+          "source_sha256": "8b9ebcdd2641893dbbbaf97cc7cd5c4353ce39f1734d15f77af377f808ae3d03",
+          "validation_status": "READY"
+        },
+        {
+          "declared_sha256": "13e18186ab4c7046b3db04f14d1c26fdb6953dba39ac1c1ed0232b433a69fc67",
+          "observed_sha256": "13e18186ab4c7046b3db04f14d1c26fdb6953dba39ac1c1ed0232b433a69fc67",
+          "path": "docs/operations/sprint-000-closure-result.md",
+          "purpose": "completed S000 gate/closure record",
+          "reason": null,
+          "source_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919",
+          "source_sha256": "13e18186ab4c7046b3db04f14d1c26fdb6953dba39ac1c1ed0232b433a69fc67",
+          "validation_status": "READY"
+        },
+        {
+          "declared_sha256": "31530bee174118a1f1329fd48902a3dc4d260510dcea0fe911612a0018f003e9",
+          "observed_sha256": "31530bee174118a1f1329fd48902a3dc4d260510dcea0fe911612a0018f003e9",
+          "path": "docs/operations/sprint-001-g3-review-bundle.json",
+          "purpose": "current S001 review bundle",
+          "reason": null,
+          "source_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919",
+          "source_sha256": "31530bee174118a1f1329fd48902a3dc4d260510dcea0fe911612a0018f003e9",
+          "validation_status": "READY"
+        }
+      ],
+      "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git",
+      "status": "READY"
+    }
+  },
+  "gate": "G2",
+  "input_fingerprint": "b5ec5b5bbf5a8c65cef4e56e2733c6c9b65bd88713f5a1f802ff7073dfd95a36",
+  "policy": {
+    "controls": {
+      "conditional": {
+        "deployment": {
+          "applies_when": [
+            "deploy"
+          ],
+          "required": false
+        },
+        "effective_platform_permission_review": {
+          "applies_when": [
+            "deploy",
+            "merge",
+            "publish"
+          ],
+          "required": true
+        },
+        "high_critical_risk": {
+          "applies_when": [
+            "high",
+            "critical"
+          ],
+          "context_and_evidence_required": false
+        },
+        "scope_authorization": {
+          "applies_when": [
+            "deploy",
+            "implementation",
+            "initialize",
+            "merge",
+            "publish"
+          ],
+          "required": true
+        },
+        "starter": {
+          "applies_when": [
+            "initialize"
+          ],
+          "required": false
+        }
+      },
+      "minimum_mandatory": {
+        "non_waivable_discovery_fields": [
+          "project.id",
+          "project.type",
+          "project.risk_classification",
+          "project.visibility",
+          "success_criteria"
+        ],
+        "require_acceptance": true,
+        "require_authorization": true,
+        "require_context": true,
+        "require_deployment": false,
+        "require_evidence": true,
+        "require_stack": false,
+        "require_starter": false,
+        "required_discovery_fields": [
+          "project.id",
+          "project.type",
+          "project.risk_classification",
+          "project.visibility",
+          "success_criteria"
+        ]
+      },
+      "not_applicable": [
+        "deployment",
+        "starter"
+      ],
+      "profile_additions": {
+        "require_context": false,
+        "require_evidence": false,
+        "require_stack": false,
+        "required_acceptance_refs": [
+          "CA-001",
+          "CA-002",
+          "CA-003",
+          "CA-004",
+          "CA-005",
+          "CA-006",
+          "CA-007"
+        ],
+        "required_discovery_fields": []
+      }
+    },
+    "id": "specforge-core-readiness-minimums",
+    "version": "1.0.0"
+  },
+  "prerequisites": {
+    "G0": "READY",
+    "G1": "READY"
+  },
+  "profile_id": "pipelineforge-sprint-000-v1",
+  "status": "NEEDS_REVIEW"
+}
