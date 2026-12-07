@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "sprint": "S003",
+  "release_version": "0.2.0.dev0",
+  "governance": {
+    "execution_mode": "limited_product_owner_exception",
+    "canonical_sprint_status": "not_started",
+    "s001_status_changed": false,
+    "g3_changed": false,
+    "specforge_modified": false
+  },
+  "environment": {
+    "os": "macOS",
+    "python": "3.12.13",
+    "pipx_available": false,
+    "codex_cli_detected": true,
+    "claude_code_cli_detected": true,
+    "windows_empirical_validation": false,
+    "linux_empirical_validation": false,
+    "codex_skill_discovery_observed": false,
+    "claude_skill_discovery_observed": false
+  },
+  "package": {
+    "artifact": "pipelineforge-0.2.0.dev0-py3-none-any.whl",
+    "build_result": "passed",
+    "size_bytes": 43586,
+    "sha256": "67473f4cb983d8895b433e95cd44fa84238a525fc334f4943916b6aadab1568e",
+    "canonical_skill_included": true,
+    "installed_in_temporary_venv": true
+  },
+  "validations": [
+    {
+      "id": "V-S003-01",
+      "kind": "focused_tests",
+      "result": "passed",
+      "summary": "11 distribution management tests passed; covered Skill activation metadata, help, install idempotence, ownership, symlink/path refusal, wheel digest and identity, pipx safety threshold, optional update check, and fail-closed CLI removal."
+    },
+    {
+      "id": "V-S003-02",
+      "kind": "static",
+      "result": "passed",
+      "summary": "Python 3.12 byte-compilation, POSIX shell syntax checks, and git diff --check passed."
+    },
+    {
+      "id": "V-S003-03",
+      "kind": "package",
+      "result": "passed",
+      "summary": "Built and installed the final wheel in a clean temporary virtual environment, confirmed the distribution metadata and canonical Skill data-file, installed the Skill to both documented user paths, confirmed copied bytes match the canonical Skill, and ran Doctor in text/JSON modes."
+    },
+    {
+      "id": "V-S003-04",
+      "kind": "smoke",
+      "result": "passed",
+      "summary": "Installed both user-scope Skills twice, confirmed matching digest and Doctor integrity, then selectively uninstalled them. Existing analyze/propose/verify commands generated and verified outputs while reporting target_repository_modified=false."
+    },
+    {
+      "id": "V-S003-05",
+      "kind": "independent_project",
+      "result": "passed",
+      "summary": "POSIX install.sh and uninstall.sh installed and removed a Codex Skill in a separate temporary project without installing the CLI there."
+    },
+    {
+      "id": "V-S003-06",
+      "kind": "documentation",
+      "result": "passed",
+      "summary": "Changed Markdown documents have zero broken local links."
+    },
+    {
+      "id": "V-S003-07",
+      "kind": "security_scan",
+      "result": "passed",
+      "summary": "Scan of added text for common GitHub, AWS, private-key, and live secret patterns found zero matches."
+    },
+    {
+      "id": "V-S003-08",
+      "kind": "github_configuration",
+      "result": "passed",
+      "summary": "The repository currently has zero configured GitHub Actions workflows; no workflow was executed."
+    }
+  ],
+  "acceptance": [
+    {"id": "CA-S003-01", "status": "verified_for_macos", "evidence": ["V-S003-02", "V-S003-03"]},
+    {"id": "CA-S003-02", "status": "verified_for_skill_copy", "evidence": ["V-S003-01", "V-S003-04"]},
+    {"id": "CA-S003-03", "status": "paths_verified_discovery_unverified", "evidence": ["V-S003-04"]},
+    {"id": "CA-S003-04", "status": "verified_local", "evidence": ["V-S003-01", "V-S003-03", "V-S003-04"]},
+    {"id": "CA-S003-05", "status": "partial_pipx_runtime_unavailable", "evidence": ["V-S003-01"]},
+    {"id": "CA-S003-06", "status": "partial_cli_removal_runtime_unavailable", "evidence": ["V-S003-01", "V-S003-04"]},
+    {"id": "CA-S003-07", "status": "verified_smoke", "evidence": ["V-S003-04"]},
+    {"id": "CA-S003-08", "status": "verified", "evidence": ["V-S003-06"]},
+    {"id": "CA-S003-09", "status": "verified_focused", "evidence": ["V-S003-01", "V-S003-07"]},
+    {"id": "CA-S003-10", "status": "verified_posix", "evidence": ["V-S003-05"]}
+  ],
+  "not_run": [
+    "Windows PowerShell installer execution (PowerShell is unavailable in this environment).",
+    "Linux installation or compatibility claims.",
+    "Empirical Skill discovery or invocation inside a Codex/Claude Code session.",
+    "pipx install/upgrade/uninstall end-to-end (pipx is unavailable); pipx operations are guarded and their failure boundaries are unit-tested.",
+    "GitHub Actions, merge, PyPI publication, tag creation, or release publication."
+  ],
+  "cost": {
+    "additional_usd": 0,
+    "telemetry": false,
+    "permanent_services": false
+  }
+}

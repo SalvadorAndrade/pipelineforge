@@ -14,6 +14,8 @@ It is designed for developers, software architects, DevOps Engineers, IT Manager
 
 > **Privacy and scope:** analysis is local, static, and read-only against the target repository. It does not run workflows, change target files, or apply proposals. Included examples are synthetic; costs are estimates or simulations, never invoices or observed savings.
 
+Foundation v0.1.0 is published. Professional distribution is prepared in Sprint 003 under a limited governance exception; S001 and G3 keep their recorded state pending official fixes for DEF-001/DEF-002.
+
 ## Contents
 
 [Problem](#the-problem) · [Demo](#demo) · [Workflow](#how-it-works) · [Install](#installation) · [CLI](#cli) · [Agents](#use-with-agents) · [Costs](#costs-and-strategies) · [Security](#security-and-privacy) · [Method](#spec-driven-development) · [Limits](#known-limitations)
@@ -58,7 +60,7 @@ More views: [costs](docs/assets/screenshots/02-cost-analysis.png) · [findings](
 
 ## Architecture
 
-One local package, one rules implementation, and three commands. The Agent Skill is an instruction interface to the CLI; it does not contain a second rules engine.
+One local package, one rules implementation, and one CLI. The Agent Skill is an instruction interface to the CLI; it does not contain a second rules engine. Maintenance commands diagnose and manage only the PipelineForge installation.
 
 - Python 3.11+ and `argparse` for the CLI.
 - PyYAML 6.0.4 with a safe loader for YAML parsing.
@@ -70,16 +72,23 @@ See the [architecture diagram](docs/assets/diagrams/architecture.svg) and [archi
 
 ## Installation
 
-From a local PipelineForge checkout, with Python 3.11+ and `pip`:
+Install Python 3.11+ and pipx, then download or clone the PipelineForge checkout. The installer does not download remote scripts or request administrator privileges. Local use needs no account or permanent service.
 
-```sh
-python -m venv .venv
-. .venv/bin/activate
-python -m pip install .
-pipelineforge --help
-```
+~~~sh
+./install.sh
+pipelineforge --version
+pipelineforge doctor
+~~~
 
-On Windows PowerShell, activate with `\.venv\Scripts\Activate.ps1`. Installation does not install runners or services.
+On Windows PowerShell:
+
+~~~powershell
+.\install.ps1
+pipelineforge --version
+pipelineforge doctor
+~~~
+
+By default, it installs the CLI with pipx and the canonical Skill for Codex and Claude Code at user scope. Use --scope project for a project-local Skill, --cli-only or --skill-only to choose components, and --agent codex|claude|both to select hosts. The --wheel FILE --sha256 DIGEST option accepts a local wheel only when its digest comes from a trusted source. See docs/installation.en.md.
 
 ## CLI
 
@@ -111,20 +120,21 @@ These numbers are example inputs, not measurements from a real repository.
 ```sh
 pipelineforge propose /path/to/project --output /tmp/ci-proposal.yml
 pipelineforge verify /tmp/pipelineforge-report.json
+pipelineforge --version
+pipelineforge doctor
+pipelineforge doctor --json
 ```
 
 Proposals are never applied. Review runtimes, commands, and project policy before use.
 
 ## Use with agents
 
-The canonical instructions live in [`skills/pipelineforge/SKILL.md`](skills/pipelineforge/SKILL.md). Both agents use the same installed CLI:
+The canonical content lives in skills/pipelineforge/SKILL.md. Both agents use the same installed CLI:
 
-- **Codex:** copy the skill to `.agents/skills/pipelineforge/` in a project or to your personal skills directory.
-- **Claude Code:** copy the skill to `.claude/skills/pipelineforge/` in a project or to your personal skills directory.
+- **Codex:** ~/.agents/skills/pipelineforge/ for the user or .agents/skills/pipelineforge/ for a project.
+- **Claude Code:** ~/.claude/skills/pipelineforge/ for the user or .claude/skills/pipelineforge/ for a project.
 
-Example request: “Audit this local repository with PipelineForge. Do not run its code; separate facts, inferences, and estimates, and write reports outside the repository.”
-
-The format and shared workflow are documented; empirical skill discovery in specific Codex and Claude Code installations has not been verified. See [`docs/examples/prompts.en.md`](docs/examples/prompts.en.md) for more prompts.
+The installer records ownership and a digest so it updates or removes only unchanged managed files. A SKILL.md at a documented path does not prove the agent discovered or activated it. This delivery documents official locations and does not claim empirical discovery in untested hosts. See docs/agent-skills.en.md.
 
 ## Costs and strategies
 
@@ -166,16 +176,15 @@ The project uses SpecForge Core v0.1.0 and CACCP to link requirements, specifica
 
 Implementation stayed within the approved MVP. Current gates and evidence are documented under [`docs/operations/`](docs/operations/), with sequencing in the [roadmap and scope](docs/planning/sprint-000.md). Sprint closure depends on current canonical evidence and reviews.
 
-## Roadmap
+## Project status
 
-| Stage | Scope |
+| Delivery | Verified status |
 |---|---|
-| S000 · Discovery & Architecture | Discovery, decisions, risks, scope, and criteria |
-| S001 · Functional MVP | Local core, Actions audit, costs, proposals, CLI, JSON, dashboard, and skill |
-| S002 · Validation, Portfolio & Release | Remaining validation, portfolio, and release decision; subject to authorization and gates |
+| Foundation v0.1.0 | Published on [GitHub Releases](https://github.com/SalvadorAndrade/pipelineforge/releases/tag/v0.1.0). |
+| S001 | Implementation and publication accepted under a limited exception; administrative reconciliation and G3 remain pending because of SpecForge DEF-001/DEF-002. |
+| S003 · Professional Distribution | Work is on an independent branch under the Product Owner's exception; it is not registered as canonically active. Version 0.2.0.dev0 is unreleased work. |
 
-No release has been published and there is no build or coverage badge. See [validation status](docs/operations/sprint-001-validation.md).
-v0.1.0 preparation is summarized in [`CHANGELOG.md`](CHANGELOG.md), the [draft release notes](docs/releases/v0.1.0.md), and the [publication checklist](docs/operations/release-checklist.md).
+S003 does not change the v0.1.0 tag, run Actions, or declare S001/G3 closed. See the [changelog](CHANGELOG.md), [Foundation release notes](docs/releases/v0.1.0.md), and [S003 plan](docs/planning/sprint-003-professional-distribution.md).
 
 ## Known limitations
 

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pipelineforge"
-version = "0.1.0"
+version = "0.2.0.dev0"
 description = "Local, evidence-led CI/CD audit and cost planning"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -20,6 +20,9 @@ package-dir = {"" = "src"}
 
 [tool.setuptools.package-data]
 pipelineforge = ["assets/*.html", "data/pricing/*.json"]
+
+[tool.setuptools.data-files]
+"share/pipelineforge/skills/pipelineforge" = ["skills/pipelineforge/SKILL.md"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

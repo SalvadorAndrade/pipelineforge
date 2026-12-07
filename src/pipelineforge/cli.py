@@ -12,6 +12,7 @@ from . import __version__
 from .analysis import analyze
 from .design import workflow_proposal
 from .discovery import discover
+from .management import doctor, install_skills, uninstall_cli, uninstall_skills, upgrade_verified_wheel
 from .report import html_report, json_text
 
 
@@ -58,6 +59,21 @@ def parser() -> argparse.ArgumentParser:
     p.add_argument("--output", required=True, help="proposal file path outside the analyzed repository")
     v = commands.add_parser("verify", help="check the shape and safe proposal-only policy of a report JSON")
     v.add_argument("report", type=Path)
+    d = commands.add_parser("doctor", help="diagnose the local PipelineForge installation")
+    d.add_argument("--json", action="store_true", help="emit machine-readable diagnostics")
+    d.add_argument("--check-updates", action="store_true", help="report whether an update check is configured (no network request)")
+    si = commands.add_parser("install-skill", help="install the canonical skill for a supported host")
+    si.add_argument("--scope", choices=["user", "project"], default="user")
+    si.add_argument("--agent", choices=["codex", "claude", "both"], default="both")
+    si.add_argument("--root", type=Path, help="project root (required for project scope)")
+    up = commands.add_parser("upgrade", help="install an explicitly verified local wheel with pipx")
+    up.add_argument("--wheel", type=Path, required=True)
+    up.add_argument("--sha256", required=True)
+    un = commands.add_parser("uninstall", help="remove PipelineForge-managed components only")
+    un.add_argument("--component", choices=["cli", "skills", "both"], default="both")
+    un.add_argument("--scope", choices=["user", "project"], default="user")
+    un.add_argument("--agent", choices=["codex", "claude", "both"], default="both")
+    un.add_argument("--root", type=Path, help="project root when removing project-scoped skills")
     return result
 
 
@@ -112,7 +128,30 @@ def main(argv: list[str] | None = None) -> int:
                       "target_repository_modified": False if not missing else None}
             print(json.dumps(result, indent=2))
             return 0 if safe else 2
-    except (OSError, ValueError, json.JSONDecodeError) as exc:
+        if args.command == "doctor":
+            return doctor(as_json=args.json, check_updates=args.check_updates)[0]
+        if args.command == "install-skill":
+            if args.scope == "project" and args.root is None:
+                raise ValueError("--root is required with --scope project")
+            result = install_skills(args.scope, ["codex", "claude"] if args.agent == "both" else [args.agent], args.root)
+            print(json.dumps(result, indent=2, sort_keys=True))
+            return 0
+        if args.command == "upgrade":
+            print(json.dumps(upgrade_verified_wheel(args.wheel, args.sha256), indent=2, sort_keys=True))
+            return 0
+        if args.command == "uninstall":
+            if args.component in {"cli", "both"} and args.scope != "user":
+                raise ValueError("the CLI is user-scoped; use --scope user when removing it")
+            result = {}
+            if args.component in {"skills", "both"}:
+                if args.scope == "project" and args.root is None:
+                    raise ValueError("--root is required with --scope project")
+                result["skills"] = uninstall_skills(args.scope, ["codex", "claude"] if args.agent == "both" else [args.agent], args.root)
+            if args.component in {"cli", "both"}:
+                result["cli"] = uninstall_cli()
+            print(json.dumps(result, indent=2, sort_keys=True))
+            return 0
+    except (OSError, ValueError, RuntimeError, json.JSONDecodeError) as exc:
         print(f"pipelineforge: {exc}", file=sys.stderr)
         return 2
     return 2
