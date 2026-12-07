@@ -1220,10 +1220,99 @@
       "validation_method": "documentary"
     }
   ],
-  "reviews": [],
+  "reviews": [
+    {
+      "approval_reference": "docs/operations/po-authorization-consolidated-2026-12-06.md",
+      "criteria": [
+        {
+          "decision": "accepted",
+          "id": "CA-S000-01",
+          "revision": 6
+        },
+        {
+          "decision": "accepted",
+          "id": "CA-S000-02",
+          "revision": 6
+        }
+      ],
+      "decision": "accepted",
+      "evidence_refs": [
+        {
+          "id": "EVD-S000-DISCOVERY",
+          "revision": 1
+        }
+      ],
+      "id": "REV-S000-DISCOVERY-PO",
+      "implementer": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "rationale": "The Product Owner explicitly accepted CA-S000-01 and CA-S000-02 in the consolidated authorization after receiving the reported independent documentary assessment. This record captures the Product Owner decision for the exact execution evidence; it does not claim the unnamed architect reviewer performed any cryptographic verification. Source and limits: docs/operations/po-authorization-consolidated-2026-12-06.md.",
+      "reviewed_at": "2026-12-07T01:48:00Z",
+      "reviewer": {
+        "identity": "Product Owner",
+        "role": "reviewer"
+      },
+      "revision": 1,
+      "schema_version": "1.0.0",
+      "source_commit": "f170398e894ab11b65696e4101c9d17ae0bcf461",
+      "task_ref": {
+        "id": "TASK-S000-DISCOVERY",
+        "revision": 3
+      }
+    },
+    {
+      "approval_reference": "docs/operations/po-authorization-consolidated-2026-12-06.md",
+      "criteria": [
+        {
+          "decision": "accepted",
+          "id": "CA-S000-03",
+          "revision": 6
+        },
+        {
+          "decision": "accepted",
+          "id": "CA-S000-04",
+          "revision": 6
+        }
+      ],
+      "decision": "accepted",
+      "evidence_refs": [
+        {
+          "id": "EVD-S000-ARCHITECTURE",
+          "revision": 2
+        }
+      ],
+      "id": "REV-S000-ARCHITECTURE-PO",
+      "implementer": {
+        "identity": "Codex",
+        "role": "architect"
+      },
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "rationale": "The Product Owner explicitly accepted CA-S000-03 and accepted CA-S000-04 conditional on integrity verification in the consolidated authorization. The eight historical artifact SHA-256 checks recorded in docs/operations/sprint-000-integrity-verification.json all MATCH. The reported independent documentary assessment is not represented as having run those checks; this review records only the Product Owner decision against the exact execution evidence and the separately recorded integrity result. Source and limits: docs/operations/po-authorization-consolidated-2026-12-06.md.",
+      "reviewed_at": "2026-12-07T01:48:00Z",
+      "reviewer": {
+        "identity": "Product Owner",
+        "role": "reviewer"
+      },
+      "revision": 1,
+      "schema_version": "1.0.0",
+      "source_commit": "f170398e894ab11b65696e4101c9d17ae0bcf461",
+      "task_ref": {
+        "id": "TASK-S000-ARCHITECTURE",
+        "revision": 3
+      }
+    }
+  ],
   "transition_events": [],
   "scope_revisions": [],
   "resource_records": [],
   "blockers": [],
-  "evaluated_at": "2026-12-05T21:45:00-06:00"
+  "evaluated_at": "2026-12-07T01:49:00Z"
 }
