@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "decision_id": "PO-DECISION-S003-INTEGRATION-2026-12-07",
+  "project": "pipelineforge",
+  "sprint": "S003",
+  "decision_date": "2026-12-07",
+  "decision_maker": {
+    "identity": "Salvador Martínez Andrade",
+    "role": "Product Owner"
+  },
+  "source": "Product Owner authorization in the conversation: PipelineForge — S003 Integration & S004 Project Configuration.",
+  "reviewed_head": "370ac36dc764c311444f8d5082e9ee2e0e165739",
+  "evidence_record": "docs/operations/sprint-003-validation.json",
+  "criteria": [
+    {"id": "CA-S003-01", "decision": "accepted_for_integration", "evidence": ["V-S003-09"]},
+    {"id": "CA-S003-02", "decision": "accepted_for_integration", "evidence": ["V-S003-09", "V-S003-10"]},
+    {"id": "CA-S003-03", "decision": "partially_satisfied", "evidence": ["V-S003-10"], "integration_authorized": true, "stable_v0_2_0_blocked_until": "Live discovery and invocation are verified in new Codex and Claude Code sessions."},
+    {"id": "CA-S003-04", "decision": "accepted_for_integration", "evidence": ["V-S003-09", "V-S003-12"]},
+    {"id": "CA-S003-05", "decision": "accepted_for_integration", "evidence": ["V-S003-09"]},
+    {"id": "CA-S003-06", "decision": "accepted_for_integration", "evidence": ["V-S003-09", "V-S003-10"]},
+    {"id": "CA-S003-07", "decision": "accepted_for_integration", "evidence": ["V-S003-11"]},
+    {"id": "CA-S003-08", "decision": "accepted_for_integration", "evidence": ["V-S003-06"]},
+    {"id": "CA-S003-09", "decision": "accepted_for_integration", "evidence": ["V-S003-09", "V-S003-10"]},
+    {"id": "CA-S003-10", "decision": "accepted_for_integration", "evidence": ["V-S003-11"]}
+  ],
+  "integration_authorization": {
+    "pull_request": 2,
+    "convert_to_ready": true,
+    "squash_merge": true,
+    "release_v0_2_0": false,
+    "acceptance_complete": false,
+    "canonical_sprint_closed": false
+  },
+  "limitations": [
+    "CA-S003-03 remains partial; Skill file installation was validated but live host discovery/invocation was not observed.",
+    "Linux and Windows remain experimental pending empirical tests.",
+    "This decision records Product Owner authority and does not create or alter SpecForge canonical transitions, G3, or historical sprint states."
+  ],
+  "budget_additional_usd": 0
+}
