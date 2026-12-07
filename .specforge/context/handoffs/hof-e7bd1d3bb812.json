@@ -1,0 +1,83 @@
+{
+  "allowed_operations": [],
+  "authorized_scope": [
+    "Aceptar DC-001, DC-002, DC-003 y DC-004, y registrar la procedencia de las decisiones del Product Owner.",
+    "Aceptar CA-S000-01..03 y CA-S000-04 únicamente tras verificar hashes originales; registrar reviews y transiciones canónicas para cierre S000 si G3 queda READY.",
+    "Revisar y preparar evidencias de aceptación S001 sin confundir autorización con aceptación funcional.",
+    "Iniciar S002 solo si los gates aplicables lo permiten; preparar README bilingüe, recursos visuales, CHANGELOG, release notes, paquete e instrucciones de publicación.",
+    "Publicar cambios en ramas autorizadas si los controles aplicables lo permiten; no merge, no tags y no release final.",
+    "No ejecutar Actions, desplegar, gastar, modificar SpecForge Core ni ampliar funcionalidades."
+  ],
+  "blockers": [
+    "S001 aceptación pendiente de decisión PO auténtica por criterio.",
+    "Trazabilidad S001 bloqueada por mismatch del evaluador task-spec en SpecForge Core v0.1.0.",
+    "S002 no puede iniciar formalmente hasta S001 G3/acceptance."
+  ],
+  "completed": [
+    "S000 cerrado en SpecForge; sus 8 hashes históricos coinciden y las evaluaciones G3 de cierre quedaron READY.",
+    "Evidencia canónica S001 r3 y tests r2 guardados; cada EVD actual valida.",
+    "Portfolio bilingüe, SVGs, diagramas, capturas reales sintéticas, demo GIF, changelog, release notes y wheel local listos.",
+    "GitHub GET confirma repo público, permiso admin efectivo para SalvadorAndrade, cero workflows y PR #1 Draft abierto sin checks."
+  ],
+  "constraints": [
+    "USD 0 adicional.",
+    "No Actions, merge, tags, release final, despliegues, modificaciones a SpecForge ni cambios funcionales.",
+    "No presentar reportes de revisión como hash verificaciones del revisor.",
+    "No falsificar identidades, firmas, approvals o estados de aceptación."
+  ],
+  "created_at": "2026-12-07T02:30:06Z",
+  "evidence": [
+    {
+      "reference": "docs/operations/sprint-000-closure-result.md; docs/operations/sprint-000-integrity-verification.json",
+      "summary": "S000 cierre e integridad documentados."
+    },
+    {
+      "reference": "docs/operations/sprint-001-trace-result.json; docs/operations/sprint-001-g3-preclose-result.json",
+      "summary": "EVD S001 r3 validan; la traza está BLOCKED por TASK_SPEC_* y faltan reviews PO."
+    },
+    {
+      "reference": "docs/operations/sprint-001-publish-g2-result.json; docs/operations/github-publication-access-verification.json",
+      "summary": "G2 publish NEEDS_REVIEW para verificación externa local, con permisos API efectivos verificados."
+    },
+    {
+      "reference": "docs/operations/sprint-001-validation.json; docs/operations/package-build.json",
+      "summary": "Validación existente reportó 10/10; suite no repetida. Wheel 0.1.0 compilado localmente."
+    }
+  ],
+  "expires_at": null,
+  "git": {
+    "branch": "feature/sprint-001-functional-mvp",
+    "context_commit": "1193bb12552568d52933bf24061bedfc44cfe6f9"
+  },
+  "handoff_id": "hof-e7bd1d3bb812",
+  "integrity": {
+    "algorithm": "sha256",
+    "digest": "7c49d2f7fd578d3c6c3a9212217f1842f3380955aef6954eb9e2dc4ee052f747"
+  },
+  "next_action": "Actualizar PR #1 como Draft con los artefactos y resultados actuales; mantener solicitud de revisión PO sobre criterios y mapeo task-spec. Reevaluar gates solo al cambiar evidencia o revisión.",
+  "pending": [
+    "Product Owner debe revisar y aceptar/rechazar CA-001..CA-007 en REV-* con rationale y aclarar mandatory:false vs required_for_closure:true.",
+    "Resolver falso mismatch TASK_SPEC_* de SpecForge Core v0.1.0 sin modificar el framework ni inflar cobertura.",
+    "G3 S001 está BLOCKED; reevaluar tras resolver los dos puntos anteriores.",
+    "No iniciar formalmente S002 hasta aceptación/cierre S001.",
+    "No crear tag, merge ni release final."
+  ],
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "recipient": {
+    "logical_id": "Product-Owner",
+    "role": "product_owner"
+  },
+  "schema_version": "1.1",
+  "sender": {
+    "logical_id": "Codex-PipelineForge-S001",
+    "role": "implementer"
+  },
+  "source_checkpoint": {
+    "checkpoint_id": "chk-ffbba724a13e",
+    "sha256": "585e51dc74a0d4c8742a400d5e24dc3b0287b6ce9a00177509043cce4d0d4cc8"
+  },
+  "task": "Revisión remota del MVP S001 por Draft PR #1; conservar bloqueos y no cerrar S001 ni comenzar S002."
+}

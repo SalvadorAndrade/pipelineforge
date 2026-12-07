@@ -1,0 +1,266 @@
+{
+  "acceptance_refs": [],
+  "authorized_scope": [
+    "Aceptar DC-001, DC-002, DC-003 y DC-004, y registrar la procedencia de las decisiones del Product Owner.",
+    "Aceptar CA-S000-01..03 y CA-S000-04 únicamente tras verificar hashes originales; registrar reviews y transiciones canónicas para cierre S000 si G3 queda READY.",
+    "Revisar y preparar evidencias de aceptación S001 sin confundir autorización con aceptación funcional.",
+    "Iniciar S002 solo si los gates aplicables lo permiten; preparar README bilingüe, recursos visuales, CHANGELOG, release notes, paquete e instrucciones de publicación.",
+    "Publicar cambios en ramas autorizadas si los controles aplicables lo permiten; no merge, no tags y no release final.",
+    "No ejecutar Actions, desplegar, gastar, modificar SpecForge Core ni ampliar funcionalidades."
+  ],
+  "blockers": [],
+  "changes": [
+    {
+      "path": ".specforge/records",
+      "summary": "Registros canónicos append-only para reconciliar aceptación, pruebas, especificaciones y plan S000."
+    },
+    {
+      "path": "src/pipelineforge",
+      "summary": "CLI y núcleo Python de análisis local, auditoría, costos, diseño, reportes y seguridad."
+    },
+    {
+      "path": "examples",
+      "summary": "Fixture sintético, reporte JSON, dashboard HTML y propuesta YAML."
+    },
+    {
+      "path": "skills/pipelineforge/SKILL.md",
+      "summary": "Interfaz de instrucciones que reutiliza el núcleo único del MVP."
+    },
+    {
+      "path": "docs/operations",
+      "summary": "Reconciliación G3, evidencia de validación y alcance de publicación."
+    },
+    {
+      "path": "README.md",
+      "summary": "README completo en español con navegación, instalación, comandos reales, seguridad, metodología y limitaciones."
+    },
+    {
+      "path": "README.en.md",
+      "summary": "Versión completa en inglés coherente con el README español."
+    },
+    {
+      "path": "docs/assets",
+      "summary": "Banners, badges locales, diagramas, ocho capturas Playwright y GIF del simulador."
+    },
+    {
+      "path": "docs/case-study.es.md",
+      "summary": "Caso técnico con evidencias verificadas y límites explícitos; no afirma ahorro empresarial."
+    },
+    {
+      "path": "docs/examples",
+      "summary": "Prompts bilingües que usan solo comandos existentes."
+    },
+    {
+      "path": "src/pipelineforge/report.py",
+      "summary": "El selector muestra USD/min con precisión de tres decimales; los cálculos permanecen iguales."
+    }
+  ],
+  "checkpoint_id": "chk-ffbba724a13e",
+  "constraints": [
+    "USD 0 adicional.",
+    "No Actions, merge, tags, release final, despliegues, modificaciones a SpecForge ni cambios funcionales.",
+    "No presentar reportes de revisión como hash verificaciones del revisor.",
+    "No falsificar identidades, firmas, approvals o estados de aceptación."
+  ],
+  "created_at": "2026-12-07T02:29:50Z",
+  "decision_refs": [
+    "DC-001",
+    "DC-002",
+    "DC-003",
+    "DC-004"
+  ],
+  "evidence": [
+    {
+      "kind": "review",
+      "path": "docs/operations/sprint-000-closure-result.md",
+      "result": "passed",
+      "summary": "S000 closed tras integridad SHA-256 y G3 pre_close/final_close READY."
+    },
+    {
+      "kind": "command",
+      "path": "docs/operations/sprint-001-trace-result.json",
+      "result": "failed",
+      "summary": "EVD r3 validan, pero traza bloqueada por mapeo task-spec de Core v0.1.0."
+    },
+    {
+      "kind": "command",
+      "path": "docs/operations/sprint-001-g3-preclose-result.json",
+      "result": "failed",
+      "summary": "G3 S001 bloqueado por trazabilidad, falta de reviews de aceptación y estado proposed."
+    },
+    {
+      "kind": "command",
+      "path": "docs/operations/sprint-001-publish-g2-result.json",
+      "result": "informational",
+      "summary": "G2 publication NEEDS_REVIEW solo para autenticidad/ACL no verificable por motor local; API confirmó admin, PR Draft y cero workflows."
+    },
+    {
+      "kind": "command",
+      "path": "docs/operations/sprint-001-validation.json",
+      "result": "informational",
+      "summary": "Suite previa conserva 10/10 reportados; no repetida en esta continuación."
+    },
+    {
+      "kind": "command",
+      "path": "docs/operations/package-build.json",
+      "result": "passed",
+      "summary": "Wheel v0.1.0 construido localmente, sin publicar."
+    }
+  ],
+  "git": {
+    "branch": "feature/sprint-001-functional-mvp",
+    "context_commit": "1193bb12552568d52933bf24061bedfc44cfe6f9",
+    "detached": false,
+    "unpersisted_paths": [],
+    "working_tree": "clean"
+  },
+  "next_action": "La persona Product Owner revisa los EVD-S001 r3, TEST-S001 r2, plan S001 r3 y bundle; registra decisiones exactas mediante REV-* canónicas. Luego resolver relación task-spec y reevaluar G3.",
+  "non_persisted_information": [],
+  "objective": "Preparar revisión remota del Draft PR #1 y dejar MVP v0.1.0 recuperable; mantener S001 sin aceptación y no iniciar S002 hasta resolver sus gates.",
+  "pending": [
+    {
+      "owner": "Product Owner",
+      "phase": "S001 acceptance",
+      "summary": "Reviews canónicas PO para CA-001..CA-007; decidir obligatoriedad frente a required_for_closure."
+    },
+    {
+      "owner": "Product Owner / SpecForge maintainer",
+      "phase": "S001 G3",
+      "summary": "Resolver TASK_SPEC_* mismatch sin modificar SpecForge Core ni falsear trazabilidad."
+    },
+    {
+      "owner": "Product Owner",
+      "phase": "Draft PR review",
+      "summary": "G2 publish requiere revisión humana de identidad/ACL aunque GitHub API confirmó permiso admin; no usar este Draft PR como aceptación o merge."
+    },
+    {
+      "owner": "Implementer / Product Owner",
+      "phase": "Sprint transition",
+      "summary": "Reevaluar G3 y cerrar S001 antes de iniciar S002."
+    }
+  ],
+  "persistence": {
+    "revision": 1,
+    "state": "local"
+  },
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "references": [
+    {
+      "path": "docs/operations/po-authorization-consolidated-2026-12-06.md",
+      "purpose": "autorización consolidada",
+      "sha256": "4c2a6cdab296682f1e371a91810b6b10c64f02cc0aae2a04e948879f79812af7"
+    },
+    {
+      "path": "docs/operations/sprint-000-closure-result.md",
+      "purpose": "cierre S000",
+      "sha256": "13e18186ab4c7046b3db04f14d1c26fdb6953dba39ac1c1ed0232b433a69fc67"
+    },
+    {
+      "path": ".specforge/records/sprints/S001-r3.json",
+      "purpose": "plan S001",
+      "sha256": "3811275b7af0eded67814186cb1338f42964a77a857939c0a79bd9947b73b47a"
+    },
+    {
+      "path": ".specforge/records/tests/TEST-S001-CORE-r2.json",
+      "purpose": "test core",
+      "sha256": "03a648351e9c28bf5ff7c8250d655812fe15c63c6c182c7c6a0ad97a13dcde7c"
+    },
+    {
+      "path": ".specforge/records/tests/TEST-S001-OUTPUTS-r2.json",
+      "purpose": "test outputs",
+      "sha256": "bdb372aa750771c6029c84f41412799054cf4dadcbf324424f585509f3dc3da4"
+    },
+    {
+      "path": ".specforge/records/tests/TEST-S001-E2E-r2.json",
+      "purpose": "test documental",
+      "sha256": "083083e93036162b9f85bd3ef022c34f7d76a6487704b57ca3d622090ac86ec7"
+    },
+    {
+      "path": ".specforge/records/evidence/EVD-S001-CORE-r3.json",
+      "purpose": "EVD core",
+      "sha256": "75de06de5a864d280c64e1e1ad55f4c8979d54332bc3e0d1c8726bc4d9bb47aa"
+    },
+    {
+      "path": ".specforge/records/evidence/EVD-S001-OUTPUTS-r3.json",
+      "purpose": "EVD outputs",
+      "sha256": "df91c521a8ae205f61c5d9fb45c20745bff1641b3dfa001bdbe73ef2e2a49095"
+    },
+    {
+      "path": ".specforge/records/evidence/EVD-S001-VALIDATION-r3.json",
+      "purpose": "EVD validation",
+      "sha256": "ddb59653a20c1c087b79e2f42cd9c6226f4326ac8b7e102f77d1d95330e87070"
+    },
+    {
+      "path": "docs/operations/sprint-001-review-request.md",
+      "purpose": "review pendiente y blockers",
+      "sha256": "4d10af17854a5f7d996288b9f0b3a2c1a3170bf508f44fd10b15dd0e59775e7b"
+    },
+    {
+      "path": "docs/operations/sprint-001-g3-review-bundle.json",
+      "purpose": "bundle canónico",
+      "sha256": "31530bee174118a1f1329fd48902a3dc4d260510dcea0fe911612a0018f003e9"
+    },
+    {
+      "path": "docs/operations/sprint-001-trace-result.json",
+      "purpose": "resultado trace",
+      "sha256": "b87d5d459c15034dbaead1b2f94bba5301e0853c789f5e450274978c50fafccb"
+    },
+    {
+      "path": "docs/operations/sprint-001-g3-preclose-result.json",
+      "purpose": "resultado G3 pre_close",
+      "sha256": "b314f350b1d8b868a9b61538253a11a0cd520ee56a3896d011ff349247e1cead"
+    },
+    {
+      "path": "docs/operations/sprint-001-publish-g2-result.json",
+      "purpose": "resultado G2 publicación",
+      "sha256": "1d95f892dcdbdb6f3e00516f2a13165880698e42a11c886b03c0732783d57c68"
+    },
+    {
+      "path": "docs/operations/sprint-001-validation.json",
+      "purpose": "validación previa",
+      "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a"
+    },
+    {
+      "path": "docs/operations/github-publication-access-verification.json",
+      "purpose": "evidencia de permisos/workflows",
+      "sha256": "8b9ebcdd2641893dbbbaf97cc7cd5c4353ce39f1734d15f77af377f808ae3d03"
+    },
+    {
+      "path": "docs/operations/package-build.json",
+      "purpose": "build de wheel",
+      "sha256": "35d139e6139229d1dfe71ca9968069864292d418e850d6331167f798b7d598e3"
+    },
+    {
+      "path": "README.md",
+      "purpose": "README español",
+      "sha256": "d0c6c2a9b935b32613ab071da827fc4caa54fdc8dfe9af4cef4cbfd763334fbe"
+    },
+    {
+      "path": "README.en.md",
+      "purpose": "README inglés",
+      "sha256": "dfdf5885febab9eecce1e51c151312fc54c77461e1d71385b58331cbed58e317"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "purpose": "changelog",
+      "sha256": "b271fb469ef161afc8c102b2cf7f130070436618bba86f90bb1f910fefadb790"
+    },
+    {
+      "path": "docs/releases/v0.1.0.md",
+      "purpose": "release draft",
+      "sha256": "6807e794d8ace74be04ea6c7bd0958fa5e59ec7e8844e15725b5c70640ad4ce3"
+    }
+  ],
+  "schema_version": "1.0",
+  "session": {
+    "actor_role": "implementer",
+    "session_id": "pipelineforge-consolidated-release-preparation"
+  },
+  "sprint": {
+    "id": "S001",
+    "task_id": null
+  }
+}
