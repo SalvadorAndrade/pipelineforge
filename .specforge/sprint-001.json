@@ -6,7 +6,7 @@
   },
   "sprint": {
     "id": "S001",
-    "revision": 1,
+    "revision": 2,
     "title": "Functional MVP"
   },
   "scope_revision": "SCOPE-r2",
@@ -56,7 +56,7 @@
       ],
       "test_refs": [
         {
-          "id": "VAL-S001-CORE",
+          "id": "TEST-S001-CORE",
           "revision": 1
         }
       ],
@@ -105,7 +105,7 @@
       ],
       "test_refs": [
         {
-          "id": "VAL-S001-OUTPUTS",
+          "id": "TEST-S001-OUTPUTS",
           "revision": 1
         }
       ],
@@ -176,7 +176,7 @@
       ],
       "test_refs": [
         {
-          "id": "VAL-S001-E2E",
+          "id": "TEST-S001-E2E",
           "revision": 1
         }
       ],

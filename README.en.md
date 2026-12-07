@@ -175,6 +175,7 @@ Implementation stayed within the approved MVP. Current gates and evidence are do
 | S002 · Validation, Portfolio & Release | Remaining validation, portfolio, and release decision; subject to authorization and gates |
 
 No release has been published and there is no build or coverage badge. See [validation status](docs/operations/sprint-001-validation.md).
+v0.1.0 preparation is summarized in [`CHANGELOG.md`](CHANGELOG.md), the [draft release notes](docs/releases/v0.1.0.md), and the [publication checklist](docs/operations/release-checklist.md).
 
 ## Known limitations
 
@@ -191,6 +192,7 @@ No release has been published and there is no build or coverage badge. See [vali
 **Salvador Martínez Andrade** · Maginova Lab · GitHub [@SalvadorAndrade](https://github.com/SalvadorAndrade) · [LinkedIn](https://www.linkedin.com/in/salvador-martinez-andrade-473836145/)
 
 PipelineForge presents a practical approach to software architecture, technology infrastructure, automation, AI integration, project management, and operational optimization. The [technical case study](docs/case-study.en.md) describes decisions and evidence without claiming unmeasured business outcomes.
+See the [professional profile](docs/author-profile.md) for the project’s architecture, infrastructure, DevOps, FinOps, automation, AI Engineering, and Spec-Driven Development focus.
 
 ## License
 

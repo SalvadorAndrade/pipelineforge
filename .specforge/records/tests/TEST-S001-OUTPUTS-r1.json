@@ -1,0 +1,31 @@
+{
+  "artifacts": [
+    "docs/operations/sprint-001-validation.json",
+    "docs/operations/sprint-001-validation.md"
+  ],
+  "command": "See docs/operations/sprint-001-validation.json and docs/operations/sprint-001-validation.md; no checks are rerun by this record.",
+  "criterion_refs": [
+    {
+      "id": "CA-005",
+      "revision": 1
+    },
+    {
+      "id": "CA-006",
+      "revision": 1
+    },
+    {
+      "id": "CA-007",
+      "revision": 1
+    }
+  ],
+  "id": "TEST-S001-OUTPUTS",
+  "method": "security",
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "required": true,
+  "revision": 1,
+  "schema_version": "1.0.0",
+  "statement": "Functional and security validation of JSON/HTML output, dashboard escaping, simulator, and proposals."
+}

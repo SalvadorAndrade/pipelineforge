@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "checked_at": "2026-12-07T02:08:28Z",
+  "source": "GitHub API via authenticated gh CLI; read-only GET requests",
+  "repository": "SalvadorAndrade/pipelineforge",
+  "visibility": "public",
+  "default_branch": "main",
+  "account": "SalvadorAndrade",
+  "effective_permission": "admin",
+  "role_name": "admin",
+  "workflow_count": 0,
+  "workflows": [],
+  "workflows_executed": false,
+  "limitation": "This records the API response, not a cryptographic identity signature or a SpecForge G2 result."
+}
