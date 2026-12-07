@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "approval_id": "po-pipelineforge-s000-close-2026-12-06",
+  "declared_by": {
+    "actor": "Salvador Martínez Andrade / Product Owner",
+    "role": "product_owner"
+  },
+  "action": "sprint.close",
+  "scope": [
+    "project:pipelineforge",
+    "sprint:S000",
+    "effect:sprint.close"
+  ],
+  "destination": "sprint:S000",
+  "budget": {
+    "currency": "USD",
+    "amount": 0
+  },
+  "source_reference": "docs/operations/po-authorization-consolidated-2026-12-06.md",
+  "subject_digest": "f99dc0df6d835bbd0bd37c1cd05ffe1cd24e1ddcdbc00ea31c5a9347af0b178f",
+  "valid_from": "2026-12-06T00:00:00-06:00",
+  "authenticity": "not_verified",
+  "effective_permission": "not_verified"
+}

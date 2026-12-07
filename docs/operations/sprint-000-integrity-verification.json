@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "pipelineforge",
+  "verification_method": "Read each path as a Git blob at the source commit recorded in its EVD; compute SHA-256 over raw bytes with Python hashlib.sha256.",
+  "verified_at": "2026-12-07T01:47:41Z",
+  "verifier": "Codex local verification",
+  "records": [
+    {
+      "evidence_id": "EVD-S000-DISCOVERY",
+      "artifact_path": ".specforge/discovery.json",
+      "source_commit": "305b9091526e8aee484c18add4b4a2ac07eb95f7",
+      "declared_sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d",
+      "verified_sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d",
+      "result": "MATCH"
+    },
+    {
+      "evidence_id": "EVD-S000-DISCOVERY",
+      "artifact_path": "docs/planning/sprint-000.md",
+      "source_commit": "305b9091526e8aee484c18add4b4a2ac07eb95f7",
+      "declared_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+      "verified_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+      "result": "MATCH"
+    },
+    {
+      "evidence_id": "EVD-S000-DISCOVERY",
+      "artifact_path": "docs/operations/sprint-000-current-validation.json",
+      "source_commit": "305b9091526e8aee484c18add4b4a2ac07eb95f7",
+      "declared_sha256": "ae431f401a7f4a0931dbf612fd39eb93feba8c49f31abfe7cc676d73d9010f9b",
+      "verified_sha256": "ae431f401a7f4a0931dbf612fd39eb93feba8c49f31abfe7cc676d73d9010f9b",
+      "result": "MATCH"
+    },
+    {
+      "evidence_id": "EVD-S000-ARCHITECTURE",
+      "artifact_path": "docs/architecture/overview.md",
+      "source_commit": "b80da8a863f786a88b707e84125974e52063b6db",
+      "declared_sha256": "1e83b520b6f70c359e3808b16c2ae4357fc04123bc78322f8c0950fbf2adc77d",
+      "verified_sha256": "1e83b520b6f70c359e3808b16c2ae4357fc04123bc78322f8c0950fbf2adc77d",
+      "result": "MATCH"
+    },
+    {
+      "evidence_id": "EVD-S000-ARCHITECTURE",
+      "artifact_path": "docs/planning/sprint-000.md",
+      "source_commit": "b80da8a863f786a88b707e84125974e52063b6db",
+      "declared_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+      "verified_sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+      "result": "MATCH"
+    },
+    {
+      "evidence_id": "EVD-S000-ARCHITECTURE",
+      "artifact_path": ".specforge/sprint-000.json",
+      "source_commit": "b80da8a863f786a88b707e84125974e52063b6db",
+      "declared_sha256": "7ba1639cb118decefc2af0987b7d5c310338b4cec4c3d7386dc553ed3c4c35b7",
+      "verified_sha256": "7ba1639cb118decefc2af0987b7d5c310338b4cec4c3d7386dc553ed3c4c35b7",
+      "result": "MATCH"
+    },
+    {
+      "evidence_id": "EVD-S000-ARCHITECTURE",
+      "artifact_path": "docs/operations/sprint-000-current-validation.json",
+      "source_commit": "b80da8a863f786a88b707e84125974e52063b6db",
+      "declared_sha256": "ae431f401a7f4a0931dbf612fd39eb93feba8c49f31abfe7cc676d73d9010f9b",
+      "verified_sha256": "ae431f401a7f4a0931dbf612fd39eb93feba8c49f31abfe7cc676d73d9010f9b",
+      "result": "MATCH"
+    },
+    {
+      "evidence_id": "EVD-S000-ARCHITECTURE",
+      "artifact_path": ".specforge/context/checkpoints/chk-7fd7392023f8.json",
+      "source_commit": "b80da8a863f786a88b707e84125974e52063b6db",
+      "declared_sha256": "e3e3effa93a4abd4a23f7d12c29d549cba2d8c522b41a649260e98e43a872437",
+      "verified_sha256": "e3e3effa93a4abd4a23f7d12c29d549cba2d8c522b41a649260e98e43a872437",
+      "result": "MATCH"
+    }
+  ],
+  "result": "PASS",
+  "limitations": [
+    "This verifies historical artifact bytes and declared hashes only. It does not authenticate the independent reviewer or imply sprint acceptance by itself."
+  ]
+}
