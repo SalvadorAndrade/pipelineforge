@@ -6,7 +6,7 @@
   },
   "sprint": {
     "id": "S001",
-    "revision": 2,
+    "revision": 3,
     "title": "Functional MVP"
   },
   "scope_revision": "SCOPE-r2",
@@ -22,29 +22,29 @@
       "requirement_refs": [
         {
           "id": "REQ-PF-001",
-          "revision": 2
+          "revision": 3
         },
         {
           "id": "REQ-PF-002",
-          "revision": 2
+          "revision": 3
         },
         {
           "id": "REQ-PF-004",
-          "revision": 2
+          "revision": 3
         }
       ],
       "specification_refs": [
         {
           "id": "SPEC-PF-001",
-          "revision": 2
+          "revision": 3
         },
         {
           "id": "SPEC-PF-002",
-          "revision": 2
+          "revision": 3
         },
         {
           "id": "SPEC-PF-004",
-          "revision": 2
+          "revision": 3
         }
       ],
       "acceptance_refs": [
@@ -57,7 +57,7 @@
       "test_refs": [
         {
           "id": "TEST-S001-CORE",
-          "revision": 1
+          "revision": 2
         }
       ],
       "dependencies": [],
@@ -81,21 +81,21 @@
       "requirement_refs": [
         {
           "id": "REQ-PF-003",
-          "revision": 2
+          "revision": 3
         },
         {
           "id": "REQ-PF-004",
-          "revision": 2
+          "revision": 3
         }
       ],
       "specification_refs": [
         {
           "id": "SPEC-PF-003",
-          "revision": 2
+          "revision": 3
         },
         {
           "id": "SPEC-PF-004",
-          "revision": 2
+          "revision": 3
         }
       ],
       "acceptance_refs": [
@@ -106,7 +106,7 @@
       "test_refs": [
         {
           "id": "TEST-S001-OUTPUTS",
-          "revision": 1
+          "revision": 2
         }
       ],
       "dependencies": [
@@ -132,37 +132,37 @@
       "requirement_refs": [
         {
           "id": "REQ-PF-001",
-          "revision": 2
+          "revision": 3
         },
         {
           "id": "REQ-PF-002",
-          "revision": 2
+          "revision": 3
         },
         {
           "id": "REQ-PF-003",
-          "revision": 2
+          "revision": 3
         },
         {
           "id": "REQ-PF-004",
-          "revision": 2
+          "revision": 3
         }
       ],
       "specification_refs": [
         {
           "id": "SPEC-PF-001",
-          "revision": 2
+          "revision": 3
         },
         {
           "id": "SPEC-PF-002",
-          "revision": 2
+          "revision": 3
         },
         {
           "id": "SPEC-PF-003",
-          "revision": 2
+          "revision": 3
         },
         {
           "id": "SPEC-PF-004",
-          "revision": 2
+          "revision": 3
         }
       ],
       "acceptance_refs": [
@@ -177,7 +177,7 @@
       "test_refs": [
         {
           "id": "TEST-S001-E2E",
-          "revision": 1
+          "revision": 2
         }
       ],
       "dependencies": [

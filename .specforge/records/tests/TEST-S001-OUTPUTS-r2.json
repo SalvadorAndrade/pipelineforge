@@ -1,0 +1,31 @@
+{
+  "artifacts": [
+    "docs/operations/sprint-001-validation.json",
+    "docs/operations/sprint-001-validation.md"
+  ],
+  "command": "See docs/operations/sprint-001-validation.json and docs/operations/sprint-001-validation.md; this record reuses recorded evidence and does not execute the checks.",
+  "criterion_refs": [
+    {
+      "id": "CA-005",
+      "revision": 1
+    },
+    {
+      "id": "CA-006",
+      "revision": 1
+    },
+    {
+      "id": "CA-007",
+      "revision": 1
+    }
+  ],
+  "id": "TEST-S001-OUTPUTS",
+  "method": "static",
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "required": true,
+  "revision": 2,
+  "schema_version": "1.0.0",
+  "statement": "Static review of HTML/JSON output, escaping, simulator, proposals, and read-only behavior."
+}
