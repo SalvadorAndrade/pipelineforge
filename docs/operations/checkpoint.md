@@ -4,10 +4,10 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Identity and Git
 
-- Checkpoint: `chk-81bbca52a2c0` (schema 1.0).
-- Created (UTC): `2026-12-07T02:24:13Z`.
+- Checkpoint: `chk-78d730782ae8` (schema 1.0).
+- Created (UTC): `2026-12-07T02:26:16Z`.
 - Project: `pipelineforge`; repository: `https://github.com/SalvadorAndrade/pipelineforge.git`.
-- Branch: `feature/sprint-001-functional-mvp`; context commit: `8bf431c60f43238fc10dcd535978a6e3a37d1a41`.
+- Branch: `feature/sprint-001-functional-mvp`; context commit: `fafae6280962529467675fba454bb4ceae55b7ad`.
 - Working tree at capture: `clean`.
 - Commit containing this checkpoint is derived from Git after the artifact is committed; it is not embedded here.
 - Persistence: `local`; local revision `1`.
@@ -31,12 +31,11 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Evidence
 
-- [passed/review] S000 permanece cerrado tras las revisiones PO, integridad SHA-256 y G3 pre_close/final_close READY. (`docs/operations/sprint-000-closure-result.md`)
-- [informational/artifact] Bundle canónico limitado a criterios S001 con EVD r3, tests r2 y plan r3. (`docs/operations/sprint-001-g3-review-bundle.json`)
-- [failed/command] SpecForge trace audit devuelve BLOCKED por los mismatch task/spec; EVD r3 aparecen VALID. (`docs/operations/sprint-001-trace-result.json`)
-- [failed/command] G3 S001 pre_close bloqueado por traza, aceptación/estado S001 y continuidad previa; evaluar de nuevo al refrescar CACCP. (`docs/operations/sprint-001-g3-preclose-result.json`)
-- [informational/command] Se reutiliza suite existente: 10/10 tests reportados y verificaciones enfocadas; no se ejecutaron Actions. (`docs/operations/sprint-001-validation.json`)
-- [passed/command] GitHub API GET confirma repositorio público, permiso admin efectivo y 0 workflows; PR #1 sigue Draft. (`docs/operations/github-publication-access-verification.json`)
+- [passed/review] S000 cerrado canónicamente después de G3 pre_close y final_close READY. (`docs/operations/sprint-000-closure-result.md`)
+- [informational/artifact] Bundle de revisión S001 preparado con EVD r3 válidas. (`docs/operations/sprint-001-g3-review-bundle.json`)
+- [pending/command] La reevaluación final del trace/G3 debe reflejar el checkpoint CACCP nuevo. (`docs/operations/sprint-001-trace-result.json`)
+- [informational/command] Se reutiliza la validación existente reportada (10/10); esta continuidad no reejecutó suites. (`docs/operations/sprint-001-validation.json`)
+- [passed/command] API GET: repo público, admin efectivo, cero workflows; no Actions ejecutados. (`docs/operations/github-publication-access-verification.json`)
 
 ## Changes and unpersisted information
 
@@ -54,9 +53,7 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Blockers and pending work
 
-- S001-TRACE-AGGREGATION — SpecForge Core v0.1.0 marca mismatch al validar cada SPEC individualmente contra todos los refs del task, aunque el task está repartido entre varias especificaciones. (owner: SpecForge maintainers / Product Owner; recovery: Revisar relación task-spec por unión de especificaciones o definir un mapeo permitido sin falsear cobertura; no editar el Core en esta tarea.)
-- S001-PO-ACCEPTANCE — Faltan reviews de aceptación reales CA-001..CA-007 y una resolución del conflicto mandatory:false frente a required_for_closure:true. (owner: Product Owner; recovery: Inspeccionar los EVD/TEST/plan indicados y guardar REV-* canónicas con decisión y rationale por criterio, además de aclarar semántica de obligatoriedad.)
-- S002-GATE — S001 no está aceptado ni cerrado; no corresponde iniciar formalmente S002. (owner: Product Owner / implementer; recovery: Completar traza y reviews S001 y volver a evaluar G3 antes de S002.)
+- No active implementation blockers recorded.
 - Revisar evidencias S001 y decidir CA-001..CA-007 en reviews canónicas; aclarar mandatory:false vs required_for_closure:true. (owner: Product Owner; phase: S001 acceptance)
 - Resolver mismatch de trazabilidad SpecForge sin alterar Core ni falsear referencias. (owner: Product Owner / SpecForge maintainer; phase: S001 G3)
 - Reevaluar G3 S001 y solo entonces decidir el inicio formal S002. (owner: Implementer / Product Owner; phase: Sprint transition)
