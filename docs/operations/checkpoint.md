@@ -4,10 +4,10 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Identity and Git
 
-- Checkpoint: `chk-ffbba724a13e` (schema 1.0).
-- Created (UTC): `2026-12-07T02:29:50Z`.
+- Checkpoint: `chk-a3d8c2c74003` (schema 1.0).
+- Created (UTC): `2026-12-07T02:44:13Z`.
 - Project: `pipelineforge`; repository: `https://github.com/SalvadorAndrade/pipelineforge.git`.
-- Branch: `feature/sprint-001-functional-mvp`; context commit: `1193bb12552568d52933bf24061bedfc44cfe6f9`.
+- Branch: `feature/sprint-001-functional-mvp`; context commit: `149995d3de59fcdfaf9cb1b7b28575ea825151aa`.
 - Working tree at capture: `clean`.
 - Commit containing this checkpoint is derived from Git after the artifact is committed; it is not embedded here.
 - Persistence: `local`; local revision `1`.
@@ -16,27 +16,25 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 - Session: `pipelineforge-consolidated-release-preparation`; role: `implementer`.
 - Sprint/task: `S001` / `unspecified`.
-- Objective: Preparar revisión remota del Draft PR #1 y dejar MVP v0.1.0 recuperable; mantener S001 sin aceptación y no iniciar S002 hasta resolver sus gates.
+- Objective: Completar la revisión final de S001 y preparar squash merge condicionado a aceptación canónica y gates de integración; no iniciar S002 ni publicar release.
 
 ## Authorized scope and references
 
-- Aceptar DC-001, DC-002, DC-003 y DC-004, y registrar la procedencia de las decisiones del Product Owner.
-- Aceptar CA-S000-01..03 y CA-S000-04 únicamente tras verificar hashes originales; registrar reviews y transiciones canónicas para cierre S000 si G3 queda READY.
-- Revisar y preparar evidencias de aceptación S001 sin confundir autorización con aceptación funcional.
-- Iniciar S002 solo si los gates aplicables lo permiten; preparar README bilingüe, recursos visuales, CHANGELOG, release notes, paquete e instrucciones de publicación.
-- Publicar cambios en ramas autorizadas si los controles aplicables lo permiten; no merge, no tags y no release final.
-- No ejecutar Actions, desplegar, gastar, modificar SpecForge Core ni ampliar funcionalidades.
+- Alinear especificaciones compuestas por task y obligatoriedad CA-001..CA-007 conforme al plan required_for_closure, sin modificar SpecForge Core ni declarar aceptación.
+- Preparar reviews auténticas para decisión del Product Owner; solo cerrar S001/S002 mediante transiciones si los gates aplicables lo permiten.
+- Verificar documentación, recursos visuales, enlaces, secretos, gates y estado del PR.
+- Squash merge PR #1 únicamente tras cumplimiento de aceptación independiente y controles de GitHub; actualizar main local después del merge.
+- Actualizar descripción y topics del repositorio con los valores autorizados.
+- USD 0 adicional; no Actions, despliegues, nuevas funcionalidades, tags ni releases.
 - Decisions: DC-001, DC-002, DC-003, DC-004.
 - Acceptance: (none recorded).
 
 ## Evidence
 
-- [passed/review] S000 closed tras integridad SHA-256 y G3 pre_close/final_close READY. (`docs/operations/sprint-000-closure-result.md`)
-- [failed/command] EVD r3 validan, pero traza bloqueada por mapeo task-spec de Core v0.1.0. (`docs/operations/sprint-001-trace-result.json`)
-- [failed/command] G3 S001 bloqueado por trazabilidad, falta de reviews de aceptación y estado proposed. (`docs/operations/sprint-001-g3-preclose-result.json`)
-- [informational/command] G2 publication NEEDS_REVIEW solo para autenticidad/ACL no verificable por motor local; API confirmó admin, PR Draft y cero workflows. (`docs/operations/sprint-001-publish-g2-result.json`)
-- [informational/command] Suite previa conserva 10/10 reportados; no repetida en esta continuación. (`docs/operations/sprint-001-validation.json`)
-- [passed/command] Wheel v0.1.0 construido localmente, sin publicar. (`docs/operations/package-build.json`)
+- [passed/command] Spec r5 READY, S001 plan r4 VALID, EVD r4 VALID y trace audit READY. (`docs/operations/sprint-001-model-validation.json`)
+- [pending/artifact] Plantilla lista; tres reviews PO requeridas cubren las CA obligatorias asignadas a tasks. (`docs/operations/sprint-001-po-acceptance-decision-template.md`)
+- [informational/command] Reutiliza la suite anterior reportada (10/10); no se repitió. (`docs/operations/sprint-001-validation.json`)
+- [passed/command] Wheel v0.1.0 construido localmente, sin publicarlo. (`docs/operations/package-build.json`)
 
 ## Changes and unpersisted information
 
@@ -55,17 +53,17 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 ## Blockers and pending work
 
 - No active implementation blockers recorded.
-- Reviews canónicas PO para CA-001..CA-007; decidir obligatoriedad frente a required_for_closure. (owner: Product Owner; phase: S001 acceptance)
-- Resolver TASK_SPEC_* mismatch sin modificar SpecForge Core ni falsear trazabilidad. (owner: Product Owner / SpecForge maintainer; phase: S001 G3)
-- G2 publish requiere revisión humana de identidad/ACL aunque GitHub API confirmó permiso admin; no usar este Draft PR como aceptación o merge. (owner: Product Owner; phase: Draft PR review)
-- Reevaluar G3 y cerrar S001 antes de iniciar S002. (owner: Implementer / Product Owner; phase: Sprint transition)
+- Product Owner debe registrar las decisiones CA-001..CA-007 en reviews canónicas exactas; ninguna decisión se ha fabricado. (owner: Product Owner; phase: S001 acceptance)
+- Después de las reviews, ejecutar transiciones de aceptación y reevaluar G3 pre_close/final_close de S001. (owner: Product Owner / implementer; phase: S001 closure)
+- Verificar reglas GitHub de main y estado requerido del PR; squash merge solo tras gates. (owner: Implementer; phase: integration)
+- S002 no iniciado; v0.1.0 release no etiquetado ni publicado. (owner: Product Owner / implementer; phase: release)
 
 ## Constraints
 
-- USD 0 adicional.
-- No Actions, merge, tags, release final, despliegues, modificaciones a SpecForge ni cambios funcionales.
-- No presentar reportes de revisión como hash verificaciones del revisor.
-- No falsificar identidades, firmas, approvals o estados de aceptación.
+- Presupuesto adicional USD 0.
+- No GitHub Actions, despliegues, modificaciones de SpecForge Core, nuevas funcionalidades, tags ni release.
+- No registrar aceptación sin review auténtica del Product Owner; no hacer merge anticipado.
+- Conservar distinción entre cifras sintéticas y resultados medidos.
 
 ## Next action
 
