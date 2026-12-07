@@ -1,5 +1,5 @@
 {
-  "catalog_revision": 11,
+  "catalog_revision": 12,
   "criteria": [
     {
       "applicability": "applicable",
@@ -10,7 +10,7 @@
         }
       ],
       "id": "CA-001",
-      "mandatory": false,
+      "mandatory": true,
       "namespace": {
         "kind": "sprint",
         "scope": "v0.1.0"
@@ -32,7 +32,7 @@
         }
       ],
       "id": "CA-002",
-      "mandatory": false,
+      "mandatory": true,
       "namespace": {
         "kind": "sprint",
         "scope": "v0.1.0"
@@ -54,7 +54,7 @@
         }
       ],
       "id": "CA-003",
-      "mandatory": false,
+      "mandatory": true,
       "namespace": {
         "kind": "sprint",
         "scope": "v0.1.0"
@@ -76,7 +76,7 @@
         }
       ],
       "id": "CA-004",
-      "mandatory": false,
+      "mandatory": true,
       "namespace": {
         "kind": "sprint",
         "scope": "v0.1.0"
@@ -98,7 +98,7 @@
         }
       ],
       "id": "CA-005",
-      "mandatory": false,
+      "mandatory": true,
       "namespace": {
         "kind": "sprint",
         "scope": "v0.1.0"
@@ -120,7 +120,7 @@
         }
       ],
       "id": "CA-006",
-      "mandatory": false,
+      "mandatory": true,
       "namespace": {
         "kind": "sprint",
         "scope": "v0.1.0"
@@ -142,7 +142,7 @@
         }
       ],
       "id": "CA-007",
-      "mandatory": false,
+      "mandatory": true,
       "namespace": {
         "kind": "sprint",
         "scope": "v0.1.0"
@@ -196,7 +196,7 @@
         },
         {
           "path": ".specforge/sprint-001.json",
-          "sha256": "ca5692fda156e1f2874a391caf9115e49441c54bc0cde87e4a54a00ec9f7ae21"
+          "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393"
         },
         {
           "path": "LICENSE",
@@ -262,7 +262,7 @@
         },
         {
           "path": ".specforge/sprint-001.json",
-          "sha256": "ca5692fda156e1f2874a391caf9115e49441c54bc0cde87e4a54a00ec9f7ae21"
+          "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393"
         },
         {
           "path": "LICENSE",
@@ -328,7 +328,7 @@
         },
         {
           "path": ".specforge/sprint-001.json",
-          "sha256": "ca5692fda156e1f2874a391caf9115e49441c54bc0cde87e4a54a00ec9f7ae21"
+          "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393"
         },
         {
           "path": "LICENSE",
@@ -394,7 +394,7 @@
         },
         {
           "path": ".specforge/sprint-001.json",
-          "sha256": "ca5692fda156e1f2874a391caf9115e49441c54bc0cde87e4a54a00ec9f7ae21"
+          "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393"
         },
         {
           "path": "LICENSE",
