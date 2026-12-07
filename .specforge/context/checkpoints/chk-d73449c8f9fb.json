@@ -1,0 +1,178 @@
+{
+  "acceptance_refs": [],
+  "authorized_scope": [
+    "Implementación S003 en rama independiente bajo la excepción administrativa explícitamente autorizada por el Product Owner.",
+    "Publicar exclusivamente feature/sprint-003-professional-distribution y abrir un Draft PR contra main; no merge, tag, release, Actions ni S004.",
+    "Mantener S001 abierto y G3 BLOCKED; no registrar S003 como sprint canónico activo ni modificar SpecForge.",
+    "Presupuesto USD 0; conservar Foundation v0.1.0."
+  ],
+  "blockers": [
+    {
+      "id": "DEF-001/DEF-002",
+      "owner": "SpecForge maintainer / Product Owner",
+      "recovery": "Use an official SpecForge correction and append valid S001 reconciliation records; keep historical evidence and G3 unchanged.",
+      "summary": "SpecForge v0.1.0 still blocks canonical S001 reconciliation; S001 remains open, G3 remains BLOCKED, and S003 was not registered as canonically active."
+    }
+  ],
+  "changes": [
+    {
+      "path": "src/pipelineforge/management.py",
+      "summary": "Added explicit Skill management, Doctor, verified wheel upgrade, and guarded pipx uninstall helpers."
+    },
+    {
+      "path": "src/pipelineforge/cli.py",
+      "summary": "Added doctor, install-skill, upgrade, and uninstall management commands; preserved existing analyze/propose/verify."
+    },
+    {
+      "path": "install.sh",
+      "summary": "Added POSIX checkout/wheel installer with digest and identity checks."
+    },
+    {
+      "path": "install.ps1",
+      "summary": "Added PowerShell checkout/wheel installer with digest and identity checks."
+    },
+    {
+      "path": "uninstall.sh",
+      "summary": "Added selective POSIX uninstall wrapper."
+    },
+    {
+      "path": "uninstall.ps1",
+      "summary": "Added selective PowerShell uninstall wrapper."
+    },
+    {
+      "path": "skills/pipelineforge/SKILL.md",
+      "summary": "Expanded the canonical shared Skill with install maintenance, examples, result interpretation, errors, and authorization limits."
+    },
+    {
+      "path": "docs/operations/sprint-003-validation.json",
+      "summary": "Recorded criterion-level evidence, compatibility limits, and unverified surfaces."
+    }
+  ],
+  "checkpoint_id": "chk-d73449c8f9fb",
+  "constraints": [
+    "USD 0; no telemetry, paid service, permanent service, infrastructure, or workflow execution.",
+    "No merge, tag, release, PyPI publication, feature expansion, or S004.",
+    "Do not change SpecForge, historical S001/G3 state, or the v0.1.0 tag.",
+    "Do not claim Windows/Linux empirical compatibility or agent Skill discovery without observation.",
+    "No modifications are applied to repositories analyzed by PipelineForge."
+  ],
+  "created_at": "2026-12-07T07:48:16Z",
+  "decision_refs": [],
+  "evidence": [
+    {
+      "kind": "test",
+      "path": "docs/operations/sprint-003-validation.json",
+      "result": "passed",
+      "summary": "11 focused distribution tests passed; wheel built and installed; POSIX installer tested in a separate temporary project; analyze/propose/verify smoke passed."
+    },
+    {
+      "kind": "decision",
+      "path": "docs/planning/sprint-003-professional-distribution.md",
+      "result": "passed",
+      "summary": "Product Owner exception recorded; S001/G3 unchanged and S003 remains non-canonical until DEF-001/DEF-002 are fixed officially."
+    },
+    {
+      "kind": "artifact",
+      "path": "docs/operations/sprint-003-validation.json",
+      "result": "passed",
+      "summary": "Branch published at a62e01ab469c23e18162a0f0d514a3707862a8e8; Draft PR #2: https://github.com/SalvadorAndrade/pipelineforge/pull/2."
+    },
+    {
+      "kind": "command",
+      "path": "docs/operations/sprint-003-validation.json",
+      "result": "passed",
+      "summary": "No configured GitHub Actions workflows were found; none were executed."
+    }
+  ],
+  "git": {
+    "branch": "feature/sprint-003-professional-distribution",
+    "context_commit": "a62e01ab469c23e18162a0f0d514a3707862a8e8",
+    "detached": false,
+    "unpersisted_paths": [],
+    "working_tree": "clean"
+  },
+  "next_action": "Independent architecture review of Draft PR #2; retain S001/G3 and S003 canonical status unchanged, and address review feedback only within authorized S003 scope.",
+  "non_persisted_information": [],
+  "objective": "Preparar y publicar para revisión la distribución profesional de PipelineForge Foundation sin modificar su alcance funcional ni alterar estados administrativos de SpecForge.",
+  "pending": [
+    {
+      "owner": "Architecture reviewer / validation environment",
+      "phase": "before accepting distribution compatibility",
+      "summary": "Empirical end-to-end pipx installation, upgrade, and CLI uninstall were not run because pipx is unavailable in the environment."
+    },
+    {
+      "owner": "Independent reviewer",
+      "phase": "platform/host acceptance",
+      "summary": "Windows PowerShell and Linux installation were not empirically run; Codex/Claude Skill discovery and invocation were not observed in live sessions."
+    },
+    {
+      "owner": "SpecForge maintainer / Product Owner",
+      "phase": "administrative reconciliation",
+      "summary": "Canonical S003 activation, S001 closure, and G3 reconciliation remain dependent on official SpecForge DEF-001/DEF-002 correction."
+    }
+  ],
+  "persistence": {
+    "revision": 1,
+    "state": "local"
+  },
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "references": [
+    {
+      "path": "docs/planning/sprint-003-professional-distribution.md",
+      "purpose": "alcance, excepción y criterios de aceptación S003",
+      "sha256": "39641716db7f3622c643d68ce5c0f6b64c53ec4363b1e7baf8738929df4b4ff3"
+    },
+    {
+      "path": "docs/operations/sprint-003-validation.json",
+      "purpose": "validación técnica, matriz de aceptación y límites empíricos",
+      "sha256": "3a136034d89066d70e25887fc29b20d8d53e4b8fb8973db2eabb4fed696e59be"
+    },
+    {
+      "path": "docs/installation.md",
+      "purpose": "guía de instalación española",
+      "sha256": "68b6ee9973f722a0b7f9c7a55773ed52d499dad3af7b23353359291463874f2b"
+    },
+    {
+      "path": "docs/installation.en.md",
+      "purpose": "guía de instalación inglesa",
+      "sha256": "0ae9a5e3977cd90e2fae9a3f83f025313918f54c244019c9018b35b6540c7931"
+    },
+    {
+      "path": "docs/compatibility.md",
+      "purpose": "compatibilidad y limitaciones empíricas",
+      "sha256": "e1b2586ae1b1eec7fb2c84157f0add97df268ecc405a8fdffda596d32cea63d2"
+    },
+    {
+      "path": "README.md",
+      "purpose": "estado vigente del proyecto en español",
+      "sha256": "dc9bb27c51261fa47f0a07607f9ed3c9a741d6035173473cbae6483a9651b4be"
+    },
+    {
+      "path": "README.en.md",
+      "purpose": "estado vigente del proyecto en inglés",
+      "sha256": "a0592a5628b0d691ad128ea4851a5919aa0846e1b10d62b01fbffd0e8c619364"
+    },
+    {
+      "path": ".specforge/context/checkpoints/chk-624d657909c4.json",
+      "purpose": "checkpoint anterior; estado S001/G3 bloqueado preservado",
+      "sha256": "5722c4352bb9686ae881603f3ee4c185b0aa691b4adc3a8af74027cfbcf81263"
+    },
+    {
+      "path": ".specforge/context/handoffs/hof-eca13bcfc166.json",
+      "purpose": "handoff previo; límites administrativos de S001",
+      "sha256": "27f0b049438ca4f202b9ac696151248a5d9516fe4c78ed683af3607d432d827b"
+    }
+  ],
+  "schema_version": "1.0",
+  "session": {
+    "actor_role": "implementer",
+    "session_id": "pipelineforge-s003-professional-distribution"
+  },
+  "sprint": {
+    "id": "S003",
+    "task_id": null
+  }
+}

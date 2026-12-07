@@ -58,7 +58,7 @@ Más vistas: [costos](docs/assets/screenshots/02-cost-analysis.png) · [hallazgo
 
 ## Arquitectura
 
-Un paquete local, una implementación de reglas y tres comandos. La Agent Skill es una interfaz de instrucciones para la CLI; no mantiene una segunda lógica.
+Un paquete local, una implementación de reglas y una CLI. La Agent Skill es una interfaz de instrucciones para la CLI; no mantiene una segunda lógica. Los comandos de mantenimiento diagnostican y gestionan únicamente la propia instalación.
 
 - Python 3.11+ y `argparse` para la CLI.
 - PyYAML 6.0.4 con loader seguro para analizar YAML.
@@ -70,16 +70,23 @@ Consulta el [diagrama](docs/assets/diagrams/architecture.svg) y la [decisión ar
 
 ## Instalación
 
-Desde un checkout local de PipelineForge, Python 3.11 o superior y `pip`:
+Instala Python 3.11+, pipx y descarga o clona el checkout de PipelineForge. El instalador no descarga scripts remotos ni solicita privilegios administrativos. La instalación local no requiere una cuenta ni servicios permanentes.
 
-```sh
-python -m venv .venv
-. .venv/bin/activate
-python -m pip install .
-pipelineforge --help
-```
+~~~sh
+./install.sh
+pipelineforge --version
+pipelineforge doctor
+~~~
 
-En Windows PowerShell, activa con `\.venv\Scripts\Activate.ps1`. La instalación no instala runners ni servicios.
+En Windows PowerShell:
+
+~~~powershell
+.\install.ps1
+pipelineforge --version
+pipelineforge doctor
+~~~
+
+Por defecto instala el CLI con pipx y la Skill canónica para Codex y Claude Code a nivel de usuario. Usa --scope project para una Skill local al proyecto, --cli-only o --skill-only para elegir componentes, y --agent codex|claude|both para elegir hosts. La opción --wheel FILE --sha256 DIGEST acepta solo un wheel local con digest obtenido de una fuente confiable. Consulta docs/installation.md.
 
 ## CLI
 
@@ -111,20 +118,21 @@ Los números anteriores son parámetros de ejemplo, no mediciones de un reposito
 ```sh
 pipelineforge propose /ruta/al/proyecto --output /tmp/ci-proposal.yml
 pipelineforge verify /tmp/pipelineforge-report.json
+pipelineforge --version
+pipelineforge doctor
+pipelineforge doctor --json
 ```
 
 Las propuestas no se aplican. Revisa runtimes, comandos y política del proyecto antes de usarlas.
 
 ## Uso con agentes
 
-El contenido canónico está en [`skills/pipelineforge/SKILL.md`](skills/pipelineforge/SKILL.md). Ambos agentes deben usar la misma CLI instalada:
+El contenido canónico está en skills/pipelineforge/SKILL.md. Ambos agentes usan la misma CLI instalada:
 
-- **Codex:** copia la skill a `.agents/skills/pipelineforge/` en el proyecto o a tu directorio de skills personal.
-- **Claude Code:** copia la skill a `.claude/skills/pipelineforge/` en el proyecto o a tu directorio de skills personal.
+- **Codex:** ~/.agents/skills/pipelineforge/ para el usuario o .agents/skills/pipelineforge/ para el proyecto.
+- **Claude Code:** ~/.claude/skills/pipelineforge/ para el usuario o .claude/skills/pipelineforge/ para el proyecto.
 
-Ejemplo de solicitud: “Audita este repositorio local con PipelineForge. No ejecutes su código; separa hechos, inferencias y estimaciones, y escribe los reportes fuera del repositorio.”
-
-El formato y el flujo compartido están documentados; la detección empírica en instalaciones específicas de Codex y Claude Code no se ha comprobado. Consulta [`docs/examples/prompts.es.md`](docs/examples/prompts.es.md) para más prompts.
+El instalador mantiene un registro de propiedad con digest para actualizar o quitar solo archivos administrados y sin cambios. La existencia de SKILL.md en la ruta no demuestra que el agente lo haya descubierto o activado. Esta entrega documenta las ubicaciones oficiales y no afirma descubrimiento empírico en hosts que no se probaron. Consulta docs/agent-skills.md.
 
 ## Costos y estrategias
 
@@ -166,16 +174,15 @@ El trabajo utiliza SpecForge Core v0.1.0 y CACCP para enlazar requisitos, especi
 
 La implementación se limitó al MVP aprobado. El estado y los gates se documentan en [`docs/operations/`](docs/operations/) y la secuencia en [roadmap y alcance](docs/planning/sprint-000.md). El cierre de los sprints depende de la evidencia y revisiones canónicas vigentes.
 
-## Roadmap
+## Estado del proyecto
 
-| Etapa | Contenido |
+| Entrega | Estado verificable |
 |---|---|
-| S000 · Discovery & Architecture | Descubrimiento, decisiones, riesgos, alcance y criterios |
-| S001 · Functional MVP | Núcleo local, auditoría Actions, costos, propuestas, CLI, JSON, dashboard y skill |
-| S002 · Validation, Portfolio & Release | Validación restante, portafolio y decisión de release; sujeto a autorización y gates |
+| Foundation v0.1.0 | Publicada en [GitHub Releases](https://github.com/SalvadorAndrade/pipelineforge/releases/tag/v0.1.0). |
+| S001 | Implementación y publicación aceptadas bajo excepción limitada; la reconciliación administrativa y G3 permanecen pendientes por DEF-001/DEF-002 de SpecForge. |
+| S003 · Professional Distribution | Trabajo en rama independiente con autorización de excepción del Product Owner; no se registra como sprint canónico activo. La versión 0.2.0.dev0 es trabajo no publicado. |
 
-No hay release publicado ni badge de build/cobertura. Ver [estado de validación](docs/operations/sprint-001-validation.md).
-La preparación de v0.1.0 está resumida en [`CHANGELOG.md`](CHANGELOG.md), las [release notes en borrador](docs/releases/v0.1.0.md) y el [checklist de publicación](docs/operations/release-checklist.md).
+S003 no modifica el tag v0.1.0, no ejecuta Actions y no declara cerrados S001 ni G3. Consulta el [changelog](CHANGELOG.md), las [notas Foundation](docs/releases/v0.1.0.md) y el [plan S003](docs/planning/sprint-003-professional-distribution.md).
 
 ## Limitaciones
 

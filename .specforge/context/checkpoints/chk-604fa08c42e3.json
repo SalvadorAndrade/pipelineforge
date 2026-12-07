@@ -1,0 +1,211 @@
+{
+  "acceptance_refs": [],
+  "authorized_scope": [
+    "Validar pipx, Skills y compatibilidad solicitadas exclusivamente en entornos temporales y sin gastos.",
+    "Corregir defectos de instalación, actualización, desinstalación, Doctor, Skills o seguridad de archivos administrados observados en esas validaciones.",
+    "Actualizar evidencia, matriz de compatibilidad y guías bilingües; commit/push a feature/sprint-003-professional-distribution y actualizar PR #2.",
+    "No merge, tag, release, Actions, cambios SpecForge/S001/G3, ni S004; presupuesto USD 0."
+  ],
+  "blockers": [
+    {
+      "id": "DEF-001/DEF-002",
+      "owner": "SpecForge maintainer / Product Owner",
+      "recovery": "Esperar corrección oficial de SpecForge y reconciliar con registros append-only, preservando la historia.",
+      "summary": "Los defectos administrativos oficiales permanecen; S001/G3 no se modificaron y S003 no se declara canónico."
+    }
+  ],
+  "changes": [
+    {
+      "path": "src/pipelineforge/cli.py",
+      "summary": "Doctor --check-updates ahora identifica en help la consulta anónima optativa."
+    },
+    {
+      "path": "docs/upgrade.md",
+      "summary": "Explica bootstrap seguro de Foundation v0.1.0 con install.sh porque esa versión no incorpora doctor/upgrade."
+    },
+    {
+      "path": "docs/upgrade.en.md",
+      "summary": "Documents Foundation v0.1.0 bootstrap using install.sh; upgrade subcommand is available in 0.2.0.dev0+."
+    },
+    {
+      "path": "docs/compatibility.md",
+      "summary": "Registra validación macOS/pipx y mantiene Skills, Linux y Windows con sus límites empíricos."
+    },
+    {
+      "path": "docs/compatibility.en.md",
+      "summary": "Records macOS/pipx validation and explicit live Skill/platform limitations."
+    },
+    {
+      "path": "docs/operations/sprint-003-validation.json",
+      "summary": "Evidencia V-S003-09..12 y estados de aceptación CA-S003-01..10 actualizados."
+    }
+  ],
+  "checkpoint_id": "chk-604fa08c42e3",
+  "constraints": [
+    "Presupuesto adicional USD 0; no servicios con pago, credenciales, despliegues, infraestructura ni telemetría.",
+    "No ejecutar GitHub Actions, no merge, tags, release, PyPI ni inicio S004.",
+    "No alterar SpecForge, G3, estados históricos o transiciones canónicas.",
+    "No afirmar discovery de Skills ni compatibilidad empírica Windows/Linux sin observación."
+  ],
+  "created_at": "2026-12-07T08:11:02Z",
+  "decision_refs": [],
+  "evidence": [
+    {
+      "kind": "test",
+      "path": "docs/operations/sprint-003-validation.json",
+      "result": "passed",
+      "summary": "pipx 1.19.3 en venv aislado: instalación Foundation v0.1.0, rechazo SHA erróneo, actualización a 0.2.0.dev0, doctor, repetición idempotente y eliminación efectiva; archivos ajenos preservados."
+    },
+    {
+      "kind": "test",
+      "path": "docs/operations/sprint-003-validation.json",
+      "result": "informational",
+      "summary": "Skills Codex/Claude copiadas e íntegras en rutas de usuario y proyecto con HOME aislado. No se iniciaron sesiones de agente por no usar servicios/credenciales sin autorización; discovery/invocación permanece pendiente."
+    },
+    {
+      "kind": "test",
+      "path": "docs/operations/sprint-003-validation.json",
+      "result": "passed",
+      "summary": "Auditoría de repo sintético generó JSON/HTML/YAML; target_repository_modified=false y git status quedó limpio."
+    },
+    {
+      "kind": "test",
+      "path": "docs/operations/sprint-003-validation.json",
+      "result": "passed",
+      "summary": "Regresión focalizada del help de CLI aprobada; se reconstruyó e instaló el wheel final tras corregir el texto de Doctor."
+    },
+    {
+      "kind": "artifact",
+      "path": "docs/operations/sprint-003-validation.json",
+      "result": "passed",
+      "summary": "Validación final documentada; actualización pendiente de publicación remota en PR #2."
+    },
+    {
+      "kind": "command",
+      "path": "docs/operations/sprint-003-validation.json",
+      "result": "passed",
+      "summary": "No hay GitHub Actions configurados; no se ejecutó ningún workflow."
+    }
+  ],
+  "git": {
+    "branch": "feature/sprint-003-professional-distribution",
+    "context_commit": "649f675196b24ea3e924ef2faf27d2f6282edb0d",
+    "detached": false,
+    "unpersisted_paths": [],
+    "working_tree": "clean"
+  },
+  "next_action": "Recuperar el checkpoint/handoff y completar revisión independiente de PR #2; obtener autorización y entornos apropiados antes de cerrar discovery de hosts o compatibilidad multiplataforma.",
+  "non_persisted_information": [],
+  "objective": "Completar validación empírica focalizada de distribución S003 en entornos aislados y dejar el Draft PR #2 actualizado sin alterar la gobernanza canónica.",
+  "pending": [
+    {
+      "owner": "Authorized agent session / Product Owner",
+      "phase": "before empirical host acceptance",
+      "summary": "Discovery e invocación de Skills en nuevas sesiones Codex/Claude no probadas porque requerirían posible uso de servicios autenticados/de pago sin autorización."
+    },
+    {
+      "owner": "Validation environment",
+      "phase": "before cross-platform acceptance",
+      "summary": "Windows PowerShell y Linux no disponibles localmente; permanecen experimentales."
+    },
+    {
+      "owner": "Architecture reviewer",
+      "phase": "PR #2 review",
+      "summary": "Revisar actualización focalizada en PR #2; CA-S003-03 sigue pendiente de discovery empírico."
+    }
+  ],
+  "persistence": {
+    "revision": 1,
+    "state": "local"
+  },
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "references": [
+    {
+      "path": "docs/planning/sprint-003-professional-distribution.md",
+      "purpose": "alcance, excepción del Product Owner y criterios S003",
+      "sha256": "39641716db7f3622c643d68ce5c0f6b64c53ec4363b1e7baf8738929df4b4ff3"
+    },
+    {
+      "path": "docs/operations/sprint-003-validation.json",
+      "purpose": "matriz CA-S003, evidencias empíricas, hashes y límites",
+      "sha256": "e3d6f81d593172a9830822e511fc55a8417db302fb364ce36c23026ec19358d6"
+    },
+    {
+      "path": "docs/installation.md",
+      "purpose": "guía de instalación en español",
+      "sha256": "68b6ee9973f722a0b7f9c7a55773ed52d499dad3af7b23353359291463874f2b"
+    },
+    {
+      "path": "docs/installation.en.md",
+      "purpose": "installation guide in English",
+      "sha256": "0ae9a5e3977cd90e2fae9a3f83f025313918f54c244019c9018b35b6540c7931"
+    },
+    {
+      "path": "docs/compatibility.md",
+      "purpose": "compatibilidad empírica y limitaciones en español",
+      "sha256": "a99076cfa73698b89b07d472c42f2532ebebb74199d02edbefb19a547cf48bb4"
+    },
+    {
+      "path": "docs/compatibility.en.md",
+      "purpose": "empirical compatibility and limits in English",
+      "sha256": "416c57bc115f228dee0c47da47578a4f58210dd420b47724f27ada91e9304f5d"
+    },
+    {
+      "path": "docs/upgrade.md",
+      "purpose": "upgrade bootstrap desde Foundation v0.1.0 en español",
+      "sha256": "410d0505553bc373e0a6b216bf0c18558e85cd0833058f755b9fe7da9c43e267"
+    },
+    {
+      "path": "docs/upgrade.en.md",
+      "purpose": "upgrade bootstrap from Foundation v0.1.0 in English",
+      "sha256": "a050c1bb57e7891d59c5f0d744d597b096a1e4517d07791edac187d9bcf507da"
+    },
+    {
+      "path": "docs/doctor.md",
+      "purpose": "Doctor: consultas de actualización optativas",
+      "sha256": "72cb738cd3636ff83db50a47fc6e4cd7d3cdcc8c512b281e11be312cb5f13bd6"
+    },
+    {
+      "path": "docs/doctor.en.md",
+      "purpose": "Doctor: opt-in update request behavior",
+      "sha256": "2426ce4c6349b56a7584601386f9cd47d4948752c8d4f6ee6df0192a5a99c8b9"
+    },
+    {
+      "path": "README.md",
+      "purpose": "estado público español",
+      "sha256": "dc9bb27c51261fa47f0a07607f9ed3c9a741d6035173473cbae6483a9651b4be"
+    },
+    {
+      "path": "README.en.md",
+      "purpose": "public project status in English",
+      "sha256": "a0592a5628b0d691ad128ea4851a5919aa0846e1b10d62b01fbffd0e8c619364"
+    },
+    {
+      "path": "src/pipelineforge/cli.py",
+      "purpose": "help corregido para consulta optativa de Doctor",
+      "sha256": "94763beade9385eb371866dc286c636b271c96349cfb94f82680ee63b662895d"
+    },
+    {
+      "path": ".specforge/context/checkpoints/chk-d73449c8f9fb.json",
+      "purpose": "checkpoint anterior CACCP",
+      "sha256": "af8a3176f8ef37e63b1e89faa23627790c2a76ff5c646f7d75ed5e7fb56db8ad"
+    },
+    {
+      "path": ".specforge/context/handoffs/hof-8db155ad3c00.json",
+      "purpose": "handoff anterior CACCP",
+      "sha256": "bdb5a1c565ca16672d0b3da095a4e0294870b9a7c20b945d3149ca2562a7e56f"
+    }
+  ],
+  "schema_version": "1.0",
+  "session": {
+    "actor_role": "implementer",
+    "session_id": "pipelineforge-s003-targeted-validation"
+  },
+  "sprint": {
+    "id": "S003",
+    "task_id": null
+  }
+}

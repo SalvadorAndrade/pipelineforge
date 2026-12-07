@@ -1,0 +1,232 @@
+{
+  "schema_version": "1.0",
+  "sprint": "S003",
+  "release_version": "0.2.0.dev0",
+  "governance": {
+    "execution_mode": "limited_product_owner_exception",
+    "canonical_sprint_status": "not_started",
+    "s001_status_changed": false,
+    "g3_changed": false,
+    "specforge_modified": false
+  },
+  "environment": {
+    "os": "macOS",
+    "python": "3.12.13",
+    "pipx_available": false,
+    "codex_cli_detected": true,
+    "claude_code_cli_detected": true,
+    "windows_empirical_validation": false,
+    "linux_empirical_validation": false,
+    "codex_skill_discovery_observed": false,
+    "claude_skill_discovery_observed": false,
+    "python_empirical_runtime": "3.12.13",
+    "pipx_empirical_version": "1.19.3 (installed in isolated temporary venv; PIPX_HOME/BIN/MAN_DIR and HOME redirected to temporary paths)",
+    "codex_cli_version_observed": "codex-cli 0.159.3 (version/help only)",
+    "claude_code_version_observed": "2.1.312 (version/help only)",
+    "macos_empirical": true,
+    "codex_skill_installed_in_isolated_home": true,
+    "claude_skill_installed_in_isolated_home": true
+  },
+  "package": {
+    "artifact": "pipelineforge-0.2.0.dev0-py3-none-any.whl",
+    "build_result": "passed",
+    "size_bytes": 43584,
+    "sha256": "dbbbf87ce7fb04b1ac22742d20f5d9e04f464d8234fe0366b2ba8ea2cf229c9c",
+    "canonical_skill_included": true,
+    "installed_in_temporary_venv": true,
+    "validation_build_environment": "Final post-correction wheel built on macOS arm64 via uv (Python 3.13 backend); installed and checked under isolated Python 3.12.13 pipx"
+  },
+  "validations": [
+    {
+      "id": "V-S003-01",
+      "kind": "focused_tests",
+      "result": "passed",
+      "summary": "11 distribution management tests passed; covered Skill activation metadata, help, install idempotence, ownership, symlink/path refusal, wheel digest and identity, pipx safety threshold, optional update check, and fail-closed CLI removal."
+    },
+    {
+      "id": "V-S003-02",
+      "kind": "static",
+      "result": "passed",
+      "summary": "Python 3.12 byte-compilation, POSIX shell syntax checks, and git diff --check passed."
+    },
+    {
+      "id": "V-S003-03",
+      "kind": "package",
+      "result": "passed",
+      "summary": "Built and installed the final wheel in a clean temporary virtual environment, confirmed the distribution metadata and canonical Skill data-file, installed the Skill to both documented user paths, confirmed copied bytes match the canonical Skill, and ran Doctor in text/JSON modes."
+    },
+    {
+      "id": "V-S003-04",
+      "kind": "smoke",
+      "result": "passed",
+      "summary": "Installed both user-scope Skills twice, confirmed matching digest and Doctor integrity, then selectively uninstalled them. Existing analyze/propose/verify commands generated and verified outputs while reporting target_repository_modified=false."
+    },
+    {
+      "id": "V-S003-05",
+      "kind": "independent_project",
+      "result": "passed",
+      "summary": "POSIX install.sh and uninstall.sh installed and removed a Codex Skill in a separate temporary project without installing the CLI there."
+    },
+    {
+      "id": "V-S003-06",
+      "kind": "documentation",
+      "result": "passed",
+      "summary": "Changed Markdown documents have zero broken local links."
+    },
+    {
+      "id": "V-S003-07",
+      "kind": "security_scan",
+      "result": "passed",
+      "summary": "Scan of added text for common GitHub, AWS, private-key, and live secret patterns found zero matches."
+    },
+    {
+      "id": "V-S003-08",
+      "kind": "github_configuration",
+      "result": "passed",
+      "summary": "The repository currently has zero configured GitHub Actions workflows; no workflow was executed."
+    },
+    {
+      "id": "V-S003-09",
+      "kind": "pipx_runtime",
+      "result": "passed",
+      "summary": "On macOS, installed pipx 1.19.3 into a temporary Python 3.12.13 venv with HOME/PIPX_HOME/PIPX_BIN_DIR/PIPX_MAN_DIR isolated. Verified the published Foundation v0.1.0 wheel SHA-256 5b668042c54c8743afa222bdd013adb95f6a7df25be7b82f906730c56ad60d64, installed it and observed pipelineforge --version=0.1.0. A wrong digest was rejected by install.sh (exit 2, “nothing installed”); the installed version remained 0.1.0. A freshly built 0.2.0.dev0 wheel (43,586 bytes, SHA-256 c31006c6d7452a822b7e2a0613331d2e6faad535c5cda373ab55fd9fa04be68c) then upgraded through install.sh; repeated install and pipelineforge upgrade with the same verified wheel succeeded. pipelineforge --version=0.2.0.dev0 and Doctor text/JSON status=ok. pipelineforge uninstall removed CLI and managed Skills; unrelated configs/Skills remained."
+    },
+    {
+      "id": "V-S003-10",
+      "kind": "skill_paths",
+      "result": "partial_host_discovery_unverified",
+      "summary": "Installed the canonical Skill for Codex and Claude user scope through install.sh into an isolated HOME, and for both project scopes inside a synthetic independent repository. Repeated project installation returned installed without conflicts; copied paths and identical SHA-256 ff29f4e9023e2a8f4dd78398e5965c3efd6fede85880209fffb0dcbd5acb4ea9 were checked; Doctor reported installed/integrity ok for both user paths. Host CLIs were detected and versions/help were checked, but no new Codex/Claude session was invoked: doing so could use authenticated or paid model services, which were not authorized. Thus live Skill discovery/invocation remains unverified."
+    },
+    {
+      "id": "V-S003-11",
+      "kind": "isolated_synthetic_project",
+      "result": "passed",
+      "summary": "From pipx-installed CLI, analyzed a synthetic Git repository, wrote JSON and HTML outside the target, verified the JSON, and generated a YAML proposal outside it. The report declared target_repository_modified=false and Git status remained clean. Project-scope Skills were removed; a pre-existing unrelated project Skill and project file remained unchanged."
+    },
+    {
+      "id": "V-S003-12",
+      "kind": "targeted_doctor_help_regression",
+      "result": "passed",
+      "summary": "A discrepancy found during empirical Doctor validation was corrected: --check-updates help had claimed no network request although the opt-in mode sends an anonymous GitHub Releases GET, as documented. The focused CLI-help unit test passed; doctor --help now states the request is opt-in and anonymous. Rebuilt the final wheel (43,584 bytes, SHA-256 dbbbf87ce7fb04b1ac22742d20f5d9e04f464d8234fe0366b2ba8ea2cf229c9c), installed it in the isolated pipx environment, observed --version=0.2.0.dev0 and doctor JSON status=ok, then removed the isolated CLI. No update request was made."
+    }
+  ],
+  "acceptance": [
+    {
+      "id": "CA-S003-01",
+      "status": "verified_macos_pipx_1_19_3",
+      "evidence": [
+        "V-S003-09"
+      ]
+    },
+    {
+      "id": "CA-S003-02",
+      "status": "verified_user_and_project_reinstall_idempotence",
+      "evidence": [
+        "V-S003-09",
+        "V-S003-10"
+      ]
+    },
+    {
+      "id": "CA-S003-03",
+      "status": "skill_files_installed_paths_verified_live_discovery_pending",
+      "evidence": [
+        "V-S003-10"
+      ]
+    },
+    {
+      "id": "CA-S003-04",
+      "status": "verified_macos_doctor_text_and_json",
+      "evidence": [
+        "V-S003-09",
+        "V-S003-12"
+      ]
+    },
+    {
+      "id": "CA-S003-05",
+      "status": "verified_v0_1_to_0_2_dev_upgrade_and_cli_upgrade",
+      "evidence": [
+        "V-S003-09"
+      ]
+    },
+    {
+      "id": "CA-S003-06",
+      "status": "verified_effective_uninstall_and_foreign_file_preservation",
+      "evidence": [
+        "V-S003-09",
+        "V-S003-10",
+        "V-S003-11"
+      ]
+    },
+    {
+      "id": "CA-S003-07",
+      "status": "verified_synthetic_analyze_propose_verify_smoke",
+      "evidence": [
+        "V-S003-11"
+      ]
+    },
+    {
+      "id": "CA-S003-08",
+      "status": "verified_bilingual_documents_links_reviewed",
+      "evidence": [
+        "V-S003-06"
+      ]
+    },
+    {
+      "id": "CA-S003-09",
+      "status": "verified_sha256_rejection_and_isolated_file_safety",
+      "evidence": [
+        "V-S003-09",
+        "V-S003-10"
+      ]
+    },
+    {
+      "id": "CA-S003-10",
+      "status": "verified_independent_synthetic_git_repository",
+      "evidence": [
+        "V-S003-11"
+      ]
+    }
+  ],
+  "not_run": [
+    "Live Skill discovery/invocation from a new Codex or Claude Code session; agent CLIs may use authenticated/paid services, and no authorization to use those services was provided.",
+    "Linux installation and compatibility (no local Linux environment available).",
+    "Windows PowerShell installation and compatibility (PowerShell/Windows unavailable).",
+    "GitHub Actions, merge, PyPI publication, tag creation, or release publication."
+  ],
+  "cost": {
+    "additional_usd": 0,
+    "telemetry": false,
+    "permanent_services": false
+  },
+  "empirical_environment": {
+    "os": "macOS arm64 (Darwin 24.6.0)",
+    "runtime_python": "3.12.13",
+    "build_python": "3.13 (uv build backend)",
+    "isolated_pipx": "1.19.3",
+    "foundation_wheel_sha256": "5b668042c54c8743afa222bdd013adb95f6a7df25be7b82f906730c56ad60d64",
+    "s003_validation_wheel_sha256": "c31006c6d7452a822b7e2a0613331d2e6faad535c5cda373ab55fd9fa04be68c",
+    "codex_cli": "0.159.3; discovery/invocation not observed",
+    "claude_code_cli": "2.1.312; discovery/invocation not observed",
+    "additional_usd": 0
+  },
+  "defects": [
+    {
+      "id": "DOC-S003-UPGRADE-BOOTSTRAP",
+      "severity": "usability/documentation",
+      "found": "Empirical Foundation v0.1.0 install showed it does not include doctor or upgrade subcommands. The upgrade guide instructed users to run pipelineforge upgrade, which cannot bootstrap that version.",
+      "fixed": "Bilingual upgrade guides now direct Foundation v0.1.0 users to the verified target checkout install.sh --wheel flow and reserve pipelineforge upgrade for 0.2.0.dev0 or later.",
+      "evidence": [
+        "V-S003-09"
+      ]
+    },
+    {
+      "id": "CLI-DOCTOR-HELP-NETWORK",
+      "severity": "documentation/CLI-help",
+      "found": "doctor --check-updates help claimed no network request; implementation performs an opt-in anonymous GitHub Releases GET.",
+      "fixed": "Updated CLI help to state the opt-in anonymous request; clarified behavior is already documented in both Doctor guides.",
+      "evidence": [
+        "V-S003-12"
+      ]
+    }
+  ]
+}
