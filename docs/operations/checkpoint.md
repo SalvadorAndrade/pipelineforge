@@ -4,10 +4,10 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Identity and Git
 
-- Checkpoint: `chk-9845cd148a0a` (schema 1.0).
-- Created (UTC): `2026-12-07T01:52:00Z`.
+- Checkpoint: `chk-e21fdb0594d3` (schema 1.0).
+- Created (UTC): `2026-12-07T01:59:28Z`.
 - Project: `pipelineforge`; repository: `https://github.com/SalvadorAndrade/pipelineforge.git`.
-- Branch: `feature/sprint-001-functional-mvp`; context commit: `5e1ce34348df9013998bc9cd46b00b1223fd0171`.
+- Branch: `feature/sprint-001-functional-mvp`; context commit: `979338b2743b5cae26b9e1ffbf7c392380b4dd74`.
 - Working tree at capture: `clean`.
 - Commit containing this checkpoint is derived from Git after the artifact is committed; it is not embedded here.
 - Persistence: `local`; local revision `1`.
@@ -31,11 +31,13 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Evidence
 
-- [passed/decision] El Product Owner acepta DC-001..004 y CA-S000-01..03; CA-S000-04 condicionada a integridad. (`docs/operations/po-authorization-consolidated-2026-12-06.md`)
-- [passed/command] Ocho hashes verificados desde commits originales; todos MATCH. (`docs/operations/sprint-000-integrity-verification.json`)
-- [passed/review] Decisiones PO registradas por criterio contra EVD-S000-DISCOVERY-r1. (`.specforge/records/reviews/REV-S000-DISCOVERY-PO-r1.json`)
-- [passed/review] Decisiones PO registradas por criterio contra EVD-S000-ARCHITECTURE-r2. (`.specforge/records/reviews/REV-S000-ARCHITECTURE-PO-r1.json`)
-- [pending/command] G3 pre_close requiere transiciones de aceptación y CACCP vigente. (`docs/operations/sprint-000-g3-preclose-bundle.json`)
+- [passed/decision] Decisiones PO DC-001..004 y aceptación CA-S000-01..04 registrada con la condición de integridad satisfecha. (`docs/operations/po-authorization-consolidated-2026-12-06.md`)
+- [passed/command] Ocho hashes de EVD verificados en commits de origen; todos MATCH. (`docs/operations/sprint-000-integrity-verification.json`)
+- [passed/review] Review canónica aceptada para CA-S000-01/02 y EVD de Discovery. (`.specforge/records/reviews/REV-S000-DISCOVERY-PO-r1.json`)
+- [passed/review] Review canónica aceptada para CA-S000-03/04 y EVD de arquitectura. (`.specforge/records/reviews/REV-S000-ARCHITECTURE-PO-r1.json`)
+- [passed/command] Las 17 transiciones S000 fueron aplicadas y sprint status valida; reevaluar G3 con este contexto. (`docs/operations/sprint-000-g3-preclose-bundle.json`)
+- [pending/command] Ejecutar G3 pre_close y final_close sobre CACCP actualizado antes de cerrar el sprint.
+- [informational/command] Evidencia de implementación S001 existente preservada para evaluación selectiva. (`docs/operations/sprint-001-validation.json`)
 
 ## Changes and unpersisted information
 
@@ -54,10 +56,10 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 ## Blockers and pending work
 
 - No active implementation blockers recorded.
-- Registrar transiciones de S000 y evaluar G3 pre_close/final_close. (owner: Implementer; phase: S000 lifecycle)
-- Resolver la interpretación del NEEDS_REVIEW de G2 para publicación, sin alterar SpecForge. (owner: Product Owner / architect; phase: publication)
-- Evaluar criterios MVP y registrar aceptación solo si la revisión independiente lo permite. (owner: Product Owner; phase: S001 acceptance)
-- No iniciar formalmente S002 antes de los gates correspondientes. (owner: Implementer; phase: S002)
+- Evaluar G3 pre_close y final_close con checkpoint/handoff vigentes; cerrar S000 solo si ambos READY. (owner: Implementer; phase: S000 G3)
+- Registrar y resolver el NEEDS_REVIEW de G2 para publicación sin modificar SpecForge. (owner: Product Owner / architect; phase: publish G2)
+- Revisar el MVP y decidir criterios con evidencia exacta; no marcar accepted por autorización solamente. (owner: Product Owner; phase: S001 acceptance)
+- Iniciar formalmente S002 solo después de que los gates previos lo permitan. (owner: Implementer / Product Owner; phase: S002)
 
 ## Constraints
 
@@ -68,7 +70,7 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Next action
 
-Completar y evaluar lifecycle S000; después preparar/actualizar el estado de S001, reevaluar G2 de publicación y mantener S002 condicionado.
+Validar G3 con CACCP vigente y cerrar S000 solo si final_close queda READY; después evaluar S001 y publicación.
 
 ## Integrity and recovery
 

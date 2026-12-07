@@ -1,0 +1,87 @@
+{
+  "allowed_operations": [],
+  "authorized_scope": [
+    "Aceptar DC-001, DC-002, DC-003 y DC-004, y registrar la procedencia de las decisiones del Product Owner.",
+    "Aceptar CA-S000-01..03 y CA-S000-04 únicamente tras verificar hashes originales; registrar reviews y transiciones canónicas para cierre S000 si G3 queda READY.",
+    "Revisar y preparar evidencias de aceptación S001 sin confundir autorización con aceptación funcional.",
+    "Iniciar S002 solo si los gates aplicables lo permiten; preparar README bilingüe, recursos visuales, CHANGELOG, release notes, paquete e instrucciones de publicación.",
+    "Publicar cambios en ramas autorizadas si los controles aplicables lo permiten; no merge, no tags y no release final.",
+    "No ejecutar Actions, desplegar, gastar, modificar SpecForge Core ni ampliar funcionalidades."
+  ],
+  "blockers": [
+    "G3 pre_close/final_close debe quedar READY antes de cerrar S000.",
+    "S001 carece de aceptación independiente formal; el Product Owner autorizó preparar la revisión, no anticipar su resultado.",
+    "G2 publicación queda NEEDS_REVIEW en SpecForge por la autenticidad declarada como not_verified y la política del motor."
+  ],
+  "completed": [
+    "Hashes de los ocho artefactos de EVD coinciden al leer bytes originales de Git; resultado PASS persistido.",
+    "Decisiones PO CA-S000-01..04 registradas como REV canónicas; CA-S000-04 aceptada luego de la verificación criptográfica.",
+    "17 transiciones canónicas guardadas: estado sprint y tasks accepted; sprint status VALID.",
+    "GitHub API confirma repo público y permiso admin; no se ejecutaron workflows.",
+    "Showcase bilingüe/visual y validaciones editoriales existen localmente en commits anteriores de la rama; no publicados aún."
+  ],
+  "constraints": [
+    "USD 0 adicional.",
+    "No Actions, merge, tags, release final, despliegues, modificaciones a SpecForge ni cambios funcionales.",
+    "No presentar reportes de revisión como hash verificaciones del revisor.",
+    "No falsificar identidades, firmas, approvals o estados de aceptación."
+  ],
+  "created_at": "2026-12-07T01:59:34Z",
+  "evidence": [
+    {
+      "reference": "docs/operations/po-authorization-consolidated-2026-12-06.md",
+      "summary": "Procedencia declarada de las decisiones y alcance PO."
+    },
+    {
+      "reference": "docs/operations/sprint-000-integrity-verification.json",
+      "summary": "Los 8 hashes históricos EVD comparados y coincidentes."
+    },
+    {
+      "reference": ".specforge/records/reviews/REV-S000-DISCOVERY-PO-r1.json",
+      "summary": "Decisiones aceptadas PO contra EVD exacta."
+    },
+    {
+      "reference": ".specforge/records/reviews/REV-S000-ARCHITECTURE-PO-r1.json",
+      "summary": "Decisiones aceptadas PO y CA04 condicionada cumplida por integridad."
+    },
+    {
+      "reference": "docs/operations/sprint-000-g3-preclose-bundle.json",
+      "summary": "Bundle SpecForge canónico S000 para reevaluación."
+    }
+  ],
+  "expires_at": null,
+  "git": {
+    "branch": "feature/sprint-001-functional-mvp",
+    "context_commit": "979338b2743b5cae26b9e1ffbf7c392380b4dd74"
+  },
+  "handoff_id": "hof-e291a41beda5",
+  "integrity": {
+    "algorithm": "sha256",
+    "digest": "da6ed5e07d54fa3ff21c4c688ac60cb0a8d6b8594d565599dd96e864923a2563"
+  },
+  "next_action": "Reevaluar G3 sobre el nuevo checkpoint/handoff, cerrar S000 si ambos estadios READY y continuar con la revisión S001 sin inventar aceptación.",
+  "pending": [
+    "Evaluar G3 pre_close/final_close con CACCP vigente; sprint.close solo si final_close READY.",
+    "Resolver NEEDS_REVIEW G2 publish sin modificar SpecForge.",
+    "Revisar S001 y registrar aceptación solo con decisión real por criterio.",
+    "Iniciar S002 y preparar release según los gates; no merge, tag o release definitivo."
+  ],
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "recipient": {
+    "logical_id": "Product-Owner",
+    "role": "product_owner"
+  },
+  "schema_version": "1.1",
+  "sender": {
+    "logical_id": "Codex-PipelineForge-S001",
+    "role": "implementer"
+  },
+  "source_checkpoint": {
+    "checkpoint_id": "chk-e21fdb0594d3",
+    "sha256": "6a8c124c8678909385db9d48bac950df2adf6a381759f1bc87f54dcb09ad5199"
+  },
+  "task": "Completar la gobernanza S000 y preparar la aceptación y release S001/S002 bajo la autorización consolidada del Product Owner."
+}
