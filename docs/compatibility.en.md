@@ -5,11 +5,11 @@
 | Surface | Status | Evidence and limit |
 |---|---|---|
 | Python CLI | Python 3.11+ required | Package metadata and console entry point are present; validate installers on each target OS. |
-| macOS | POSIX installer available | Uses sh, pipx, and user paths; execution on this machine does not prove support for every macOS version. |
-| Linux | POSIX design | No Linux distribution was empirically tested in this environment. |
-| Windows PowerShell | Installer included | Not empirically tested on Windows. |
-| Codex Skill | Official user/project paths documented | File installation does not prove the agent loaded it; no empirical discovery claim. |
-| Claude Code Skill | Official user/project paths documented | File installation does not prove the agent loaded it; no empirical discovery claim. |
+| macOS | Empirically validated on macOS arm64 | Isolated pipx 1.19.3: installation, upgrade from v0.1.0, Doctor, reinstall, wrong digest, uninstall, and foreign-file preservation; see `docs/operations/sprint-003-validation.json`. This does not generalize to every macOS version. |
+| Linux | Experimental | No Linux distribution was empirically tested in this environment. |
+| Windows PowerShell | Experimental | Installer is included, but neither PowerShell nor Windows was empirically available here. |
+| Codex Skill | Paths validated; discovery pending | Copied into isolated HOME and project; Codex CLI 0.159.3 detected. No agent session was started, so live discovery/invocation is unverified. |
+| Claude Code Skill | Paths validated; discovery pending | Copied into isolated HOME and project; Claude Code 2.1.312 detected. No agent session was started, so live discovery/invocation is unverified. |
 | GitHub Actions | Foundation's only native analysis provider | Sprint 003 adds no providers and does not run Actions. |
 
 Documented Skill paths:

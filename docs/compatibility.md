@@ -5,11 +5,11 @@
 | Superficie | Estado | Evidencia y límite |
 |---|---|---|
 | Python CLI | Python 3.11+ requerido | Metadata del paquete y entry point existentes; validar instalador en cada sistema operativo de destino. |
-| macOS | Implementación POSIX disponible | El instalador usa sh, pipx y rutas de usuario; la ejecución en este equipo no equivale a soporte probado en todas las versiones macOS. |
-| Linux | Compatible por diseño POSIX | No hay validación empírica de distribución Linux en este entorno. |
-| Windows PowerShell | Instalador incluido | No validado empíricamente en Windows. |
-| Codex Skill | Ruta oficial de usuario/proyecto documentada | Instalar SKILL.md no demuestra que el agente la cargó; no se afirma discovery empírico. |
-| Claude Code Skill | Ruta oficial de usuario/proyecto documentada | Instalar SKILL.md no demuestra que el agente la cargó; no se afirma discovery empírico. |
+| macOS | Validado empíricamente en macOS arm64 | pipx 1.19.3 aislado: instalación, upgrade desde v0.1.0, Doctor, reinstalación, digest incorrecto, uninstall y preservación de archivos ajenos; ver `docs/operations/sprint-003-validation.json`. No generaliza a toda versión de macOS. |
+| Linux | Experimental | No hay validación empírica de distribución Linux en este entorno. |
+| Windows PowerShell | Experimental | El instalador está incluido, pero no hay validación empírica de PowerShell/Windows en este entorno. |
+| Codex Skill | Instalación de rutas validada; discovery pendiente | Copia en HOME aislado y en proyecto; Codex CLI 0.159.3 detectado. No se inició sesión de agente, por lo que discovery/invocación real no está comprobada. |
+| Claude Code Skill | Instalación de rutas validada; discovery pendiente | Copia en HOME aislado y en proyecto; Claude Code 2.1.312 detectado. No se inició sesión de agente, por lo que discovery/invocación real no está comprobada. |
 | GitHub Actions | Único proveedor de análisis nativo de Foundation | Sprint 003 no añade proveedores ni ejecuta Actions. |
 
 Rutas Skill según la documentación consultada:

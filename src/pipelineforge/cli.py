@@ -61,7 +61,7 @@ def parser() -> argparse.ArgumentParser:
     v.add_argument("report", type=Path)
     d = commands.add_parser("doctor", help="diagnose the local PipelineForge installation")
     d.add_argument("--json", action="store_true", help="emit machine-readable diagnostics")
-    d.add_argument("--check-updates", action="store_true", help="report whether an update check is configured (no network request)")
+    d.add_argument("--check-updates", action="store_true", help="make an opt-in anonymous GitHub Releases version request")
     si = commands.add_parser("install-skill", help="install the canonical skill for a supported host")
     si.add_argument("--scope", choices=["user", "project"], default="user")
     si.add_argument("--agent", choices=["codex", "claude", "both"], default="both")
