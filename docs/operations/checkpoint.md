@@ -1,13 +1,13 @@
-# Checkpoint — S000 context persisted
+# Checkpoint — S001 context persisted
 
 This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Identity and Git
 
-- Checkpoint: `chk-b7e98123ef9c` (schema 1.0).
-- Created (UTC): `2026-12-07T02:01:46Z`.
+- Checkpoint: `chk-81bbca52a2c0` (schema 1.0).
+- Created (UTC): `2026-12-07T02:24:13Z`.
 - Project: `pipelineforge`; repository: `https://github.com/SalvadorAndrade/pipelineforge.git`.
-- Branch: `feature/sprint-001-functional-mvp`; context commit: `798c69106d47c390850fdefda840bd5f62c22e68`.
+- Branch: `feature/sprint-001-functional-mvp`; context commit: `8bf431c60f43238fc10dcd535978a6e3a37d1a41`.
 - Working tree at capture: `clean`.
 - Commit containing this checkpoint is derived from Git after the artifact is committed; it is not embedded here.
 - Persistence: `local`; local revision `1`.
@@ -15,8 +15,8 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 ## Session and goal
 
 - Session: `pipelineforge-consolidated-release-preparation`; role: `implementer`.
-- Sprint/task: `S000` / `unspecified`.
-- Objective: Reconciliar y cerrar S000 mediante evidencia íntegra, reviews y transiciones canónicas; preparar aceptación S001 y release v0.1.0 dentro del alcance consolidado autorizado.
+- Sprint/task: `S001` / `unspecified`.
+- Objective: Preparar revisión de aceptación independiente de S001, resolver trazabilidad sin alterar SpecForge Core, actualizar Draft PR #1 y dejar contexto recuperable; no iniciar S002 sin sus gates.
 
 ## Authorized scope and references
 
@@ -31,13 +31,12 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Evidence
 
-- [passed/decision] Decisiones PO DC-001..004 y aceptación CA-S000-01..04 registrada con la condición de integridad satisfecha. (`docs/operations/po-authorization-consolidated-2026-12-06.md`)
-- [passed/command] Ocho hashes de EVD verificados en commits de origen; todos MATCH. (`docs/operations/sprint-000-integrity-verification.json`)
-- [passed/review] Review canónica aceptada para CA-S000-01/02 y EVD de Discovery. (`.specforge/records/reviews/REV-S000-DISCOVERY-PO-r1.json`)
-- [passed/review] Review canónica aceptada para CA-S000-03/04 y EVD de arquitectura. (`.specforge/records/reviews/REV-S000-ARCHITECTURE-PO-r1.json`)
-- [passed/command] Las 17 transiciones S000 fueron aplicadas y sprint status valida; reevaluar G3 con este contexto. (`docs/operations/sprint-000-g3-preclose-bundle.json`)
-- [pending/command] Ejecutar G3 pre_close y final_close sobre CACCP actualizado antes de cerrar el sprint.
-- [informational/command] Evidencia de implementación S001 existente preservada para evaluación selectiva. (`docs/operations/sprint-001-validation.json`)
+- [passed/review] S000 permanece cerrado tras las revisiones PO, integridad SHA-256 y G3 pre_close/final_close READY. (`docs/operations/sprint-000-closure-result.md`)
+- [informational/artifact] Bundle canónico limitado a criterios S001 con EVD r3, tests r2 y plan r3. (`docs/operations/sprint-001-g3-review-bundle.json`)
+- [failed/command] SpecForge trace audit devuelve BLOCKED por los mismatch task/spec; EVD r3 aparecen VALID. (`docs/operations/sprint-001-trace-result.json`)
+- [failed/command] G3 S001 pre_close bloqueado por traza, aceptación/estado S001 y continuidad previa; evaluar de nuevo al refrescar CACCP. (`docs/operations/sprint-001-g3-preclose-result.json`)
+- [informational/command] Se reutiliza suite existente: 10/10 tests reportados y verificaciones enfocadas; no se ejecutaron Actions. (`docs/operations/sprint-001-validation.json`)
+- [passed/command] GitHub API GET confirma repositorio público, permiso admin efectivo y 0 workflows; PR #1 sigue Draft. (`docs/operations/github-publication-access-verification.json`)
 
 ## Changes and unpersisted information
 
@@ -55,11 +54,12 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Blockers and pending work
 
-- No active implementation blockers recorded.
-- Evaluar G3 pre_close y final_close con checkpoint/handoff vigentes; cerrar S000 solo si ambos READY. (owner: Implementer; phase: S000 G3)
-- Registrar y resolver el NEEDS_REVIEW de G2 para publicación sin modificar SpecForge. (owner: Product Owner / architect; phase: publish G2)
-- Revisar el MVP y decidir criterios con evidencia exacta; no marcar accepted por autorización solamente. (owner: Product Owner; phase: S001 acceptance)
-- Iniciar formalmente S002 solo después de que los gates previos lo permitan. (owner: Implementer / Product Owner; phase: S002)
+- S001-TRACE-AGGREGATION — SpecForge Core v0.1.0 marca mismatch al validar cada SPEC individualmente contra todos los refs del task, aunque el task está repartido entre varias especificaciones. (owner: SpecForge maintainers / Product Owner; recovery: Revisar relación task-spec por unión de especificaciones o definir un mapeo permitido sin falsear cobertura; no editar el Core en esta tarea.)
+- S001-PO-ACCEPTANCE — Faltan reviews de aceptación reales CA-001..CA-007 y una resolución del conflicto mandatory:false frente a required_for_closure:true. (owner: Product Owner; recovery: Inspeccionar los EVD/TEST/plan indicados y guardar REV-* canónicas con decisión y rationale por criterio, además de aclarar semántica de obligatoriedad.)
+- S002-GATE — S001 no está aceptado ni cerrado; no corresponde iniciar formalmente S002. (owner: Product Owner / implementer; recovery: Completar traza y reviews S001 y volver a evaluar G3 antes de S002.)
+- Revisar evidencias S001 y decidir CA-001..CA-007 en reviews canónicas; aclarar mandatory:false vs required_for_closure:true. (owner: Product Owner; phase: S001 acceptance)
+- Resolver mismatch de trazabilidad SpecForge sin alterar Core ni falsear referencias. (owner: Product Owner / SpecForge maintainer; phase: S001 G3)
+- Reevaluar G3 S001 y solo entonces decidir el inicio formal S002. (owner: Implementer / Product Owner; phase: Sprint transition)
 
 ## Constraints
 
@@ -70,7 +70,7 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Next action
 
-Validar G3 con CACCP vigente y cerrar S000 solo si final_close queda READY; después evaluar S001 y publicación.
+La persona Product Owner revisa los EVD-S001 r3, TEST-S001 r2, plan S001 r3 y bundle; registra decisiones exactas mediante REV-* canónicas. Luego resolver relación task-spec y reevaluar G3.
 
 ## Integrity and recovery
 
