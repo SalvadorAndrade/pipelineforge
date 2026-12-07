@@ -1,5 +1,5 @@
 {
-  "catalog_revision": 11,
+  "catalog_revision": 12,
   "criteria": [
     {
       "applicability": "applicable",
@@ -10,7 +10,7 @@
         }
       ],
       "id": "CA-001",
-      "mandatory": false,
+      "mandatory": true,
       "namespace": {
         "kind": "sprint",
         "scope": "v0.1.0"
@@ -32,7 +32,7 @@
         }
       ],
       "id": "CA-002",
-      "mandatory": false,
+      "mandatory": true,
       "namespace": {
         "kind": "sprint",
         "scope": "v0.1.0"
@@ -54,7 +54,7 @@
         }
       ],
       "id": "CA-003",
-      "mandatory": false,
+      "mandatory": true,
       "namespace": {
         "kind": "sprint",
         "scope": "v0.1.0"
@@ -76,7 +76,7 @@
         }
       ],
       "id": "CA-004",
-      "mandatory": false,
+      "mandatory": true,
       "namespace": {
         "kind": "sprint",
         "scope": "v0.1.0"
@@ -98,7 +98,7 @@
         }
       ],
       "id": "CA-005",
-      "mandatory": false,
+      "mandatory": true,
       "namespace": {
         "kind": "sprint",
         "scope": "v0.1.0"
@@ -120,7 +120,7 @@
         }
       ],
       "id": "CA-006",
-      "mandatory": false,
+      "mandatory": true,
       "namespace": {
         "kind": "sprint",
         "scope": "v0.1.0"
@@ -142,7 +142,7 @@
         }
       ],
       "id": "CA-007",
-      "mandatory": false,
+      "mandatory": true,
       "namespace": {
         "kind": "sprint",
         "scope": "v0.1.0"

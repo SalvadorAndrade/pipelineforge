@@ -18,7 +18,7 @@
     "evidence": 3,
     "requirements": 4,
     "reviews": 0,
-    "specifications": 4,
+    "specifications": 3,
     "tasks": 3,
     "tests": 3
   },
@@ -34,7 +34,7 @@
     "scope_revision": "SCOPE-r2",
     "sprint": {
       "id": "S001",
-      "revision": 3,
+      "revision": 4,
       "title": "Functional MVP"
     },
     "tasks": [
@@ -72,16 +72,8 @@
         "revision": 1,
         "specification_refs": [
           {
-            "id": "SPEC-PF-001",
-            "revision": 3
-          },
-          {
-            "id": "SPEC-PF-002",
-            "revision": 3
-          },
-          {
-            "id": "SPEC-PF-004",
-            "revision": 3
+            "id": "SPEC-PF-009",
+            "revision": 1
           }
         ],
         "test_refs": [
@@ -127,12 +119,8 @@
         "revision": 1,
         "specification_refs": [
           {
-            "id": "SPEC-PF-003",
-            "revision": 3
-          },
-          {
-            "id": "SPEC-PF-004",
-            "revision": 3
+            "id": "SPEC-PF-010",
+            "revision": 1
           }
         ],
         "test_refs": [
@@ -190,20 +178,8 @@
         "revision": 1,
         "specification_refs": [
           {
-            "id": "SPEC-PF-001",
-            "revision": 3
-          },
-          {
-            "id": "SPEC-PF-002",
-            "revision": 3
-          },
-          {
-            "id": "SPEC-PF-003",
-            "revision": 3
-          },
-          {
-            "id": "SPEC-PF-004",
-            "revision": 3
+            "id": "SPEC-PF-011",
+            "revision": 1
           }
         ],
         "test_refs": [
@@ -226,31 +202,55 @@
       "artifacts": [
         {
           "path": "docs/operations/sprint-001-validation.json",
-          "purpose": "existing local MVP validation summary",
+          "purpose": "existing local validation summary; no new test execution",
           "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
-          "source_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
           "source_sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
           "status": "READY"
         },
         {
           "path": "docs/operations/sprint-001-validation.md",
-          "purpose": "existing local MVP validation report",
+          "purpose": "existing local validation report",
           "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
-          "source_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
           "source_sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
           "status": "READY"
         },
         {
           "path": ".specforge/sprint-001.json",
-          "purpose": "canonical S001 plan revision 3",
-          "sha256": "59ae1911015768c045c0990346e97540446696c671332c5cc2cb111806bdeb3b",
-          "source_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10",
-          "source_sha256": "59ae1911015768c045c0990346e97540446696c671332c5cc2cb111806bdeb3b",
+          "purpose": "canonical S001 plan revision 4",
+          "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+          "status": "READY"
+        },
+        {
+          "path": ".specforge/acceptance-catalog.json",
+          "purpose": "canonical acceptance catalog revision 12",
+          "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+          "status": "READY"
+        },
+        {
+          "path": ".specforge/records/specifications/specifications-r5.json",
+          "purpose": "task-scoped specifications revision 5",
+          "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+          "status": "READY"
+        },
+        {
+          "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+          "purpose": "rationale for task-scoped mapping and mandatory criteria",
+          "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
           "status": "READY"
         }
       ],
       "authenticity": "not_verified",
-      "context_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919",
+      "context_commit": "a45b7fc7971e9beb573150245a1218899318251a",
       "criterion_refs": [
         {
           "id": "CA-001",
@@ -282,9 +282,9 @@
       "evidence_class": "execution_recorded",
       "id": "EVD-S001-CORE",
       "outcome": "passed",
-      "revision": 3,
+      "revision": 4,
       "satisfaction": "not_assessed",
-      "source_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10",
+      "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
       "status": "VALID",
       "superseded": false
     },
@@ -292,31 +292,55 @@
       "artifacts": [
         {
           "path": "docs/operations/sprint-001-validation.json",
-          "purpose": "existing local MVP validation summary",
+          "purpose": "existing local validation summary; no new test execution",
           "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
-          "source_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
           "source_sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
           "status": "READY"
         },
         {
           "path": "docs/operations/sprint-001-validation.md",
-          "purpose": "existing local MVP validation report",
+          "purpose": "existing local validation report",
           "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
-          "source_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
           "source_sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
           "status": "READY"
         },
         {
           "path": ".specforge/sprint-001.json",
-          "purpose": "canonical S001 plan revision 3",
-          "sha256": "59ae1911015768c045c0990346e97540446696c671332c5cc2cb111806bdeb3b",
-          "source_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10",
-          "source_sha256": "59ae1911015768c045c0990346e97540446696c671332c5cc2cb111806bdeb3b",
+          "purpose": "canonical S001 plan revision 4",
+          "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+          "status": "READY"
+        },
+        {
+          "path": ".specforge/acceptance-catalog.json",
+          "purpose": "canonical acceptance catalog revision 12",
+          "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+          "status": "READY"
+        },
+        {
+          "path": ".specforge/records/specifications/specifications-r5.json",
+          "purpose": "task-scoped specifications revision 5",
+          "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+          "status": "READY"
+        },
+        {
+          "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+          "purpose": "rationale for task-scoped mapping and mandatory criteria",
+          "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
           "status": "READY"
         }
       ],
       "authenticity": "not_verified",
-      "context_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919",
+      "context_commit": "a45b7fc7971e9beb573150245a1218899318251a",
       "criterion_refs": [
         {
           "id": "CA-005",
@@ -338,9 +362,9 @@
       "evidence_class": "execution_recorded",
       "id": "EVD-S001-OUTPUTS",
       "outcome": "passed",
-      "revision": 3,
+      "revision": 4,
       "satisfaction": "not_assessed",
-      "source_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10",
+      "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
       "status": "VALID",
       "superseded": false
     },
@@ -348,31 +372,55 @@
       "artifacts": [
         {
           "path": "docs/operations/sprint-001-validation.json",
-          "purpose": "existing local MVP validation summary",
+          "purpose": "existing local validation summary; no new test execution",
           "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
-          "source_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
           "source_sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
           "status": "READY"
         },
         {
           "path": "docs/operations/sprint-001-validation.md",
-          "purpose": "existing local MVP validation report",
+          "purpose": "existing local validation report",
           "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
-          "source_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
           "source_sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
           "status": "READY"
         },
         {
           "path": ".specforge/sprint-001.json",
-          "purpose": "canonical S001 plan revision 3",
-          "sha256": "59ae1911015768c045c0990346e97540446696c671332c5cc2cb111806bdeb3b",
-          "source_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10",
-          "source_sha256": "59ae1911015768c045c0990346e97540446696c671332c5cc2cb111806bdeb3b",
+          "purpose": "canonical S001 plan revision 4",
+          "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+          "status": "READY"
+        },
+        {
+          "path": ".specforge/acceptance-catalog.json",
+          "purpose": "canonical acceptance catalog revision 12",
+          "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+          "status": "READY"
+        },
+        {
+          "path": ".specforge/records/specifications/specifications-r5.json",
+          "purpose": "task-scoped specifications revision 5",
+          "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+          "status": "READY"
+        },
+        {
+          "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+          "purpose": "rationale for task-scoped mapping and mandatory criteria",
+          "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
           "status": "READY"
         }
       ],
       "authenticity": "not_verified",
-      "context_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919",
+      "context_commit": "a45b7fc7971e9beb573150245a1218899318251a",
       "criterion_refs": [
         {
           "id": "CA-001",
@@ -414,105 +462,14 @@
       "evidence_class": "execution_recorded",
       "id": "EVD-S001-VALIDATION",
       "outcome": "passed",
-      "revision": 3,
+      "revision": 4,
       "satisfaction": "not_assessed",
-      "source_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10",
+      "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
       "status": "VALID",
       "superseded": false
     }
   ],
-  "issues": [
-    {
-      "code": "TASK_SPEC_REQUIREMENT_MISMATCH",
-      "message": "task TASK-S001-CORE requirements are not covered by its exact specification revisions",
-      "severity": "blocking"
-    },
-    {
-      "code": "TASK_SPEC_CRITERION_MISMATCH",
-      "message": "task TASK-S001-CORE criteria are not covered by its exact specification",
-      "severity": "blocking"
-    },
-    {
-      "code": "TASK_SPEC_REQUIREMENT_MISMATCH",
-      "message": "task TASK-S001-CORE requirements are not covered by its exact specification revisions",
-      "severity": "blocking"
-    },
-    {
-      "code": "TASK_SPEC_CRITERION_MISMATCH",
-      "message": "task TASK-S001-CORE criteria are not covered by its exact specification",
-      "severity": "blocking"
-    },
-    {
-      "code": "TASK_SPEC_REQUIREMENT_MISMATCH",
-      "message": "task TASK-S001-CORE requirements are not covered by its exact specification revisions",
-      "severity": "blocking"
-    },
-    {
-      "code": "TASK_SPEC_CRITERION_MISMATCH",
-      "message": "task TASK-S001-CORE criteria are not covered by its exact specification",
-      "severity": "blocking"
-    },
-    {
-      "code": "TASK_SPEC_REQUIREMENT_MISMATCH",
-      "message": "task TASK-S001-OUTPUTS requirements are not covered by its exact specification revisions",
-      "severity": "blocking"
-    },
-    {
-      "code": "TASK_SPEC_CRITERION_MISMATCH",
-      "message": "task TASK-S001-OUTPUTS criteria are not covered by its exact specification",
-      "severity": "blocking"
-    },
-    {
-      "code": "TASK_SPEC_REQUIREMENT_MISMATCH",
-      "message": "task TASK-S001-OUTPUTS requirements are not covered by its exact specification revisions",
-      "severity": "blocking"
-    },
-    {
-      "code": "TASK_SPEC_CRITERION_MISMATCH",
-      "message": "task TASK-S001-OUTPUTS criteria are not covered by its exact specification",
-      "severity": "blocking"
-    },
-    {
-      "code": "TASK_SPEC_REQUIREMENT_MISMATCH",
-      "message": "task TASK-S001-VALIDATION requirements are not covered by its exact specification revisions",
-      "severity": "blocking"
-    },
-    {
-      "code": "TASK_SPEC_CRITERION_MISMATCH",
-      "message": "task TASK-S001-VALIDATION criteria are not covered by its exact specification",
-      "severity": "blocking"
-    },
-    {
-      "code": "TASK_SPEC_REQUIREMENT_MISMATCH",
-      "message": "task TASK-S001-VALIDATION requirements are not covered by its exact specification revisions",
-      "severity": "blocking"
-    },
-    {
-      "code": "TASK_SPEC_CRITERION_MISMATCH",
-      "message": "task TASK-S001-VALIDATION criteria are not covered by its exact specification",
-      "severity": "blocking"
-    },
-    {
-      "code": "TASK_SPEC_REQUIREMENT_MISMATCH",
-      "message": "task TASK-S001-VALIDATION requirements are not covered by its exact specification revisions",
-      "severity": "blocking"
-    },
-    {
-      "code": "TASK_SPEC_CRITERION_MISMATCH",
-      "message": "task TASK-S001-VALIDATION criteria are not covered by its exact specification",
-      "severity": "blocking"
-    },
-    {
-      "code": "TASK_SPEC_REQUIREMENT_MISMATCH",
-      "message": "task TASK-S001-VALIDATION requirements are not covered by its exact specification revisions",
-      "severity": "blocking"
-    },
-    {
-      "code": "TASK_SPEC_CRITERION_MISMATCH",
-      "message": "task TASK-S001-VALIDATION criteria are not covered by its exact specification",
-      "severity": "blocking"
-    }
-  ],
+  "issues": [],
   "project": {
     "id": "pipelineforge",
     "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
@@ -536,7 +493,7 @@
       "scope_revision": "SCOPE-r2",
       "sprint": {
         "id": "S001",
-        "revision": 3,
+        "revision": 4,
         "title": "Functional MVP"
       },
       "tasks": [
@@ -574,16 +531,8 @@
           "revision": 1,
           "specification_refs": [
             {
-              "id": "SPEC-PF-001",
-              "revision": 3
-            },
-            {
-              "id": "SPEC-PF-002",
-              "revision": 3
-            },
-            {
-              "id": "SPEC-PF-004",
-              "revision": 3
+              "id": "SPEC-PF-009",
+              "revision": 1
             }
           ],
           "test_refs": [
@@ -629,12 +578,8 @@
           "revision": 1,
           "specification_refs": [
             {
-              "id": "SPEC-PF-003",
-              "revision": 3
-            },
-            {
-              "id": "SPEC-PF-004",
-              "revision": 3
+              "id": "SPEC-PF-010",
+              "revision": 1
             }
           ],
           "test_refs": [
@@ -692,20 +637,8 @@
           "revision": 1,
           "specification_refs": [
             {
-              "id": "SPEC-PF-001",
-              "revision": 3
-            },
-            {
-              "id": "SPEC-PF-002",
-              "revision": 3
-            },
-            {
-              "id": "SPEC-PF-003",
-              "revision": 3
-            },
-            {
-              "id": "SPEC-PF-004",
-              "revision": 3
+              "id": "SPEC-PF-011",
+              "revision": 1
             }
           ],
           "test_refs": [
@@ -764,14 +697,14 @@
     "scope_revision": "SCOPE-r2",
     "sprint": {
       "id": "S001",
-      "revision": 3,
+      "revision": 4,
       "title": "Functional MVP"
     },
     "status": "VALID",
     "task_count": 3,
     "weight_total": "100"
   },
-  "status": "BLOCKED",
+  "status": "READY",
   "structural_coverage": {
     "satisfaction": "not_assessed_by_structural_trace",
     "specification_criterion_ids": [
@@ -803,9 +736,9 @@
     "recovered_entities": [],
     "stale_event_ids": [],
     "states": {
-      "evidence:EVD-S001-CORE@r3": "submitted",
-      "evidence:EVD-S001-OUTPUTS@r3": "submitted",
-      "evidence:EVD-S001-VALIDATION@r3": "submitted",
+      "evidence:EVD-S001-CORE@r4": "submitted",
+      "evidence:EVD-S001-OUTPUTS@r4": "submitted",
+      "evidence:EVD-S001-VALIDATION@r4": "submitted",
       "sprint:S001": "proposed",
       "task:TASK-S001-CORE": "proposed",
       "task:TASK-S001-OUTPUTS": "proposed",

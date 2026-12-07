@@ -1,0 +1,135 @@
+{
+  "actor": {
+    "identity": "Codex",
+    "role": "implementer"
+  },
+  "artifacts": [
+    {
+      "path": "docs/operations/sprint-001-validation.json",
+      "purpose": "existing local validation summary; no new test execution",
+      "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+      "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+    },
+    {
+      "path": "docs/operations/sprint-001-validation.md",
+      "purpose": "existing local validation report",
+      "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+      "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+    },
+    {
+      "path": ".specforge/sprint-001.json",
+      "purpose": "canonical S001 plan revision 4",
+      "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+      "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+    },
+    {
+      "path": ".specforge/acceptance-catalog.json",
+      "purpose": "canonical acceptance catalog revision 12",
+      "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+      "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+    },
+    {
+      "path": ".specforge/records/specifications/specifications-r5.json",
+      "purpose": "task-scoped specifications revision 5",
+      "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+      "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+    },
+    {
+      "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+      "purpose": "rationale for task-scoped mapping and mandatory criteria",
+      "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+      "source_commit": "a45b7fc7971e9beb573150245a1218899318251a"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "CA-001",
+      "namespace": "sprint:S001",
+      "revision": 1
+    },
+    {
+      "id": "CA-002",
+      "namespace": "sprint:S001",
+      "revision": 1
+    },
+    {
+      "id": "CA-003",
+      "namespace": "sprint:S001",
+      "revision": 1
+    },
+    {
+      "id": "CA-004",
+      "namespace": "sprint:S001",
+      "revision": 1
+    },
+    {
+      "id": "CA-005",
+      "namespace": "sprint:S001",
+      "revision": 1
+    },
+    {
+      "id": "CA-006",
+      "namespace": "sprint:S001",
+      "revision": 1
+    },
+    {
+      "id": "CA-007",
+      "namespace": "sprint:S001",
+      "revision": 1
+    }
+  ],
+  "evidence_class": "execution_recorded",
+  "id": "EVD-S001-VALIDATION",
+  "limitations": [
+    "Uses the existing local validation report; no additional tests were run for this evidence record.",
+    "Raw stdout/log bundles are not retained in the validation artifact.",
+    "GitHub Actions and authenticated GitHub metrics were not run or queried.",
+    "Codex/Claude Code host-specific skill discovery was not empirically verified."
+  ],
+  "outcome": "passed",
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "recorded_at": "2026-12-07T02:39:32Z",
+  "requirement_refs": [
+    {
+      "id": "REQ-PF-001",
+      "revision": 3
+    },
+    {
+      "id": "REQ-PF-002",
+      "revision": 3
+    },
+    {
+      "id": "REQ-PF-003",
+      "revision": 3
+    },
+    {
+      "id": "REQ-PF-004",
+      "revision": 3
+    }
+  ],
+  "revision": 4,
+  "schema_version": "1.0.0",
+  "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+  "specification_refs": [
+    {
+      "id": "SPEC-PF-011",
+      "revision": 1
+    }
+  ],
+  "task_ref": {
+    "id": "TASK-S001-VALIDATION",
+    "revision": 1
+  },
+  "test_refs": [
+    {
+      "id": "TEST-S001-E2E",
+      "revision": 2
+    }
+  ],
+  "tool": "PipelineForge local validation",
+  "tool_version": "0.1.0",
+  "validation_method": "documentary"
+}

@@ -1,0 +1,1598 @@
+{
+  "schema_version": "1.0.0",
+  "project": "pipelineforge",
+  "sprint": "S001",
+  "evaluated_at": "2026-12-07T02:43:29Z",
+  "source": "SpecForge Core v0.1.0; local deterministic validation",
+  "specifications": {
+    "acceptance_resolution": {
+      "catalog_project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "catalog_schema": "acceptance-catalog.schema.json@1.0.0",
+      "criteria": [
+        {
+          "applicability": "applicable",
+          "evidence": [
+            {
+              "path": "docs/planning/sprint-000.md",
+              "purpose": "acceptance evidence for CA-001",
+              "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "source_commit": null,
+              "status": "READY"
+            }
+          ],
+          "id": "CA-001",
+          "rationale": null,
+          "reason": "criterion identity and evidence references resolve; applicability and criterion satisfaction are not independently assessed by this evaluator",
+          "statement": "Static local discovery and audit do not execute repository code and expose evidence and limitations.",
+          "status": "PASS"
+        },
+        {
+          "applicability": "applicable",
+          "evidence": [
+            {
+              "path": "docs/planning/sprint-000.md",
+              "purpose": "acceptance evidence for CA-002",
+              "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "source_commit": null,
+              "status": "READY"
+            }
+          ],
+          "id": "CA-002",
+          "rationale": null,
+          "reason": "criterion identity and evidence references resolve; applicability and criterion satisfaction are not independently assessed by this evaluator",
+          "statement": "Every finding has a stable identifier, evidence, location, severity, confidence, impact, recommendation and relevant trade-offs.",
+          "status": "PASS"
+        },
+        {
+          "applicability": "applicable",
+          "evidence": [
+            {
+              "path": "docs/planning/sprint-000.md",
+              "purpose": "acceptance evidence for CA-003",
+              "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "source_commit": null,
+              "status": "READY"
+            }
+          ],
+          "id": "CA-003",
+          "rationale": null,
+          "reason": "criterion identity and evidence references resolve; applicability and criterion satisfaction are not independently assessed by this evaluator",
+          "statement": "Costs distinguish observed, estimated, simulated and incremental values and preserve source and date for rates.",
+          "status": "PASS"
+        },
+        {
+          "applicability": "applicable",
+          "evidence": [
+            {
+              "path": "docs/planning/sprint-000.md",
+              "purpose": "acceptance evidence for CA-004",
+              "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "source_commit": null,
+              "status": "READY"
+            }
+          ],
+          "id": "CA-004",
+          "rationale": null,
+          "reason": "criterion identity and evidence references resolve; applicability and criterion satisfaction are not independently assessed by this evaluator",
+          "statement": "Scenario comparisons retain quality, security and developer wait-time factors.",
+          "status": "PASS"
+        },
+        {
+          "applicability": "applicable",
+          "evidence": [
+            {
+              "path": "docs/planning/sprint-000.md",
+              "purpose": "acceptance evidence for CA-005",
+              "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "source_commit": null,
+              "status": "READY"
+            }
+          ],
+          "id": "CA-005",
+          "rationale": null,
+          "reason": "criterion identity and evidence references resolve; applicability and criterion satisfaction are not independently assessed by this evaluator",
+          "statement": "The HTML dashboard is self-contained and works offline.",
+          "status": "PASS"
+        },
+        {
+          "applicability": "applicable",
+          "evidence": [
+            {
+              "path": "docs/planning/sprint-000.md",
+              "purpose": "acceptance evidence for CA-006",
+              "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "source_commit": null,
+              "status": "READY"
+            }
+          ],
+          "id": "CA-006",
+          "rationale": null,
+          "reason": "criterion identity and evidence references resolve; applicability and criterion satisfaction are not independently assessed by this evaluator",
+          "statement": "Dashboard output is sanitized and the simulator recalculates locally.",
+          "status": "PASS"
+        },
+        {
+          "applicability": "applicable",
+          "evidence": [
+            {
+              "path": "docs/planning/sprint-000.md",
+              "purpose": "acceptance evidence for CA-007",
+              "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "source_commit": null,
+              "status": "READY"
+            }
+          ],
+          "id": "CA-007",
+          "rationale": null,
+          "reason": "criterion identity and evidence references resolve; applicability and criterion satisfaction are not independently assessed by this evaluator",
+          "statement": "Repository writes require explicit scoped authorization; infrastructure and deployment are excluded.",
+          "status": "PASS"
+        },
+        {
+          "applicability": "applicable",
+          "evidence": [
+            {
+              "path": "docs/planning/sprint-000.md",
+              "purpose": "acceptance evidence for CA-S000-01",
+              "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/architecture/overview.md",
+              "purpose": "acceptance evidence for CA-S000-01",
+              "sha256": "1e83b520b6f70c359e3808b16c2ae4357fc04123bc78322f8c0950fbf2adc77d",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/operations/authorization-architecture-reconciliation.md",
+              "purpose": "acceptance evidence for CA-S000-01",
+              "sha256": "246a23159c06104b34b8849a8b4a001e7d85857f38bf8d5579f53c28a76748a4",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/operations/authorization-architecture-reconciliation.json",
+              "purpose": "acceptance evidence for CA-S000-01",
+              "sha256": "4fa0f04f91a0d4ab25a2a38d4b182d791ae8526aa706f4acc9a104bc60a0f765",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/operations/sprint-000-acceptance.md",
+              "purpose": "acceptance evidence for CA-S000-01",
+              "sha256": "b3ade8bff48fba190a509d7acf2939323bcd9e46ec84697e5853dd02fb6178ed",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/operations/sprint-000-readiness.json",
+              "purpose": "acceptance evidence for CA-S000-01",
+              "sha256": "b42ab25882a9e7eaeb752f2b7a892b8c18c638a9cee5822cc49a0dd963d47aec",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": ".specforge/discovery.json",
+              "purpose": "acceptance evidence for CA-S000-01",
+              "sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": ".specforge/manifest.json",
+              "purpose": "acceptance evidence for CA-S000-01",
+              "sha256": "3841eac06d70466145cfd40df88fbba73548782c8e4aec7503c23b80df32396b",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": ".specforge/sprint-000.json",
+              "purpose": "acceptance evidence for CA-S000-01",
+              "sha256": "7ba1639cb118decefc2af0987b7d5c310338b4cec4c3d7386dc553ed3c4c35b7",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": ".specforge/sprint-001.json",
+              "purpose": "acceptance evidence for CA-S000-01",
+              "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "LICENSE",
+              "purpose": "acceptance evidence for CA-S000-01",
+              "sha256": "a5dd8821ce68f44827bddd94de52f07e26777306b3f83fe72ddba1c99d4be2a2",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/operations/sprint-000-g3-reconciliation.md",
+              "purpose": "acceptance evidence for CA-S000-01",
+              "sha256": "09e465a3f0fc4acd5ceccf9a80a8076121a9057703468c74252adf954ff2b416",
+              "source_commit": null,
+              "status": "READY"
+            }
+          ],
+          "id": "CA-S000-01",
+          "rationale": null,
+          "reason": "criterion identity and evidence references resolve; applicability and criterion satisfaction are not independently assessed by this evaluator",
+          "statement": "Sprint 000 records the verified repository state, project discovery, risks and unresolved constraints.",
+          "status": "PASS"
+        },
+        {
+          "applicability": "applicable",
+          "evidence": [
+            {
+              "path": "docs/planning/sprint-000.md",
+              "purpose": "acceptance evidence for CA-S000-02",
+              "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/architecture/overview.md",
+              "purpose": "acceptance evidence for CA-S000-02",
+              "sha256": "1e83b520b6f70c359e3808b16c2ae4357fc04123bc78322f8c0950fbf2adc77d",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/operations/authorization-architecture-reconciliation.md",
+              "purpose": "acceptance evidence for CA-S000-02",
+              "sha256": "246a23159c06104b34b8849a8b4a001e7d85857f38bf8d5579f53c28a76748a4",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/operations/authorization-architecture-reconciliation.json",
+              "purpose": "acceptance evidence for CA-S000-02",
+              "sha256": "4fa0f04f91a0d4ab25a2a38d4b182d791ae8526aa706f4acc9a104bc60a0f765",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/operations/sprint-000-acceptance.md",
+              "purpose": "acceptance evidence for CA-S000-02",
+              "sha256": "b3ade8bff48fba190a509d7acf2939323bcd9e46ec84697e5853dd02fb6178ed",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/operations/sprint-000-readiness.json",
+              "purpose": "acceptance evidence for CA-S000-02",
+              "sha256": "b42ab25882a9e7eaeb752f2b7a892b8c18c638a9cee5822cc49a0dd963d47aec",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": ".specforge/discovery.json",
+              "purpose": "acceptance evidence for CA-S000-02",
+              "sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": ".specforge/manifest.json",
+              "purpose": "acceptance evidence for CA-S000-02",
+              "sha256": "3841eac06d70466145cfd40df88fbba73548782c8e4aec7503c23b80df32396b",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": ".specforge/sprint-000.json",
+              "purpose": "acceptance evidence for CA-S000-02",
+              "sha256": "7ba1639cb118decefc2af0987b7d5c310338b4cec4c3d7386dc553ed3c4c35b7",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": ".specforge/sprint-001.json",
+              "purpose": "acceptance evidence for CA-S000-02",
+              "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "LICENSE",
+              "purpose": "acceptance evidence for CA-S000-02",
+              "sha256": "a5dd8821ce68f44827bddd94de52f07e26777306b3f83fe72ddba1c99d4be2a2",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/operations/sprint-000-g3-reconciliation.md",
+              "purpose": "acceptance evidence for CA-S000-02",
+              "sha256": "09e465a3f0fc4acd5ceccf9a80a8076121a9057703468c74252adf954ff2b416",
+              "source_commit": null,
+              "status": "READY"
+            }
+          ],
+          "id": "CA-S000-02",
+          "rationale": null,
+          "reason": "criterion identity and evidence references resolve; applicability and criterion satisfaction are not independently assessed by this evaluator",
+          "statement": "Sprint 000 records the SpecForge tag and verifiable evidence without changing SpecForge.",
+          "status": "PASS"
+        },
+        {
+          "applicability": "applicable",
+          "evidence": [
+            {
+              "path": "docs/planning/sprint-000.md",
+              "purpose": "acceptance evidence for CA-S000-03",
+              "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/architecture/overview.md",
+              "purpose": "acceptance evidence for CA-S000-03",
+              "sha256": "1e83b520b6f70c359e3808b16c2ae4357fc04123bc78322f8c0950fbf2adc77d",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/operations/authorization-architecture-reconciliation.md",
+              "purpose": "acceptance evidence for CA-S000-03",
+              "sha256": "246a23159c06104b34b8849a8b4a001e7d85857f38bf8d5579f53c28a76748a4",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/operations/authorization-architecture-reconciliation.json",
+              "purpose": "acceptance evidence for CA-S000-03",
+              "sha256": "4fa0f04f91a0d4ab25a2a38d4b182d791ae8526aa706f4acc9a104bc60a0f765",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/operations/sprint-000-acceptance.md",
+              "purpose": "acceptance evidence for CA-S000-03",
+              "sha256": "b3ade8bff48fba190a509d7acf2939323bcd9e46ec84697e5853dd02fb6178ed",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/operations/sprint-000-readiness.json",
+              "purpose": "acceptance evidence for CA-S000-03",
+              "sha256": "b42ab25882a9e7eaeb752f2b7a892b8c18c638a9cee5822cc49a0dd963d47aec",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": ".specforge/discovery.json",
+              "purpose": "acceptance evidence for CA-S000-03",
+              "sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": ".specforge/manifest.json",
+              "purpose": "acceptance evidence for CA-S000-03",
+              "sha256": "3841eac06d70466145cfd40df88fbba73548782c8e4aec7503c23b80df32396b",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": ".specforge/sprint-000.json",
+              "purpose": "acceptance evidence for CA-S000-03",
+              "sha256": "7ba1639cb118decefc2af0987b7d5c310338b4cec4c3d7386dc553ed3c4c35b7",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": ".specforge/sprint-001.json",
+              "purpose": "acceptance evidence for CA-S000-03",
+              "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "LICENSE",
+              "purpose": "acceptance evidence for CA-S000-03",
+              "sha256": "a5dd8821ce68f44827bddd94de52f07e26777306b3f83fe72ddba1c99d4be2a2",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/operations/sprint-000-g3-reconciliation.md",
+              "purpose": "acceptance evidence for CA-S000-03",
+              "sha256": "09e465a3f0fc4acd5ceccf9a80a8076121a9057703468c74252adf954ff2b416",
+              "source_commit": null,
+              "status": "READY"
+            }
+          ],
+          "id": "CA-S000-03",
+          "rationale": null,
+          "reason": "criterion identity and evidence references resolve; applicability and criterion satisfaction are not independently assessed by this evaluator",
+          "statement": "Architecture, decisions, acceptance criteria, roadmap and next-sprint boundary are explicit.",
+          "status": "PASS"
+        },
+        {
+          "applicability": "applicable",
+          "evidence": [
+            {
+              "path": "docs/planning/sprint-000.md",
+              "purpose": "acceptance evidence for CA-S000-04",
+              "sha256": "d574e788e365c318143a2fed0fc9f0f8593d19a6b9f3d7454e26afde3217b233",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/architecture/overview.md",
+              "purpose": "acceptance evidence for CA-S000-04",
+              "sha256": "1e83b520b6f70c359e3808b16c2ae4357fc04123bc78322f8c0950fbf2adc77d",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/operations/authorization-architecture-reconciliation.md",
+              "purpose": "acceptance evidence for CA-S000-04",
+              "sha256": "246a23159c06104b34b8849a8b4a001e7d85857f38bf8d5579f53c28a76748a4",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/operations/authorization-architecture-reconciliation.json",
+              "purpose": "acceptance evidence for CA-S000-04",
+              "sha256": "4fa0f04f91a0d4ab25a2a38d4b182d791ae8526aa706f4acc9a104bc60a0f765",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/operations/sprint-000-acceptance.md",
+              "purpose": "acceptance evidence for CA-S000-04",
+              "sha256": "b3ade8bff48fba190a509d7acf2939323bcd9e46ec84697e5853dd02fb6178ed",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/operations/sprint-000-readiness.json",
+              "purpose": "acceptance evidence for CA-S000-04",
+              "sha256": "b42ab25882a9e7eaeb752f2b7a892b8c18c638a9cee5822cc49a0dd963d47aec",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": ".specforge/discovery.json",
+              "purpose": "acceptance evidence for CA-S000-04",
+              "sha256": "53270ac12074cb93a350846977c1b716f002fa234ce9b0b68c629710d24b842d",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": ".specforge/manifest.json",
+              "purpose": "acceptance evidence for CA-S000-04",
+              "sha256": "3841eac06d70466145cfd40df88fbba73548782c8e4aec7503c23b80df32396b",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": ".specforge/sprint-000.json",
+              "purpose": "acceptance evidence for CA-S000-04",
+              "sha256": "7ba1639cb118decefc2af0987b7d5c310338b4cec4c3d7386dc553ed3c4c35b7",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": ".specforge/sprint-001.json",
+              "purpose": "acceptance evidence for CA-S000-04",
+              "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "LICENSE",
+              "purpose": "acceptance evidence for CA-S000-04",
+              "sha256": "a5dd8821ce68f44827bddd94de52f07e26777306b3f83fe72ddba1c99d4be2a2",
+              "source_commit": null,
+              "status": "READY"
+            },
+            {
+              "path": "docs/operations/sprint-000-g3-reconciliation.md",
+              "purpose": "acceptance evidence for CA-S000-04",
+              "sha256": "09e465a3f0fc4acd5ceccf9a80a8076121a9057703468c74252adf954ff2b416",
+              "source_commit": null,
+              "status": "READY"
+            }
+          ],
+          "id": "CA-S000-04",
+          "rationale": null,
+          "reason": "criterion identity and evidence references resolve; applicability and criterion satisfaction are not independently assessed by this evaluator",
+          "statement": "Sprint plan is traceable and validated by the pinned SpecForge CLI.",
+          "status": "PASS"
+        }
+      ],
+      "criteria_satisfaction": "not_assessed",
+      "status": "READY"
+    },
+    "authenticity": "not_verified",
+    "authorization_granted": false,
+    "covered_requirement_ids": [
+      "REQ-PF-001",
+      "REQ-PF-002",
+      "REQ-PF-003",
+      "REQ-PF-004",
+      "REQ-PF-005",
+      "REQ-PF-006",
+      "REQ-PF-007",
+      "REQ-PF-008"
+    ],
+    "criteria_satisfaction": "not_assessed",
+    "implementation_ready": true,
+    "issues": [],
+    "project": {
+      "id": "pipelineforge",
+      "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+    },
+    "requirement_count": 8,
+    "specification_count": 11,
+    "status": "READY",
+    "uncovered_requirement_ids": []
+  },
+  "sprint_plan": {
+    "approval": {
+      "action": "sprint.approve",
+      "approval_id": "po-authorization-pipelineforge-reconciliation-2026-12-04",
+      "authenticity": "not_verified",
+      "declared_role": "product_owner",
+      "destination_verified": true,
+      "effective_permission": "not_verified",
+      "permission_granted": false,
+      "reason": null,
+      "reference": "docs/operations/authorization-architecture-reconciliation.json",
+      "status": "DECLARATION_VALID"
+    },
+    "authorization_granted": false,
+    "dependencies": {
+      "TASK-S001-CORE": [],
+      "TASK-S001-OUTPUTS": [
+        "TASK-S001-CORE"
+      ],
+      "TASK-S001-VALIDATION": [
+        "TASK-S001-OUTPUTS"
+      ]
+    },
+    "effective_permissions": "not_checked",
+    "errors": [],
+    "issues": [],
+    "project": {
+      "id": "pipelineforge",
+      "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+    },
+    "scope_revision": "SCOPE-r2",
+    "sprint": {
+      "id": "S001",
+      "revision": 4,
+      "title": "Functional MVP"
+    },
+    "status": "VALID",
+    "task_count": 3,
+    "weight_total": "100"
+  },
+  "evidence": {
+    "CORE": {
+      "artifacts": [
+        {
+          "path": "docs/operations/sprint-001-validation.json",
+          "purpose": "existing local validation summary; no new test execution",
+          "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+          "status": "READY"
+        },
+        {
+          "path": "docs/operations/sprint-001-validation.md",
+          "purpose": "existing local validation report",
+          "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+          "status": "READY"
+        },
+        {
+          "path": ".specforge/sprint-001.json",
+          "purpose": "canonical S001 plan revision 4",
+          "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+          "status": "READY"
+        },
+        {
+          "path": ".specforge/acceptance-catalog.json",
+          "purpose": "canonical acceptance catalog revision 12",
+          "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+          "status": "READY"
+        },
+        {
+          "path": ".specforge/records/specifications/specifications-r5.json",
+          "purpose": "task-scoped specifications revision 5",
+          "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+          "status": "READY"
+        },
+        {
+          "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+          "purpose": "rationale for task-scoped mapping and mandatory criteria",
+          "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+          "status": "READY"
+        }
+      ],
+      "authenticity": "not_verified",
+      "context_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+      "criterion_refs": [
+        {
+          "id": "CA-001",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-002",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-003",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-004",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-007",
+          "namespace": "sprint:S001",
+          "revision": 1
+        }
+      ],
+      "errors": [],
+      "evidence_class": "execution_recorded",
+      "id": "EVD-S001-CORE",
+      "outcome": "passed",
+      "revision": 4,
+      "satisfaction": "not_assessed",
+      "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+      "status": "VALID"
+    },
+    "OUTPUTS": {
+      "artifacts": [
+        {
+          "path": "docs/operations/sprint-001-validation.json",
+          "purpose": "existing local validation summary; no new test execution",
+          "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+          "status": "READY"
+        },
+        {
+          "path": "docs/operations/sprint-001-validation.md",
+          "purpose": "existing local validation report",
+          "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+          "status": "READY"
+        },
+        {
+          "path": ".specforge/sprint-001.json",
+          "purpose": "canonical S001 plan revision 4",
+          "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+          "status": "READY"
+        },
+        {
+          "path": ".specforge/acceptance-catalog.json",
+          "purpose": "canonical acceptance catalog revision 12",
+          "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+          "status": "READY"
+        },
+        {
+          "path": ".specforge/records/specifications/specifications-r5.json",
+          "purpose": "task-scoped specifications revision 5",
+          "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+          "status": "READY"
+        },
+        {
+          "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+          "purpose": "rationale for task-scoped mapping and mandatory criteria",
+          "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+          "status": "READY"
+        }
+      ],
+      "authenticity": "not_verified",
+      "context_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+      "criterion_refs": [
+        {
+          "id": "CA-005",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-006",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-007",
+          "namespace": "sprint:S001",
+          "revision": 1
+        }
+      ],
+      "errors": [],
+      "evidence_class": "execution_recorded",
+      "id": "EVD-S001-OUTPUTS",
+      "outcome": "passed",
+      "revision": 4,
+      "satisfaction": "not_assessed",
+      "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+      "status": "VALID"
+    },
+    "VALIDATION": {
+      "artifacts": [
+        {
+          "path": "docs/operations/sprint-001-validation.json",
+          "purpose": "existing local validation summary; no new test execution",
+          "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+          "status": "READY"
+        },
+        {
+          "path": "docs/operations/sprint-001-validation.md",
+          "purpose": "existing local validation report",
+          "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+          "status": "READY"
+        },
+        {
+          "path": ".specforge/sprint-001.json",
+          "purpose": "canonical S001 plan revision 4",
+          "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+          "status": "READY"
+        },
+        {
+          "path": ".specforge/acceptance-catalog.json",
+          "purpose": "canonical acceptance catalog revision 12",
+          "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+          "status": "READY"
+        },
+        {
+          "path": ".specforge/records/specifications/specifications-r5.json",
+          "purpose": "task-scoped specifications revision 5",
+          "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+          "status": "READY"
+        },
+        {
+          "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+          "purpose": "rationale for task-scoped mapping and mandatory criteria",
+          "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+          "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+          "source_sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+          "status": "READY"
+        }
+      ],
+      "authenticity": "not_verified",
+      "context_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+      "criterion_refs": [
+        {
+          "id": "CA-001",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-002",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-003",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-004",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-005",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-006",
+          "namespace": "sprint:S001",
+          "revision": 1
+        },
+        {
+          "id": "CA-007",
+          "namespace": "sprint:S001",
+          "revision": 1
+        }
+      ],
+      "errors": [],
+      "evidence_class": "execution_recorded",
+      "id": "EVD-S001-VALIDATION",
+      "outcome": "passed",
+      "revision": 4,
+      "satisfaction": "not_assessed",
+      "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+      "status": "VALID"
+    }
+  },
+  "trace": {
+    "accepted_criterion_ids_from_reviews": [],
+    "accepted_evidence_matrix": [],
+    "authenticity": "not_verified",
+    "authorization_granted": false,
+    "chain": [
+      "REQ",
+      "SPEC",
+      "AC",
+      "TASK",
+      "TEST",
+      "EVD",
+      "REVIEW"
+    ],
+    "conflicting_review_scopes": [],
+    "counts": {
+      "criteria": 7,
+      "evidence": 3,
+      "requirements": 4,
+      "reviews": 0,
+      "specifications": 3,
+      "tasks": 3,
+      "tests": 3
+    },
+    "effective_plan": {
+      "approval_reference": "docs/operations/authorization-architecture-reconciliation.json",
+      "global_scope_reference": null,
+      "integration_policy": "none",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "schema_version": "1.0.0",
+      "scope_revision": "SCOPE-r2",
+      "sprint": {
+        "id": "S001",
+        "revision": 4,
+        "title": "Functional MVP"
+      },
+      "tasks": [
+        {
+          "acceptance_refs": [
+            "CA-001",
+            "CA-002",
+            "CA-003",
+            "CA-004",
+            "CA-007"
+          ],
+          "assigned_actor": "Codex",
+          "assigned_role": "implementer",
+          "dependencies": [],
+          "effort_weight": 45,
+          "id": "TASK-S001-CORE",
+          "required_for_closure": true,
+          "requirement_refs": [
+            {
+              "id": "REQ-PF-001",
+              "revision": 3
+            },
+            {
+              "id": "REQ-PF-002",
+              "revision": 3
+            },
+            {
+              "id": "REQ-PF-004",
+              "revision": 3
+            }
+          ],
+          "reviewer_actors": [
+            "Product Owner"
+          ],
+          "revision": 1,
+          "specification_refs": [
+            {
+              "id": "SPEC-PF-009",
+              "revision": 1
+            }
+          ],
+          "test_refs": [
+            {
+              "id": "TEST-S001-CORE",
+              "revision": 2
+            }
+          ],
+          "title": "Implement local discovery, Actions audit, rules, cost and strategy core",
+          "validation_methods": [
+            "static",
+            "functional",
+            "security"
+          ]
+        },
+        {
+          "acceptance_refs": [
+            "CA-005",
+            "CA-006",
+            "CA-007"
+          ],
+          "assigned_actor": "Codex",
+          "assigned_role": "implementer",
+          "dependencies": [
+            "TASK-S001-CORE"
+          ],
+          "effort_weight": 35,
+          "id": "TASK-S001-OUTPUTS",
+          "required_for_closure": true,
+          "requirement_refs": [
+            {
+              "id": "REQ-PF-003",
+              "revision": 3
+            },
+            {
+              "id": "REQ-PF-004",
+              "revision": 3
+            }
+          ],
+          "reviewer_actors": [
+            "Product Owner"
+          ],
+          "revision": 1,
+          "specification_refs": [
+            {
+              "id": "SPEC-PF-010",
+              "revision": 1
+            }
+          ],
+          "test_refs": [
+            {
+              "id": "TEST-S001-OUTPUTS",
+              "revision": 2
+            }
+          ],
+          "title": "Deliver CLI, JSON, offline dashboard, proposals and shared Agent Skill",
+          "validation_methods": [
+            "static",
+            "functional",
+            "security"
+          ]
+        },
+        {
+          "acceptance_refs": [
+            "CA-001",
+            "CA-002",
+            "CA-003",
+            "CA-004",
+            "CA-005",
+            "CA-006",
+            "CA-007"
+          ],
+          "assigned_actor": "Codex",
+          "assigned_role": "implementer",
+          "dependencies": [
+            "TASK-S001-OUTPUTS"
+          ],
+          "effort_weight": 20,
+          "id": "TASK-S001-VALIDATION",
+          "required_for_closure": true,
+          "requirement_refs": [
+            {
+              "id": "REQ-PF-001",
+              "revision": 3
+            },
+            {
+              "id": "REQ-PF-002",
+              "revision": 3
+            },
+            {
+              "id": "REQ-PF-003",
+              "revision": 3
+            },
+            {
+              "id": "REQ-PF-004",
+              "revision": 3
+            }
+          ],
+          "reviewer_actors": [
+            "Product Owner"
+          ],
+          "revision": 1,
+          "specification_refs": [
+            {
+              "id": "SPEC-PF-011",
+              "revision": 1
+            }
+          ],
+          "test_refs": [
+            {
+              "id": "TEST-S001-E2E",
+              "revision": 2
+            }
+          ],
+          "title": "Run focused local end-to-end and security validation; document limits",
+          "validation_methods": [
+            "functional",
+            "security",
+            "documentary"
+          ]
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "artifacts": [
+          {
+            "path": "docs/operations/sprint-001-validation.json",
+            "purpose": "existing local validation summary; no new test execution",
+            "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+            "source_sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "status": "READY"
+          },
+          {
+            "path": "docs/operations/sprint-001-validation.md",
+            "purpose": "existing local validation report",
+            "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+            "source_sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+            "status": "READY"
+          },
+          {
+            "path": ".specforge/sprint-001.json",
+            "purpose": "canonical S001 plan revision 4",
+            "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+            "source_sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+            "status": "READY"
+          },
+          {
+            "path": ".specforge/acceptance-catalog.json",
+            "purpose": "canonical acceptance catalog revision 12",
+            "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+            "source_sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+            "status": "READY"
+          },
+          {
+            "path": ".specforge/records/specifications/specifications-r5.json",
+            "purpose": "task-scoped specifications revision 5",
+            "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+            "source_sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+            "status": "READY"
+          },
+          {
+            "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+            "purpose": "rationale for task-scoped mapping and mandatory criteria",
+            "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+            "source_sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+            "status": "READY"
+          }
+        ],
+        "authenticity": "not_verified",
+        "context_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+        "criterion_refs": [
+          {
+            "id": "CA-001",
+            "namespace": "sprint:S001",
+            "revision": 1
+          },
+          {
+            "id": "CA-002",
+            "namespace": "sprint:S001",
+            "revision": 1
+          },
+          {
+            "id": "CA-003",
+            "namespace": "sprint:S001",
+            "revision": 1
+          },
+          {
+            "id": "CA-004",
+            "namespace": "sprint:S001",
+            "revision": 1
+          },
+          {
+            "id": "CA-007",
+            "namespace": "sprint:S001",
+            "revision": 1
+          }
+        ],
+        "errors": [],
+        "evidence_class": "execution_recorded",
+        "id": "EVD-S001-CORE",
+        "outcome": "passed",
+        "revision": 4,
+        "satisfaction": "not_assessed",
+        "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+        "status": "VALID",
+        "superseded": false
+      },
+      {
+        "artifacts": [
+          {
+            "path": "docs/operations/sprint-001-validation.json",
+            "purpose": "existing local validation summary; no new test execution",
+            "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+            "source_sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "status": "READY"
+          },
+          {
+            "path": "docs/operations/sprint-001-validation.md",
+            "purpose": "existing local validation report",
+            "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+            "source_sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+            "status": "READY"
+          },
+          {
+            "path": ".specforge/sprint-001.json",
+            "purpose": "canonical S001 plan revision 4",
+            "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+            "source_sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+            "status": "READY"
+          },
+          {
+            "path": ".specforge/acceptance-catalog.json",
+            "purpose": "canonical acceptance catalog revision 12",
+            "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+            "source_sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+            "status": "READY"
+          },
+          {
+            "path": ".specforge/records/specifications/specifications-r5.json",
+            "purpose": "task-scoped specifications revision 5",
+            "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+            "source_sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+            "status": "READY"
+          },
+          {
+            "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+            "purpose": "rationale for task-scoped mapping and mandatory criteria",
+            "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+            "source_sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+            "status": "READY"
+          }
+        ],
+        "authenticity": "not_verified",
+        "context_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+        "criterion_refs": [
+          {
+            "id": "CA-005",
+            "namespace": "sprint:S001",
+            "revision": 1
+          },
+          {
+            "id": "CA-006",
+            "namespace": "sprint:S001",
+            "revision": 1
+          },
+          {
+            "id": "CA-007",
+            "namespace": "sprint:S001",
+            "revision": 1
+          }
+        ],
+        "errors": [],
+        "evidence_class": "execution_recorded",
+        "id": "EVD-S001-OUTPUTS",
+        "outcome": "passed",
+        "revision": 4,
+        "satisfaction": "not_assessed",
+        "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+        "status": "VALID",
+        "superseded": false
+      },
+      {
+        "artifacts": [
+          {
+            "path": "docs/operations/sprint-001-validation.json",
+            "purpose": "existing local validation summary; no new test execution",
+            "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+            "source_sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a",
+            "status": "READY"
+          },
+          {
+            "path": "docs/operations/sprint-001-validation.md",
+            "purpose": "existing local validation report",
+            "sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+            "source_sha256": "917a045cb5d1321bb615f40a99de6ef4021b5bd5ae6f8353d1a01a27e6f0f337",
+            "status": "READY"
+          },
+          {
+            "path": ".specforge/sprint-001.json",
+            "purpose": "canonical S001 plan revision 4",
+            "sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+            "source_sha256": "58186d9a316ae4aae02c0e77764e2e4bd45723a007dca8c239594250afce2393",
+            "status": "READY"
+          },
+          {
+            "path": ".specforge/acceptance-catalog.json",
+            "purpose": "canonical acceptance catalog revision 12",
+            "sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+            "source_sha256": "21a2e999d2819a033aaabb6342479f416111ccc195cd7d236bc4cd0f21daecad",
+            "status": "READY"
+          },
+          {
+            "path": ".specforge/records/specifications/specifications-r5.json",
+            "purpose": "task-scoped specifications revision 5",
+            "sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+            "source_sha256": "a113283b34fbe54bc3dc2e534c9b7adae9a9705bdb908a02f79f9bc22bf9d95a",
+            "status": "READY"
+          },
+          {
+            "path": "docs/operations/sprint-001-traceability-reconciliation.md",
+            "purpose": "rationale for task-scoped mapping and mandatory criteria",
+            "sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+            "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+            "source_sha256": "e22bd6df1c10d92c1bb11d61efea6e3cbccaaa85651096abd05d7296b5e7830e",
+            "status": "READY"
+          }
+        ],
+        "authenticity": "not_verified",
+        "context_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+        "criterion_refs": [
+          {
+            "id": "CA-001",
+            "namespace": "sprint:S001",
+            "revision": 1
+          },
+          {
+            "id": "CA-002",
+            "namespace": "sprint:S001",
+            "revision": 1
+          },
+          {
+            "id": "CA-003",
+            "namespace": "sprint:S001",
+            "revision": 1
+          },
+          {
+            "id": "CA-004",
+            "namespace": "sprint:S001",
+            "revision": 1
+          },
+          {
+            "id": "CA-005",
+            "namespace": "sprint:S001",
+            "revision": 1
+          },
+          {
+            "id": "CA-006",
+            "namespace": "sprint:S001",
+            "revision": 1
+          },
+          {
+            "id": "CA-007",
+            "namespace": "sprint:S001",
+            "revision": 1
+          }
+        ],
+        "errors": [],
+        "evidence_class": "execution_recorded",
+        "id": "EVD-S001-VALIDATION",
+        "outcome": "passed",
+        "revision": 4,
+        "satisfaction": "not_assessed",
+        "source_commit": "a45b7fc7971e9beb573150245a1218899318251a",
+        "status": "VALID",
+        "superseded": false
+      }
+    ],
+    "issues": [],
+    "project": {
+      "id": "pipelineforge",
+      "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+    },
+    "resource_results": [],
+    "review_results": [],
+    "scope_resolution": {
+      "authorization_granted": false,
+      "baseline_revision": "SCOPE-r2",
+      "cancelled_task_ids": [],
+      "denominator": "100",
+      "effective_plan": {
+        "approval_reference": "docs/operations/authorization-architecture-reconciliation.json",
+        "global_scope_reference": null,
+        "integration_policy": "none",
+        "project": {
+          "id": "pipelineforge",
+          "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+        },
+        "schema_version": "1.0.0",
+        "scope_revision": "SCOPE-r2",
+        "sprint": {
+          "id": "S001",
+          "revision": 4,
+          "title": "Functional MVP"
+        },
+        "tasks": [
+          {
+            "acceptance_refs": [
+              "CA-001",
+              "CA-002",
+              "CA-003",
+              "CA-004",
+              "CA-007"
+            ],
+            "assigned_actor": "Codex",
+            "assigned_role": "implementer",
+            "dependencies": [],
+            "effort_weight": 45,
+            "id": "TASK-S001-CORE",
+            "required_for_closure": true,
+            "requirement_refs": [
+              {
+                "id": "REQ-PF-001",
+                "revision": 3
+              },
+              {
+                "id": "REQ-PF-002",
+                "revision": 3
+              },
+              {
+                "id": "REQ-PF-004",
+                "revision": 3
+              }
+            ],
+            "reviewer_actors": [
+              "Product Owner"
+            ],
+            "revision": 1,
+            "specification_refs": [
+              {
+                "id": "SPEC-PF-009",
+                "revision": 1
+              }
+            ],
+            "test_refs": [
+              {
+                "id": "TEST-S001-CORE",
+                "revision": 2
+              }
+            ],
+            "title": "Implement local discovery, Actions audit, rules, cost and strategy core",
+            "validation_methods": [
+              "static",
+              "functional",
+              "security"
+            ]
+          },
+          {
+            "acceptance_refs": [
+              "CA-005",
+              "CA-006",
+              "CA-007"
+            ],
+            "assigned_actor": "Codex",
+            "assigned_role": "implementer",
+            "dependencies": [
+              "TASK-S001-CORE"
+            ],
+            "effort_weight": 35,
+            "id": "TASK-S001-OUTPUTS",
+            "required_for_closure": true,
+            "requirement_refs": [
+              {
+                "id": "REQ-PF-003",
+                "revision": 3
+              },
+              {
+                "id": "REQ-PF-004",
+                "revision": 3
+              }
+            ],
+            "reviewer_actors": [
+              "Product Owner"
+            ],
+            "revision": 1,
+            "specification_refs": [
+              {
+                "id": "SPEC-PF-010",
+                "revision": 1
+              }
+            ],
+            "test_refs": [
+              {
+                "id": "TEST-S001-OUTPUTS",
+                "revision": 2
+              }
+            ],
+            "title": "Deliver CLI, JSON, offline dashboard, proposals and shared Agent Skill",
+            "validation_methods": [
+              "static",
+              "functional",
+              "security"
+            ]
+          },
+          {
+            "acceptance_refs": [
+              "CA-001",
+              "CA-002",
+              "CA-003",
+              "CA-004",
+              "CA-005",
+              "CA-006",
+              "CA-007"
+            ],
+            "assigned_actor": "Codex",
+            "assigned_role": "implementer",
+            "dependencies": [
+              "TASK-S001-OUTPUTS"
+            ],
+            "effort_weight": 20,
+            "id": "TASK-S001-VALIDATION",
+            "required_for_closure": true,
+            "requirement_refs": [
+              {
+                "id": "REQ-PF-001",
+                "revision": 3
+              },
+              {
+                "id": "REQ-PF-002",
+                "revision": 3
+              },
+              {
+                "id": "REQ-PF-003",
+                "revision": 3
+              },
+              {
+                "id": "REQ-PF-004",
+                "revision": 3
+              }
+            ],
+            "reviewer_actors": [
+              "Product Owner"
+            ],
+            "revision": 1,
+            "specification_refs": [
+              {
+                "id": "SPEC-PF-011",
+                "revision": 1
+              }
+            ],
+            "test_refs": [
+              {
+                "id": "TEST-S001-E2E",
+                "revision": 2
+              }
+            ],
+            "title": "Run focused local end-to-end and security validation; document limits",
+            "validation_methods": [
+              "functional",
+              "security",
+              "documentary"
+            ]
+          }
+        ]
+      },
+      "reports": [],
+      "revision": "SCOPE-r2",
+      "revision_chain": [
+        "SCOPE-r2"
+      ],
+      "status": "VALID"
+    },
+    "scope_revisions": [],
+    "sprint_plan": {
+      "approval": {
+        "action": "sprint.approve",
+        "approval_id": "po-authorization-pipelineforge-reconciliation-2026-12-04",
+        "authenticity": "not_verified",
+        "declared_role": "product_owner",
+        "destination_verified": true,
+        "effective_permission": "not_verified",
+        "permission_granted": false,
+        "reason": null,
+        "reference": "docs/operations/authorization-architecture-reconciliation.json",
+        "status": "DECLARATION_VALID"
+      },
+      "authorization_granted": false,
+      "dependencies": {
+        "TASK-S001-CORE": [],
+        "TASK-S001-OUTPUTS": [
+          "TASK-S001-CORE"
+        ],
+        "TASK-S001-VALIDATION": [
+          "TASK-S001-OUTPUTS"
+        ]
+      },
+      "effective_permissions": "not_checked",
+      "errors": [],
+      "issues": [],
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "scope_revision": "SCOPE-r2",
+      "sprint": {
+        "id": "S001",
+        "revision": 4,
+        "title": "Functional MVP"
+      },
+      "status": "VALID",
+      "task_count": 3,
+      "weight_total": "100"
+    },
+    "status": "READY",
+    "structural_coverage": {
+      "satisfaction": "not_assessed_by_structural_trace",
+      "specification_criterion_ids": [
+        "CA-001",
+        "CA-002",
+        "CA-003",
+        "CA-004",
+        "CA-005",
+        "CA-006",
+        "CA-007"
+      ],
+      "task_criterion_ids": [
+        "CA-001",
+        "CA-002",
+        "CA-003",
+        "CA-004",
+        "CA-005",
+        "CA-006",
+        "CA-007"
+      ]
+    },
+    "transition_history": {
+      "implementation_recorded": {
+        "TASK-S001-CORE": false,
+        "TASK-S001-OUTPUTS": false,
+        "TASK-S001-VALIDATION": false
+      },
+      "issues": [],
+      "recovered_entities": [],
+      "stale_event_ids": [],
+      "states": {
+        "evidence:EVD-S001-CORE@r4": "submitted",
+        "evidence:EVD-S001-OUTPUTS@r4": "submitted",
+        "evidence:EVD-S001-VALIDATION@r4": "submitted",
+        "sprint:S001": "proposed",
+        "task:TASK-S001-CORE": "proposed",
+        "task:TASK-S001-OUTPUTS": "proposed",
+        "task:TASK-S001-VALIDATION": "proposed"
+      },
+      "status": "VALID"
+    }
+  },
+  "product_test_rerun": false,
+  "note": "No product test suite was rerun. Evidence records reference the existing local validation report; this validation covers canonical mapping and record integrity only."
+}
