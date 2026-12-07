@@ -1881,5 +1881,8 @@
   "scope_revisions": [],
   "resource_records": [],
   "blockers": [],
-  "evaluated_at": "2026-12-07T01:49:00Z"
+  "evaluated_at": "2026-12-07T01:49:00Z",
+  "context": {
+    "handoff_id": "hof-f065842b29a4"
+  }
 }
