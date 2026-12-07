@@ -1876,6 +1876,52 @@
         }
       ],
       "approval_reference": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "event_id": "EVT-S000-CLOSED",
+      "entity_type": "sprint",
+      "entity_id": "S000",
+      "sprint_id": "S000",
+      "sequence": 6,
+      "from_state": "accepted",
+      "to_state": "closed",
+      "actor": {
+        "identity": "Product Owner",
+        "role": "product_owner"
+      },
+      "recorded_by": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "occurred_at": "2026-12-07T02:03:41Z",
+      "reason": "G3 pre_close and final_close both returned READY with current evidence, checkpoint, handoff and explicit Product Owner close authorization.",
+      "plan_revision": 3,
+      "scope_revision": "SCOPE-r1",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "source_commit": "baf7c50507d200b9a373d836f02802d57b25e801",
+      "evidence_refs": [
+        {
+          "id": "EVD-S000-DISCOVERY",
+          "revision": 1
+        },
+        {
+          "id": "REV-S000-DISCOVERY-PO",
+          "revision": 1
+        },
+        {
+          "id": "EVD-S000-ARCHITECTURE",
+          "revision": 2
+        },
+        {
+          "id": "REV-S000-ARCHITECTURE-PO",
+          "revision": 1
+        }
+      ],
+      "approval_reference": ".specforge/records/approvals/s000-close-2026-12-06.json"
     }
   ],
   "scope_revisions": [],
