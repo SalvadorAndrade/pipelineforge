@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_at": "2026-12-07T05:19:40Z",
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "portfolio_artifacts": [
+    {
+      "path": "README.md",
+      "sha256": "d0c6c2a9b935b32613ab071da827fc4caa54fdc8dfe9af4cef4cbfd763334fbe",
+      "bytes": 11561
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "dfdf5885febab9eecce1e51c151312fc54c77461e1d71385b58331cbed58e317",
+      "bytes": 10887
+    },
+    {
+      "path": "docs/assets/branding/banner.es.svg",
+      "sha256": "17f0545d334156d77561bff1020f8c6e07c34beb881f0c8d5ef97d4268429a94",
+      "bytes": 3814
+    },
+    {
+      "path": "docs/assets/branding/banner.en.svg",
+      "sha256": "3dcb4420468ae3a00eb0fbe751d793d29b9bb5e0c533f0dfd655cce5e9d87009",
+      "bytes": 3796
+    },
+    {
+      "path": "docs/assets/branding/badges.svg",
+      "sha256": "9d68b93c98a5ab36d1dd42e1cbfc42d41da51ce2e367e0939d62cca5b06d92e4",
+      "bytes": 4915
+    },
+    {
+      "path": "docs/assets/diagrams/architecture.svg",
+      "sha256": "d781b8e31d9ac1cf5a3c55a1b2df5e8c2428a218c8d8fdefa8a8d89c4a624068",
+      "bytes": 4389
+    },
+    {
+      "path": "docs/assets/diagrams/audit-flow.svg",
+      "sha256": "40a8538003ac580b25e74c8afb9eb438a17e371922069d077f239104a9392dca",
+      "bytes": 5061
+    },
+    {
+      "path": "docs/assets/diagrams/infrastructure-strategies.svg",
+      "sha256": "3411f8857db2f967ed98403d0be18f34de883754cbf699598eb9555cf96abdf4",
+      "bytes": 3698
+    },
+    {
+      "path": "docs/assets/diagrams/read-only-security.svg",
+      "sha256": "7114c6524cbe194eb75588f3282f4be8ceab505ab68fbbce23115cdfce0b2137",
+      "bytes": 3789
+    },
+    {
+      "path": "docs/assets/screenshots/01-executive-summary.png",
+      "sha256": "ea680f3354dde2c1fcc8a267be8faaeef58b9d419a3077757611dde5518d1838",
+      "bytes": 27018
+    },
+    {
+      "path": "docs/assets/screenshots/02-cost-analysis.png",
+      "sha256": "1d4107011b31aa0f5208e768aa346d108b4153206502c4501f7c3012a58344b2",
+      "bytes": 93994
+    },
+    {
+      "path": "docs/assets/screenshots/03-optimization-findings.png",
+      "sha256": "58dc734b0c20f954198c5dd007a3b219619f860950922013fb5e1d5aeb7660e6",
+      "bytes": 365629
+    },
+    {
+      "path": "docs/assets/screenshots/04-security-findings.png",
+      "sha256": "a9a1d748eeb3a4f4f0e9341546a1ad8a5cb75829b68b735c651d2b4ce2deb2a5",
+      "bytes": 99639
+    },
+    {
+      "path": "docs/assets/screenshots/05-budget-simulator.png",
+      "sha256": "7842960a50f1c9e381081976d8975373b4b8e3603ce7c27b32e83a8d8d0b9693",
+      "bytes": 55694
+    },
+    {
+      "path": "docs/assets/screenshots/06-infrastructure-comparison.png",
+      "sha256": "83c6f609e765be9e0c2df87ff3cad5b8efeca1e538feedd19054029a5da38300",
+      "bytes": 77719
+    },
+    {
+      "path": "docs/assets/screenshots/07-pipeline-proposal.png",
+      "sha256": "83c6758cfec55c03d7d109592c844e84724a5a54a4930ccc7569168bd14520c8",
+      "bytes": 248955
+    },
+    {
+      "path": "docs/assets/screenshots/08-mobile-dashboard.png",
+      "sha256": "91708ac292ba71a7f83a287c7e2bad9529acab4cea7d7aa3c93044dd2f7eb7c2",
+      "bytes": 72370
+    },
+    {
+      "path": "docs/assets/demo/budget-simulator.gif",
+      "sha256": "8b9f8a066178c39f90cee563b28cb0eaad986dc9f5bcd6c9deffa292039ecac8",
+      "bytes": 114675
+    },
+    {
+      "path": "docs/case-study.es.md",
+      "sha256": "72372e6563a7c80e9d839608ad4dc77a43de9d64987b642f41d69c84d2775d00",
+      "bytes": 5495
+    },
+    {
+      "path": "docs/case-study.en.md",
+      "sha256": "422f9e92faad400874944018851313ca4984c334da8984546677df03d308e683",
+      "bytes": 5056
+    },
+    {
+      "path": "docs/examples/prompts.es.md",
+      "sha256": "9d1cea7d22091c3d6e17e43c7dc478b62e5af6e6723c1ff4277b8873b9a9da64",
+      "bytes": 3420
+    },
+    {
+      "path": "docs/examples/prompts.en.md",
+      "sha256": "5998fcfa794acc19941eeb08b1153a9a10f14c60ee3f2932ec2f78b04d8711f1",
+      "bytes": 3129
+    },
+    {
+      "path": "docs/author-profile.md",
+      "sha256": "6b68bb07f8e1241be03e80e6e27e743900630150760fbb1bcffc9720d371cccd",
+      "bytes": 672
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "b271fb469ef161afc8c102b2cf7f130070436618bba86f90bb1f910fefadb790",
+      "bytes": 941
+    },
+    {
+      "path": "docs/releases/v0.1.0.md",
+      "sha256": "6807e794d8ace74be04ea6c7bd0958fa5e59ec7e8844e15725b5c70640ad4ce3",
+      "bytes": 2618
+    },
+    {
+      "path": "docs/operations/release-checklist.md",
+      "sha256": "1d3bea85c865715b1ef2eda3a19ed7d9dfa01a0091f3daccfd0d498d6737c891",
+      "bytes": 1272
+    }
+  ],
+  "checks": {
+    "readme_files_present": true,
+    "readme_local_links_checked": 70,
+    "readme_local_links_broken": 0,
+    "svg_files_parsed": 7,
+    "svg_parse_errors": 0,
+    "screenshots_expected": 8,
+    "screenshots_present": 8,
+    "dashboard_and_gif_recreated": false,
+    "product_suite_rerun": false,
+    "package_build_record": "docs/operations/package-build.json",
+    "package_release_published": false,
+    "actions_executed": false,
+    "secret_scan_result": "prior full scan found only deliberate synthetic token string in redaction test; no credential found",
+    "g3_result_modified": false
+  },
+  "source_validation": "Reuse of prior S001 validation artifacts plus focused read-only inventory/link/SVG checks in this preparation."
+}

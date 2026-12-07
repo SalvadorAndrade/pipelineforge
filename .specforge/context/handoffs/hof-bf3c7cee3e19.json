@@ -1,0 +1,77 @@
+{
+  "allowed_operations": [],
+  "authorized_scope": [
+    "Recuperar CACCP y preparar matriz independiente de aceptación para TASK-S001-CORE, TASK-S001-OUTPUTS y TASK-S001-VALIDATION, vinculada a evidencia vigente.",
+    "Preparar plantillas no canónicas de revisión sin identidad, firmas ni decisiones; documentar limitaciones y la actualización mínima posterior a DEF-001.",
+    "Verificar inventario de README, recursos visuales, documentación y enlaces sin modificar código funcional ni repetir pruebas válidas.",
+    "Actualizar el Draft PR #1 exclusivamente con artefactos de preparación y continuidad CACCP. No merge, tags, release, Actions, despliegues ni S002.",
+    "Presupuesto adicional USD 0."
+  ],
+  "blockers": [],
+  "completed": [
+    "Recuperación local de contexto: la rama feature/sprint-001-functional-mvp está alineada con origin; no se necesitó pull.",
+    "Matriz de aceptación independiente preparada con 15 filas, EVD r4 y tests ya registrados.",
+    "Tres plantillas de review candidatas quedaron sin firmar y con todas las decisiones null.",
+    "Inventario de recursos, enlaces locales, SVG y estado de Actions documentado; no se repitió la suite funcional.",
+    "Plan de actualización posterior a corrección oficial DEF-001 documentado; SpecForge no se instaló ni modificó."
+  ],
+  "constraints": [
+    "USD 0 adicional.",
+    "No alterar historial canónico ni resultados G3.",
+    "No aceptar criterios ni atribuir revisiones; las plantillas no son registros canónicos.",
+    "No instalar SpecForge candidate, modificar código funcional, ejecutar Actions, mergear, crear tags/releases ni iniciar S002."
+  ],
+  "created_at": "2026-12-07T05:23:25Z",
+  "evidence": [
+    {
+      "reference": "docs/operations/sprint-001-acceptance-matrix.md; docs/operations/sprint-001-acceptance-matrix.json",
+      "summary": "Matriz trazable de tasks, CA, EVD, tests, reviews candidatas y límites."
+    },
+    {
+      "reference": "docs/operations/acceptance-candidates/",
+      "summary": "Tres plantillas no canónicas; aceptación independiente no registrada."
+    },
+    {
+      "reference": "docs/operations/sprint-001-acceptance-preparation.json",
+      "summary": "Inventario y verificaciones focalizadas de recursos y enlaces."
+    },
+    {
+      "reference": "docs/operations/specforge-def001-update-plan.md",
+      "summary": "Plan diferido hasta una corrección oficial de DEF-001."
+    }
+  ],
+  "expires_at": null,
+  "git": {
+    "branch": "feature/sprint-001-functional-mvp",
+    "context_commit": "7019c8ff2ee4d94eeaa7de65fabd05a0856839af"
+  },
+  "handoff_id": "hof-bf3c7cee3e19",
+  "integrity": {
+    "algorithm": "sha256",
+    "digest": "3b4c06056bc1d1a79f2998ed10d261acb273dd108c3ce6efedeedaf69893b247"
+  },
+  "next_action": "Product Owner realiza la revisión independiente y registra reviews canónicas. Mantener G3 sin cambios y PR Draft. Reanudar actualización del framework únicamente ante release oficial de DEF-001.",
+  "pending": [
+    "Revisar TASK-S001-CORE, TASK-S001-OUTPUTS y TASK-S001-VALIDATION con matriz/evidencia; decidir CA-001..CA-007 y registrar reviews auténticas.",
+    "Esperar release oficial que corrija DEF-001 antes de instalar o migrar; DEF-002 también permanece pendiente según contexto reportado por PO.",
+    "Mantener PR #1 Draft y no mergear hasta satisfacer gates aplicables y controles canónicos."
+  ],
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "recipient": {
+    "logical_id": "Product-Owner",
+    "role": "product_owner"
+  },
+  "sender": {
+    "logical_id": "Codex-PipelineForge-S001",
+    "role": "implementer"
+  },
+  "source_checkpoint": {
+    "checkpoint_id": "chk-9f0ec7eaf361",
+    "sha256": "a9dee6da0d6ce736a13277ca0cbea7536e4c2bc7b11bd4ec3fe75a7646e9d1e0"
+  },
+  "schema_version": "1.1",
+  "task": "Preparación de aceptación independiente S001 y publicación de artefactos recuperables en PR #1; mantener revisiones y decisiones humanas pendientes."
+}
