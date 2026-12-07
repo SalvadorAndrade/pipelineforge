@@ -1,0 +1,49 @@
+{
+  "approval_reference": "Codex conversation authorization: PipelineForge — Final Publication Authorization, 2026-12-07.",
+  "criteria": [
+    {
+      "decision": "accepted",
+      "id": "CA-005",
+      "revision": 1
+    },
+    {
+      "decision": "accepted",
+      "id": "CA-006",
+      "revision": 1
+    },
+    {
+      "decision": "accepted",
+      "id": "CA-007",
+      "revision": 1
+    }
+  ],
+  "decision": "accepted",
+  "evidence_refs": [
+    {
+      "id": "EVD-S001-OUTPUTS",
+      "revision": 4
+    }
+  ],
+  "id": "REV-S001-OUTPUTS-PO",
+  "implementer": {
+    "identity": "Codex",
+    "role": "implementer"
+  },
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "rationale": "Decisión accepted basada en EVD-S001-OUTPUTS-r4 y TEST-S001-OUTPUTS-r2. CA-005: el dashboard está autocontenido y funciona offline, sin recursos externos. CA-006: la evidencia registra texto hostil representado como texto, ausencia de inyección HTML observada en el caso probado y recálculo local del simulador; las cifras de demo son sintéticas. CA-007: las propuestas y reportes se escriben fuera del repositorio auditado y no aplican cambios al objetivo.",
+  "reviewed_at": "2026-12-07T06:50:50Z",
+  "reviewer": {
+    "identity": "Salvador Martínez Andrade",
+    "role": "product_owner"
+  },
+  "revision": 1,
+  "schema_version": "1.0.0",
+  "source_commit": "bab15588a6c3498513364c5e59faed8f68c54a69",
+  "task_ref": {
+    "id": "TASK-S001-OUTPUTS",
+    "revision": 1
+  }
+}

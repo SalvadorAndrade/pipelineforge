@@ -1,0 +1,86 @@
+{
+  "allowed_operations": [],
+  "authorized_scope": [
+    "Registrar las decisiones auténticas accepted del Product Owner para los 15 vínculos task/criterio S001 mediante REV canónicas validadas con SpecForge Core v0.1.0.",
+    "Convertir el PR #1 de Draft a Ready, hacer squash merge a main desde el HEAD autorizado bab15588a6c3498513364c5e59faed8f68c54a69 y actualizar main local.",
+    "Publicar el tag/release PipelineForge Foundation v0.1.0 sobre el commit resultante y adjuntar los paquetes previamente construidos/verificados.",
+    "Verificar README, assets, estado remoto y persistir CACCP. No cambiar código funcional, no correr GitHub Actions, no cambiar SpecForge, no iniciar Professional Edition.",
+    "USD 0 de presupuesto adicional."
+  ],
+  "blockers": [
+    "La aplicación de transiciones S001 y el cierre G3 siguen administrativamente pendientes por DEF-001/DEF-002; la excepción no cambia esos estados."
+  ],
+  "completed": [
+    "Confirmado HEAD de rama bab15588a6c3498513364c5e59faed8f68c54a69, remoto alineado y árbol limpio antes de registrar reviews.",
+    "Tres decisiones del Product Owner aplicadas mediante SpecForge Core v0.1.0 record save --apply; cada una reportó SAVED_LOCAL e inmutable.",
+    "Confirmada excepción: S001 seguirá sin cierre canónico y G3 no se modifica.",
+    "Confirmados cero workflows y cero runs; PR #1 es squash-mergeable y el repositorio concede admin/push."
+  ],
+  "constraints": [
+    "No crear transiciones ni declarar cerrado S001; conservar G3 BLOCKED.",
+    "No Actions, cambios funcionales, cambios de SpecForge, nuevos features ni Professional Edition.",
+    "USD 0 de presupuesto adicional."
+  ],
+  "created_at": "2026-12-07T06:54:50Z",
+  "evidence": [
+    {
+      "reference": ".specforge/records/reviews/REV-S001-CORE-PO-r1.json",
+      "summary": "CORE accepted; EVD-S001-CORE r4; TEST-S001-CORE r2."
+    },
+    {
+      "reference": ".specforge/records/reviews/REV-S001-OUTPUTS-PO-r1.json",
+      "summary": "OUTPUTS accepted; EVD-S001-OUTPUTS r4; TEST-S001-OUTPUTS r2."
+    },
+    {
+      "reference": ".specforge/records/reviews/REV-S001-VALIDATION-PO-r1.json",
+      "summary": "VALIDATION accepted; EVD-S001-VALIDATION r4; TEST-S001-E2E r2."
+    },
+    {
+      "reference": "docs/operations/package-build.json",
+      "summary": "Wheel local pipelineforge-0.1.0-py3-none-any.whl; SHA-256 5b668042c54c8743afa222bdd013adb95f6a7df25be7b82f906730c56ad60d64."
+    },
+    {
+      "reference": "docs/operations/sprint-001-g3-preclose-result.json",
+      "summary": "G3 remains BLOCKED; preserved without reevaluation or edit."
+    },
+    {
+      "reference": "https://github.com/SalvadorAndrade/pipelineforge/pull/1",
+      "summary": "PR #1 open Draft, head matches authorized SHA; no checks or workflows configured."
+    }
+  ],
+  "expires_at": null,
+  "git": {
+    "branch": "feature/sprint-001-functional-mvp",
+    "context_commit": "bab15588a6c3498513364c5e59faed8f68c54a69"
+  },
+  "handoff_id": "hof-908a10ce1685",
+  "integrity": {
+    "algorithm": "sha256",
+    "digest": "d5c4f5c393c8a215b6a0ad6bdcc4a26d90c2326e417e827678e7dc3673d80062"
+  },
+  "next_action": "Subir el commit documental de reviews/CACCP, actualizar el cuerpo del PR con la excepción y decisiones, marcar Ready, squash-merge, publicar tag/release y finalmente crear checkpoint/handoff pospublicación.",
+  "pending": [
+    "Subir reviews y contexto CACCP al PR; convertir PR #1 a Ready y realizar squash merge.",
+    "Adjuntar wheel previamente construido/verificado y publicar tag/release v0.1.0.",
+    "Después del merge, verificar main/tag/release y registrar CACCP final.",
+    "Reconciliar DEF-001/DEF-002 solo cuando SpecForge publique una corrección oficial; no cerrar S001 ahora."
+  ],
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "recipient": {
+    "logical_id": "PipelineForge-Architect",
+    "role": "architect"
+  },
+  "schema_version": "1.1",
+  "sender": {
+    "logical_id": "Codex-PipelineForge-S001",
+    "role": "implementer"
+  },
+  "source_checkpoint": {
+    "checkpoint_id": "chk-264e068fe095",
+    "sha256": "d2020c1afe3c538de0fc37f978250b8138fc1c32b026f48701092e9a6826ed1d"
+  },
+  "task": "Publicar Foundation v0.1.0 bajo la excepción administrativa del Product Owner; no cerrar S001 ni alterar G3."
+}
