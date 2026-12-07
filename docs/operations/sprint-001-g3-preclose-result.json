@@ -101,26 +101,26 @@
       "gate": "G3",
       "id": "G3-CONTEXT-CONTINUITY",
       "owner": "implementer",
-      "reason": "Context Engine restore reports STALE",
-      "recovery": "Supply or correct the linked evidence, then re-evaluate this gate.",
-      "severity": "blocking",
-      "status": "FAIL"
+      "reason": "Context Engine restore reports READY",
+      "recovery": null,
+      "severity": "informational",
+      "status": "PASS"
     }
   ],
   "close_authorized": false,
-  "context_status": "STALE",
+  "context_status": "READY",
   "declared_input_fingerprint": "bdf9466606570fffa4985ed87065458334d95ffe3f11b2014a3caf7fedd18a5e",
   "effective_permissions": "not_checked",
-  "evaluated_at": "2026-12-07T02:21:59Z",
+  "evaluated_at": "2026-12-07T02:28:27Z",
   "evaluation_bundle_sha256": "47469b654c813a43c6b35bee56df7496c9a505855a71fbf4407e66c68c08a22a",
   "evaluation_identity": {
     "authorization_granted": false,
     "branch": "feature/sprint-001-functional-mvp",
-    "context_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10",
+    "context_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919",
     "declared_input_fingerprint": "bdf9466606570fffa4985ed87065458334d95ffe3f11b2014a3caf7fedd18a5e",
-    "effective_evaluation_id": "aa52bbe29d99d7a96a1001fd0c1188d55198ed5b8b90371fa5c9ecdb5c86b546",
-    "evaluated_at": "2026-12-07T02:21:59Z",
-    "evaluation_id": "aa52bbe29d99d7a96a1001fd0c1188d55198ed5b8b90371fa5c9ecdb5c86b546",
+    "effective_evaluation_id": "3e5abd84879374baf3b4fb306dc94b5311add9844db339bc058725b7aac8f3ec",
+    "evaluated_at": "2026-12-07T02:28:27Z",
+    "evaluation_id": "3e5abd84879374baf3b4fb306dc94b5311add9844db339bc058725b7aac8f3ec",
     "evaluation_status": "BLOCKED",
     "evidence_observations": {},
     "evidence_references": [],
@@ -450,7 +450,7 @@
             }
           ],
           "authenticity": "not_verified",
-          "context_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10",
+          "context_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919",
           "criterion_refs": [
             {
               "id": "CA-001",
@@ -516,7 +516,7 @@
             }
           ],
           "authenticity": "not_verified",
-          "context_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10",
+          "context_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919",
           "criterion_refs": [
             {
               "id": "CA-005",
@@ -572,7 +572,7 @@
             }
           ],
           "authenticity": "not_verified",
-          "context_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10",
+          "context_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919",
           "criterion_refs": [
             {
               "id": "CA-001",
@@ -1269,7 +1269,7 @@
           }
         ],
         "authenticity": "not_verified",
-        "context_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10",
+        "context_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919",
         "criterion_refs": [
           {
             "id": "CA-001",
@@ -1335,7 +1335,7 @@
           }
         ],
         "authenticity": "not_verified",
-        "context_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10",
+        "context_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919",
         "criterion_refs": [
           {
             "id": "CA-005",
@@ -1391,7 +1391,7 @@
           }
         ],
         "authenticity": "not_verified",
-        "context_commit": "3e46bcb34cdc8839789a81f12dbe1d0fa53a3f10",
+        "context_commit": "1f9d42dc59ea0cd01132ccd1c9786b37c0a38919",
         "criterion_refs": [
           {
             "id": "CA-001",
