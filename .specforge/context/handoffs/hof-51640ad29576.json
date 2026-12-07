@@ -1,0 +1,64 @@
+{
+  "handoff_id": "hof-51640ad29576",
+  "schema_version": "1.1",
+  "created_at": "2026-12-07T19:09:36Z",
+  "expires_at": null,
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "sender": {
+    "logical_id": "Codex-PipelineForge-S004",
+    "role": "implementer"
+  },
+  "recipient": {
+    "logical_id": "PipelineForge-Architect",
+    "role": "architect"
+  },
+  "task": "Independent architectural review of the S004 project configuration Draft PR.",
+  "source_checkpoint": {
+    "checkpoint_id": "chk-6a72f43992ca",
+    "sha256": "63dd25ed9552acc61f65639dcf4f8f75ef9918797ac12b058960c82b862ece4f"
+  },
+  "git": {
+    "branch": "feature/sprint-004-project-configuration",
+    "context_commit": "a602a2e"
+  },
+  "authorized_scope": [
+    "Implement pipelineforge init, versioned project configuration, validation, interactive and non-interactive initialization, advisory profiles, deterministic precedence, analyze/propose/doctor integration, bilingual documentation, and synthetic repository validation.",
+    "Commit and push the S004 branch and create an independent Draft PR after checking security, effective permissions, and that GitHub Actions will not run.",
+    "Do not alter SpecForge, G3, historical sprint transitions, or declare S003 canonically complete; do not start S005 or publish a tag/release."
+  ],
+  "allowed_operations": [],
+  "completed": [
+    "Integrated S003 by authorized squash merge; main is c590c5b102f19a70253f9e1f0422b569cd9187a4. S003 remains not canonically closed and CA-S003-03 partial.",
+    "Implemented S004 configuration commands, schema, validation, advisory profiles, precedence, and analyze/propose/doctor integration.",
+    "Recorded bilingual docs, template, 32-test result, and isolated synthetic CLI smoke evidence."
+  ],
+  "evidence": [
+    "docs/operations/sprint-004-validation.json",
+    "docs/planning/sprint-004-project-configuration.md",
+    "docs/operations/sprint-004-authorization.json"
+  ],
+  "pending": [
+    "Independent review of the S004 Draft PR; no merge or sprint closure authorized by this handoff.",
+    "Wheel content inspection before any package/release because the isolated build environment lacks setuptools.build_meta.",
+    "DEF-001/DEF-002 and G3 historical reconciliation remain with SpecForge; do not edit or force transitions.",
+    "S003 live Skill discovery/invocation remains pending before stable v0.2.0."
+  ],
+  "blockers": [
+    "SpecForge CLI is unavailable in this environment; these records follow the repository CACCP record shape and preserve canonical states without claiming a framework transition."
+  ],
+  "constraints": [
+    "Additional budget USD 0.",
+    "No GitHub Actions, deployment, infrastructure, release, tag, or new CI/CD provider.",
+    "analyze/propose remain read-only on target repositories; proposals are not applied.",
+    "S003 CA-S003-03 remains partial; no canonical S003 closure or G3 change.",
+    "DEF-001 and DEF-002 remain pending; do not edit SpecForge."
+  ],
+  "next_action": "Review the Draft PR independently and leave S004 open for architectural feedback. Do not merge, tag/release, or start S005.",
+  "integrity": {
+    "algorithm": "sha256",
+    "digest": "7edf005721a27f9914f4e7747387fb2631bb7666842438ab6bef197bfd21fc7e"
+  }
+}

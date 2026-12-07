@@ -1,0 +1,231 @@
+{
+  "checkpoint_id": "chk-6a72f43992ca",
+  "schema_version": "1.0",
+  "created_at": "2026-12-07T19:09:36Z",
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "session": {
+    "session_id": "pipelineforge-s004-project-configuration",
+    "actor_role": "implementer"
+  },
+  "sprint": {
+    "id": "S004",
+    "task_id": null
+  },
+  "objective": "Implement and publish the independently reviewable S004 project configuration MVP without modifying SpecForge canonical history.",
+  "authorized_scope": [
+    "Implement pipelineforge init, versioned project configuration, validation, interactive and non-interactive initialization, advisory profiles, deterministic precedence, analyze/propose/doctor integration, bilingual documentation, and synthetic repository validation.",
+    "Commit and push the S004 branch and create an independent Draft PR after checking security, effective permissions, and that GitHub Actions will not run.",
+    "Do not alter SpecForge, G3, historical sprint transitions, or declare S003 canonically complete; do not start S005 or publish a tag/release."
+  ],
+  "decision_refs": [
+    "docs/operations/sprint-004-authorization.json",
+    "docs/operations/sprint-003-product-owner-integration-decision.json"
+  ],
+  "acceptance_refs": [
+    "docs/planning/sprint-004-project-configuration.md",
+    "docs/operations/sprint-004-validation.json"
+  ],
+  "constraints": [
+    "Additional budget USD 0.",
+    "No GitHub Actions, deployment, infrastructure, release, tag, or new CI/CD provider.",
+    "analyze/propose remain read-only on target repositories; proposals are not applied.",
+    "S003 CA-S003-03 remains partial; no canonical S003 closure or G3 change.",
+    "DEF-001 and DEF-002 remain pending; do not edit SpecForge."
+  ],
+  "git": {
+    "branch": "feature/sprint-004-project-configuration",
+    "context_commit": "a602a2e",
+    "detached": false,
+    "working_tree": "clean at implementation commit before CACCP persistence",
+    "unpersisted_paths": []
+  },
+  "changes": [
+    {
+      "path": "src/pipelineforge/project_config.py",
+      "summary": "Versioned safe YAML config, semantic validation, profiles, prompts, exclusive creation, and precedence."
+    },
+    {
+      "path": "src/pipelineforge/cli.py",
+      "summary": "Added init/config commands and config consumption by analyze, propose, and doctor."
+    },
+    {
+      "path": "src/pipelineforge/data/config/pipelineforge.schema.v1.json",
+      "summary": "Shipped the v1 schema as package data."
+    },
+    {
+      "path": "docs/configuration.md; docs/configuration.en.md; examples/pipelineforge.yaml",
+      "summary": "Added bilingual usage guide and an unknown-valued synthetic template."
+    },
+    {
+      "path": "tests/test_project_config.py; docs/operations/sprint-004-validation.json",
+      "summary": "Recorded 32 passing tests and isolated synthetic repository smoke evidence."
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "test",
+      "path": "docs/operations/sprint-004-validation.json",
+      "result": "passed",
+      "summary": "32 test suite cases passed; isolated synthetic repository init/config validate/show/doctor/analyze/propose passed and left target Git status unchanged."
+    },
+    {
+      "kind": "security",
+      "path": "docs/operations/sprint-004-validation.json",
+      "result": "passed",
+      "summary": "Credential-pattern scan found no matches among changed paths; config rejects unsafe YAML tags, secret-like values, unknown keys, symlinks, and cyclic object graphs."
+    },
+    {
+      "kind": "integration",
+      "path": "https://github.com/SalvadorAndrade/pipelineforge/pull/2",
+      "result": "passed",
+      "summary": "S003 PR #2 squash-merged to main as c590c5b102f19a70253f9e1f0422b569cd9187a4; CA-S003-03 remains partial."
+    },
+    {
+      "kind": "command",
+      "path": "docs/operations/sprint-004-validation.json",
+      "result": "passed",
+      "summary": "GitHub reports zero configured workflows; no workflow was executed."
+    }
+  ],
+  "blockers": [
+    {
+      "id": "DEF-001/DEF-002",
+      "owner": "SpecForge maintainer",
+      "summary": "Known administrative defects remain unchanged; canonical sprint transitions and G3 are not reconciled.",
+      "recovery": "Apply only an official SpecForge correction, then reconcile using append-only records."
+    },
+    {
+      "id": "S003-CA-S003-03",
+      "owner": "Authorized Codex/Claude host validation",
+      "summary": "Live Skill discovery/invocation remains unobserved; stable v0.2.0 stays blocked by the accepted PO decision."
+    },
+    {
+      "id": "S004-WHEEL-EMPIRICAL",
+      "owner": "Release preparation",
+      "summary": "Wheel contents were not verified because setuptools.build_meta is unavailable in the isolated environment. Draft PR review is unaffected; verify distribution artifacts before packaging/release."
+    }
+  ],
+  "pending": [
+    {
+      "owner": "Architect / independent reviewer",
+      "phase": "Draft PR review",
+      "summary": "Review S004 architecture and scope; no S004 acceptance or canonical closure is claimed."
+    },
+    {
+      "owner": "Release preparation",
+      "phase": "before any wheel/package release",
+      "summary": "Build and inspect the wheel when the approved build backend is available."
+    },
+    {
+      "owner": "SpecForge maintainer",
+      "phase": "future governance reconciliation",
+      "summary": "Resolve DEF-001/DEF-002 and reconcile S000/S001/S003 through official append-only transitions."
+    }
+  ],
+  "non_persisted_information": [],
+  "next_action": "Push this branch with CACCP records and open a Draft PR for independent architecture review; do not merge or start S005.",
+  "references": [
+    {
+      "path": "docs/planning/sprint-004-project-configuration.md",
+      "purpose": "S004 scope, implementation, validation, governance, or inherited context",
+      "sha256": "9fb0a2b862d7f8d859a01e7ae48daf835f9d7b69e730c6c449a8d1b7cbf0740f"
+    },
+    {
+      "path": "docs/operations/sprint-004-authorization.json",
+      "purpose": "S004 scope, implementation, validation, governance, or inherited context",
+      "sha256": "1430d79c0dc94a6192c41f3948945fee5f0b2eec7a23a21a0e7d077a26496973"
+    },
+    {
+      "path": "docs/operations/sprint-004-validation.json",
+      "purpose": "S004 scope, implementation, validation, governance, or inherited context",
+      "sha256": "619083e3eadc32e5eba207de727d4f235c2e1f0900c60245e732daab943eb052"
+    },
+    {
+      "path": "docs/configuration.md",
+      "purpose": "S004 scope, implementation, validation, governance, or inherited context",
+      "sha256": "c8e4ee45dc7badb67a0fb6d7be69133a0c5416c57ad2984190a9e226dc8a4607"
+    },
+    {
+      "path": "docs/configuration.en.md",
+      "purpose": "S004 scope, implementation, validation, governance, or inherited context",
+      "sha256": "c857005735f5722f75e9e3a153594d00e965cbb39c8f38cbe2be43342ab5a0ce"
+    },
+    {
+      "path": "examples/pipelineforge.yaml",
+      "purpose": "S004 scope, implementation, validation, governance, or inherited context",
+      "sha256": "9837b3e9b95608580c19a2f57b00cbff51772472ed87768f9c5d75cd9f7a859d"
+    },
+    {
+      "path": "README.md",
+      "purpose": "S004 scope, implementation, validation, governance, or inherited context",
+      "sha256": "7c4d17cc78ab6ca11f081c52e26cd9121ab52ac4cf744ac344d6d0df6e34388d"
+    },
+    {
+      "path": "README.en.md",
+      "purpose": "S004 scope, implementation, validation, governance, or inherited context",
+      "sha256": "801c7eeb2d5fdc299a0874a6f9ccddb73176b10b306f820fc0ddcd30415ab086"
+    },
+    {
+      "path": "skills/pipelineforge/SKILL.md",
+      "purpose": "S004 scope, implementation, validation, governance, or inherited context",
+      "sha256": "71b80123b5cde8f6f790d27d6484e03007d756be50e667c3a0a2d59b40db9506"
+    },
+    {
+      "path": "src/pipelineforge/project_config.py",
+      "purpose": "S004 scope, implementation, validation, governance, or inherited context",
+      "sha256": "de80208bf024c9548a12b9a64736b350ec69faa1ebc0dad3aa6af06ed033a805"
+    },
+    {
+      "path": "src/pipelineforge/data/config/pipelineforge.schema.v1.json",
+      "purpose": "S004 scope, implementation, validation, governance, or inherited context",
+      "sha256": "767ad0722aa211059f5ea0d4ed5c498a270da28123f0f4f86e92b8998954c5b3"
+    },
+    {
+      "path": "src/pipelineforge/cli.py",
+      "purpose": "S004 scope, implementation, validation, governance, or inherited context",
+      "sha256": "76e173c3bdc51d9bd00c9be9f2c5e63a25dbb72a1ea01848cbbb8f4661d02046"
+    },
+    {
+      "path": "src/pipelineforge/analysis.py",
+      "purpose": "S004 scope, implementation, validation, governance, or inherited context",
+      "sha256": "6e7b589cdf692426cfa36ac68ce534e377d8a6a812c0c850b601ceab820c30e2"
+    },
+    {
+      "path": "src/pipelineforge/management.py",
+      "purpose": "S004 scope, implementation, validation, governance, or inherited context",
+      "sha256": "15a2c4f8b9c831fb295d563fd4d52a1c14d64c24468fd6c3c95c21ba5c205961"
+    },
+    {
+      "path": "tests/test_project_config.py",
+      "purpose": "S004 scope, implementation, validation, governance, or inherited context",
+      "sha256": "76b1752f94d41926719d04cc3e2afe420d2eeea6034523528ab67527e0a2f66e"
+    },
+    {
+      "path": "pyproject.toml",
+      "purpose": "S004 scope, implementation, validation, governance, or inherited context",
+      "sha256": "638adef7199eee3551579d75ccd39be22bcd1e69dde0dd50d409039308e81a0f"
+    },
+    {
+      "path": ".specforge/context/checkpoints/chk-604fa08c42e3.json",
+      "purpose": "S004 scope, implementation, validation, governance, or inherited context",
+      "sha256": "7535815d28f25574093bb304c0df500a2191707092fcde39d01a82e20f8d12d1"
+    },
+    {
+      "path": ".specforge/context/handoffs/hof-cddbf205c31d.json",
+      "purpose": "S004 scope, implementation, validation, governance, or inherited context",
+      "sha256": "3dfb1ce7245b2fc6496fcced27faf26411b81f2a4aeecaf83596d1459511e795"
+    },
+    {
+      "path": "docs/operations/sprint-003-product-owner-integration-decision.json",
+      "purpose": "S004 scope, implementation, validation, governance, or inherited context",
+      "sha256": "6b4409fbd9408ee5d5fbe5f3c5f9c5ec336dc48b7abdf1351b70df63bc435765"
+    }
+  ],
+  "persistence": {
+    "state": "remote",
+    "revision": 1
+  }
+}
