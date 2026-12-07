@@ -1,0 +1,184 @@
+{
+  "acceptance_refs": [],
+  "authorized_scope": [
+    "Registrar las decisiones accepted del Product Owner para los 15 vínculos task/criterio S001 mediante reviews canónicas append-only.",
+    "Squash-mergear PR #1 y publicar tag/release PipelineForge Foundation v0.1.0 con el wheel verificado.",
+    "Actualizar main local y remoto, verificar README bilingüe, recursos visuales, tag y bytes del asset publicado.",
+    "Actualizar documentación de release y CACCP con el resultado real. No modificar funcionalidad, G3 ni transiciones; no iniciar Professional Edition.",
+    "Presupuesto adicional USD 0; no ejecutar GitHub Actions."
+  ],
+  "blockers": [
+    {
+      "id": "DEF-001/DEF-002",
+      "owner": "SpecForge maintainer / Product Owner",
+      "recovery": "Usar una corrección oficial de SpecForge y apendar transiciones válidas de S001 sin reescribir el historial ni cambiar la review/G3 histórica.",
+      "summary": "Cierre administrativo de S001 y G3 permanece bloqueado; no afecta la publicación autorizada de Foundation."
+    }
+  ],
+  "changes": [
+    {
+      "path": "docs/releases/v0.1.0.md",
+      "summary": "Actualizadas las notas desde draft al release publicado, SHA, tag, asset y estado administrativo."
+    },
+    {
+      "path": "docs/operations/release-checklist.md",
+      "summary": "Registrados merge, reviews, excepción, release y reconciliación todavía pendiente."
+    },
+    {
+      "path": ".specforge/records/reviews",
+      "summary": "Tres reviews canónicas accepted para los 15 vínculos task/criterio."
+    }
+  ],
+  "checkpoint_id": "chk-2940442d3506",
+  "constraints": [
+    "Presupuesto adicional USD 0.",
+    "S001 no se declara cerrado; G3 permanece BLOCKED; no se fabrican transiciones.",
+    "No ejecutar GitHub Actions ni modificar SpecForge.",
+    "No modificar código funcional ni iniciar Professional Edition.",
+    "No repetir pruebas exitosas sin cambios que lo justifiquen."
+  ],
+  "created_at": "2026-12-07T07:00:54Z",
+  "decision_refs": [],
+  "evidence": [
+    {
+      "kind": "review",
+      "path": ".specforge/records/reviews/REV-S001-CORE-PO-r1.json",
+      "result": "passed",
+      "summary": "CORE accepted por Product Owner mediante registro canónico."
+    },
+    {
+      "kind": "review",
+      "path": ".specforge/records/reviews/REV-S001-OUTPUTS-PO-r1.json",
+      "result": "passed",
+      "summary": "OUTPUTS accepted por Product Owner mediante registro canónico."
+    },
+    {
+      "kind": "review",
+      "path": ".specforge/records/reviews/REV-S001-VALIDATION-PO-r1.json",
+      "result": "passed",
+      "summary": "VALIDATION accepted por Product Owner mediante registro canónico."
+    },
+    {
+      "kind": "command",
+      "path": "docs/operations/release-checklist.md",
+      "result": "passed",
+      "summary": "PR #1 squash-merged en 0bb40a4b87197994167edad8c2000b6ca24ced7a; main actualizado y assets presentes."
+    },
+    {
+      "kind": "artifact",
+      "path": "docs/releases/v0.1.0.md",
+      "result": "passed",
+      "summary": "GitHub Release estable publicado; wheel 34,691 bytes descargado y SHA-256 coincide con el build preparado."
+    },
+    {
+      "kind": "artifact",
+      "path": "docs/operations/sprint-001-g3-preclose-result.json",
+      "result": "pending",
+      "summary": "Excepción publicada; S001 no se declara cerrado y G3 no se modifica, sigue BLOCKED."
+    }
+  ],
+  "git": {
+    "branch": "main",
+    "context_commit": "0bb40a4b87197994167edad8c2000b6ca24ced7a",
+    "detached": false,
+    "unpersisted_paths": [
+      "docs/operations/release-checklist.md",
+      "docs/releases/v0.1.0.md"
+    ],
+    "working_tree": "dirty"
+  },
+  "next_action": "La publicación Foundation v0.1.0 está completa. Mantener S001/G3 tal como quedaron y esperar una corrección oficial de SpecForge para reconciliación administrativa; no iniciar Professional Edition sin autorización separada.",
+  "non_persisted_information": [],
+  "objective": "Persistir la publicación de PipelineForge Foundation v0.1.0 y dejar S001/G3 en su estado administrativo real, pendiente de reconciliación con SpecForge.",
+  "pending": [
+    {
+      "owner": "SpecForge maintainer / Product Owner",
+      "phase": "post-release administrative reconciliation",
+      "summary": "Resolver DEF-001 y DEF-002 en una versión oficial de SpecForge y reconciliar S001 sin alterar la historia ni declarar estados retroactivamente."
+    },
+    {
+      "owner": "Product Owner",
+      "phase": "future roadmap",
+      "summary": "Professional Edition no iniciada; requiere autorización y planificación separadas."
+    }
+  ],
+  "persistence": {
+    "revision": 1,
+    "state": "local"
+  },
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "references": [
+    {
+      "path": "docs/releases/v0.1.0.md",
+      "purpose": "notas definitivas de release Foundation v0.1.0",
+      "sha256": "513a30e2dcc6aa386fc4aecbe144049d456a519e19e1f72ac7cfa9cac1643e7d"
+    },
+    {
+      "path": "docs/operations/release-checklist.md",
+      "purpose": "lista de release y excepción administrativa",
+      "sha256": "ea420bf1c4e63906702ab0aed51747271c0eb5df45c80518ed75980f3bcb6368"
+    },
+    {
+      "path": "docs/operations/sprint-001-g3-preclose-result.json",
+      "purpose": "G3 permanece BLOCKED sin modificación",
+      "sha256": "8b58cd4402f84bf128f535d1b15fd645c435c852582a475cd1befc4d8e8f50dd"
+    },
+    {
+      "path": "docs/operations/sprint-001-transition-lifecycle-blocker.md",
+      "purpose": "reconciliación DEF-001/DEF-002 pendiente",
+      "sha256": "fbc98a65af5798589fadae90b84bc3809789ea7850941dbdce98b9f295ecf20e"
+    },
+    {
+      "path": "docs/operations/sprint-001-validation.json",
+      "purpose": "evidencia técnica existente, sin repetir suite",
+      "sha256": "784cf2d441ac716129f287b499f01283381f7b631b5e68cb921cf2e4a33c933a"
+    },
+    {
+      "path": "docs/operations/package-build.json",
+      "purpose": "construcción y digest reportados del wheel",
+      "sha256": "35d139e6139229d1dfe71ca9968069864292d418e850d6331167f798b7d598e3"
+    },
+    {
+      "path": ".specforge/records/reviews/REV-S001-CORE-PO-r1.json",
+      "purpose": "review canonical CORE accepted",
+      "sha256": "fb0ef4f7e7ac8938bc150595f286a47c13e29cddefab40d09eaa376e7294929a"
+    },
+    {
+      "path": ".specforge/records/reviews/REV-S001-OUTPUTS-PO-r1.json",
+      "purpose": "review canonical OUTPUTS accepted",
+      "sha256": "e8ffc42293930ca08b58dd93683aa0464daa6520a64809b7c19d6defcae6cd93"
+    },
+    {
+      "path": ".specforge/records/reviews/REV-S001-VALIDATION-PO-r1.json",
+      "purpose": "review canonical VALIDATION accepted",
+      "sha256": "1cae4d16f7fc4d0d6d404427ade2a45190901e85f391191261e50965d027bff6"
+    },
+    {
+      "path": "README.md",
+      "purpose": "portada del producto en español",
+      "sha256": "d0c6c2a9b935b32613ab071da827fc4caa54fdc8dfe9af4cef4cbfd763334fbe"
+    },
+    {
+      "path": "README.en.md",
+      "purpose": "portada del producto en inglés",
+      "sha256": "dfdf5885febab9eecce1e51c151312fc54c77461e1d71385b58331cbed58e317"
+    },
+    {
+      "path": "docs/operations/sprint-001-acceptance-matrix.json",
+      "purpose": "trazabilidad de los 15 vínculos aceptados",
+      "sha256": "4a79205111263bd1821b30536258bf6252424b3027637c32029b81f0db88028c"
+    }
+  ],
+  "schema_version": "1.0",
+  "session": {
+    "actor_role": "implementer",
+    "session_id": "pipelineforge-foundation-v010-publication"
+  },
+  "sprint": {
+    "id": "S001",
+    "task_id": null
+  }
+}
