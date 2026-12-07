@@ -1310,7 +1310,574 @@
       }
     }
   ],
-  "transition_events": [],
+  "transition_events": [
+    {
+      "schema_version": "1.0.0",
+      "event_id": "EVT-S000-SPRINT-PLANNED",
+      "entity_type": "sprint",
+      "entity_id": "S000",
+      "sprint_id": "S000",
+      "sequence": 1,
+      "from_state": "proposed",
+      "to_state": "planned",
+      "actor": {
+        "identity": "Product Owner",
+        "role": "product_owner"
+      },
+      "recorded_by": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "occurred_at": "2026-12-07T01:54:08Z",
+      "reason": "Aplicación autorizada del lifecycle canónico S000, transición proposed -> planned, con evidencia vigente.",
+      "plan_revision": 3,
+      "scope_revision": "SCOPE-r1",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+      "evidence_refs": [],
+      "approval_reference": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "event_id": "EVT-S000-SPRINT-APPROVED",
+      "entity_type": "sprint",
+      "entity_id": "S000",
+      "sprint_id": "S000",
+      "sequence": 2,
+      "from_state": "planned",
+      "to_state": "approved",
+      "actor": {
+        "identity": "Product Owner",
+        "role": "product_owner"
+      },
+      "recorded_by": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "occurred_at": "2026-12-07T01:54:09Z",
+      "reason": "Aplicación autorizada del lifecycle canónico S000, transición planned -> approved, con evidencia vigente.",
+      "plan_revision": 3,
+      "scope_revision": "SCOPE-r1",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+      "evidence_refs": [],
+      "approval_reference": "docs/operations/authorization-sprint-000.json"
+    },
+    {
+      "schema_version": "1.0.0",
+      "event_id": "EVT-S000-SPRINT-ACTIVE",
+      "entity_type": "sprint",
+      "entity_id": "S000",
+      "sprint_id": "S000",
+      "sequence": 3,
+      "from_state": "approved",
+      "to_state": "active",
+      "actor": {
+        "identity": "Product Owner",
+        "role": "product_owner"
+      },
+      "recorded_by": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "occurred_at": "2026-12-07T01:54:10Z",
+      "reason": "Aplicación autorizada del lifecycle canónico S000, transición approved -> active, con evidencia vigente.",
+      "plan_revision": 3,
+      "scope_revision": "SCOPE-r1",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+      "evidence_refs": [],
+      "approval_reference": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "event_id": "EVT-S000-EVD-DISCOVERY-ACCEPTED",
+      "entity_type": "evidence",
+      "entity_id": "EVD-S000-DISCOVERY",
+      "sprint_id": "S000",
+      "sequence": 1,
+      "from_state": "submitted",
+      "to_state": "accepted",
+      "actor": {
+        "identity": "Product Owner",
+        "role": "reviewer"
+      },
+      "recorded_by": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "occurred_at": "2026-12-07T01:54:11Z",
+      "reason": "Aplicación autorizada del lifecycle canónico S000, transición submitted -> accepted, con evidencia vigente.",
+      "plan_revision": 3,
+      "scope_revision": "SCOPE-r1",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+      "evidence_refs": [
+        {
+          "id": "EVD-S000-DISCOVERY",
+          "revision": 1
+        }
+      ],
+      "approval_reference": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "event_id": "EVT-S000-REV-DISCOVERY-ACCEPTED",
+      "entity_type": "review",
+      "entity_id": "REV-S000-DISCOVERY-PO",
+      "sprint_id": "S000",
+      "sequence": 1,
+      "from_state": "submitted",
+      "to_state": "accepted",
+      "actor": {
+        "identity": "Product Owner",
+        "role": "reviewer"
+      },
+      "recorded_by": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "occurred_at": "2026-12-07T01:54:12Z",
+      "reason": "Aplicación autorizada del lifecycle canónico S000, transición submitted -> accepted, con evidencia vigente.",
+      "plan_revision": 3,
+      "scope_revision": "SCOPE-r1",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+      "evidence_refs": [
+        {
+          "id": "REV-S000-DISCOVERY-PO",
+          "revision": 1
+        },
+        {
+          "id": "EVD-S000-DISCOVERY",
+          "revision": 1
+        }
+      ],
+      "approval_reference": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "event_id": "EVT-S000-EVD-ARCHITECTURE-ACCEPTED",
+      "entity_type": "evidence",
+      "entity_id": "EVD-S000-ARCHITECTURE",
+      "sprint_id": "S000",
+      "sequence": 1,
+      "from_state": "submitted",
+      "to_state": "accepted",
+      "actor": {
+        "identity": "Product Owner",
+        "role": "reviewer"
+      },
+      "recorded_by": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "occurred_at": "2026-12-07T01:54:13Z",
+      "reason": "Aplicación autorizada del lifecycle canónico S000, transición submitted -> accepted, con evidencia vigente.",
+      "plan_revision": 3,
+      "scope_revision": "SCOPE-r1",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+      "evidence_refs": [
+        {
+          "id": "EVD-S000-ARCHITECTURE",
+          "revision": 2
+        }
+      ],
+      "approval_reference": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "event_id": "EVT-S000-REV-ARCHITECTURE-ACCEPTED",
+      "entity_type": "review",
+      "entity_id": "REV-S000-ARCHITECTURE-PO",
+      "sprint_id": "S000",
+      "sequence": 1,
+      "from_state": "submitted",
+      "to_state": "accepted",
+      "actor": {
+        "identity": "Product Owner",
+        "role": "reviewer"
+      },
+      "recorded_by": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "occurred_at": "2026-12-07T01:54:14Z",
+      "reason": "Aplicación autorizada del lifecycle canónico S000, transición submitted -> accepted, con evidencia vigente.",
+      "plan_revision": 3,
+      "scope_revision": "SCOPE-r1",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+      "evidence_refs": [
+        {
+          "id": "REV-S000-ARCHITECTURE-PO",
+          "revision": 1
+        },
+        {
+          "id": "EVD-S000-ARCHITECTURE",
+          "revision": 2
+        }
+      ],
+      "approval_reference": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "event_id": "EVT-TASK-S000-DISCOVERY-READY",
+      "entity_type": "task",
+      "entity_id": "TASK-S000-DISCOVERY",
+      "sprint_id": "S000",
+      "sequence": 1,
+      "from_state": "proposed",
+      "to_state": "ready",
+      "actor": {
+        "identity": "Product Owner",
+        "role": "product_owner"
+      },
+      "recorded_by": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "occurred_at": "2026-12-07T01:54:15Z",
+      "reason": "Aplicación autorizada del lifecycle canónico S000, transición proposed -> ready, con evidencia vigente.",
+      "plan_revision": 3,
+      "scope_revision": "SCOPE-r1",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+      "evidence_refs": [],
+      "approval_reference": "docs/operations/authorization-sprint-000.json"
+    },
+    {
+      "schema_version": "1.0.0",
+      "event_id": "EVT-TASK-S000-DISCOVERY-START",
+      "entity_type": "task",
+      "entity_id": "TASK-S000-DISCOVERY",
+      "sprint_id": "S000",
+      "sequence": 2,
+      "from_state": "ready",
+      "to_state": "in_progress",
+      "actor": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "recorded_by": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "occurred_at": "2026-12-07T01:54:16Z",
+      "reason": "Aplicación autorizada del lifecycle canónico S000, transición ready -> in_progress, con evidencia vigente.",
+      "plan_revision": 3,
+      "scope_revision": "SCOPE-r1",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+      "evidence_refs": [],
+      "approval_reference": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "event_id": "EVT-TASK-S000-DISCOVERY-REVIEW",
+      "entity_type": "task",
+      "entity_id": "TASK-S000-DISCOVERY",
+      "sprint_id": "S000",
+      "sequence": 3,
+      "from_state": "in_progress",
+      "to_state": "review",
+      "actor": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "recorded_by": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "occurred_at": "2026-12-07T01:54:17Z",
+      "reason": "Aplicación autorizada del lifecycle canónico S000, transición in_progress -> review, con evidencia vigente.",
+      "plan_revision": 3,
+      "scope_revision": "SCOPE-r1",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+      "evidence_refs": [
+        {
+          "id": "EVD-S000-DISCOVERY",
+          "revision": 1
+        }
+      ],
+      "approval_reference": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "event_id": "EVT-TASK-S000-DISCOVERY-ACCEPTED",
+      "entity_type": "task",
+      "entity_id": "TASK-S000-DISCOVERY",
+      "sprint_id": "S000",
+      "sequence": 4,
+      "from_state": "review",
+      "to_state": "accepted",
+      "actor": {
+        "identity": "Product Owner",
+        "role": "reviewer"
+      },
+      "recorded_by": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "occurred_at": "2026-12-07T01:54:18Z",
+      "reason": "Aplicación autorizada del lifecycle canónico S000, transición review -> accepted, con evidencia vigente.",
+      "plan_revision": 3,
+      "scope_revision": "SCOPE-r1",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+      "evidence_refs": [
+        {
+          "id": "EVD-S000-DISCOVERY",
+          "revision": 1
+        },
+        {
+          "id": "REV-S000-DISCOVERY-PO",
+          "revision": 1
+        }
+      ],
+      "approval_reference": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "event_id": "EVT-TASK-S000-ARCHITECTURE-READY",
+      "entity_type": "task",
+      "entity_id": "TASK-S000-ARCHITECTURE",
+      "sprint_id": "S000",
+      "sequence": 1,
+      "from_state": "proposed",
+      "to_state": "ready",
+      "actor": {
+        "identity": "Product Owner",
+        "role": "product_owner"
+      },
+      "recorded_by": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "occurred_at": "2026-12-07T01:54:19Z",
+      "reason": "Aplicación autorizada del lifecycle canónico S000, transición proposed -> ready, con evidencia vigente.",
+      "plan_revision": 3,
+      "scope_revision": "SCOPE-r1",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+      "evidence_refs": [],
+      "approval_reference": "docs/operations/authorization-sprint-000.json"
+    },
+    {
+      "schema_version": "1.0.0",
+      "event_id": "EVT-TASK-S000-ARCHITECTURE-START",
+      "entity_type": "task",
+      "entity_id": "TASK-S000-ARCHITECTURE",
+      "sprint_id": "S000",
+      "sequence": 2,
+      "from_state": "ready",
+      "to_state": "in_progress",
+      "actor": {
+        "identity": "Codex",
+        "role": "architect"
+      },
+      "recorded_by": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "occurred_at": "2026-12-07T01:54:20Z",
+      "reason": "Aplicación autorizada del lifecycle canónico S000, transición ready -> in_progress, con evidencia vigente.",
+      "plan_revision": 3,
+      "scope_revision": "SCOPE-r1",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+      "evidence_refs": [],
+      "approval_reference": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "event_id": "EVT-TASK-S000-ARCHITECTURE-REVIEW",
+      "entity_type": "task",
+      "entity_id": "TASK-S000-ARCHITECTURE",
+      "sprint_id": "S000",
+      "sequence": 3,
+      "from_state": "in_progress",
+      "to_state": "review",
+      "actor": {
+        "identity": "Codex",
+        "role": "architect"
+      },
+      "recorded_by": {
+        "identity": "Codex",
+        "role": "architect"
+      },
+      "occurred_at": "2026-12-07T01:54:21Z",
+      "reason": "Aplicación autorizada del lifecycle canónico S000, transición in_progress -> review, con evidencia vigente.",
+      "plan_revision": 3,
+      "scope_revision": "SCOPE-r1",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+      "evidence_refs": [
+        {
+          "id": "EVD-S000-ARCHITECTURE",
+          "revision": 2
+        }
+      ],
+      "approval_reference": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "event_id": "EVT-TASK-S000-ARCHITECTURE-ACCEPTED",
+      "entity_type": "task",
+      "entity_id": "TASK-S000-ARCHITECTURE",
+      "sprint_id": "S000",
+      "sequence": 4,
+      "from_state": "review",
+      "to_state": "accepted",
+      "actor": {
+        "identity": "Product Owner",
+        "role": "reviewer"
+      },
+      "recorded_by": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "occurred_at": "2026-12-07T01:54:22Z",
+      "reason": "Aplicación autorizada del lifecycle canónico S000, transición review -> accepted, con evidencia vigente.",
+      "plan_revision": 3,
+      "scope_revision": "SCOPE-r1",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+      "evidence_refs": [
+        {
+          "id": "EVD-S000-ARCHITECTURE",
+          "revision": 2
+        },
+        {
+          "id": "REV-S000-ARCHITECTURE-PO",
+          "revision": 1
+        }
+      ],
+      "approval_reference": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "event_id": "EVT-S000-SPRINT-REVIEW",
+      "entity_type": "sprint",
+      "entity_id": "S000",
+      "sprint_id": "S000",
+      "sequence": 4,
+      "from_state": "active",
+      "to_state": "review",
+      "actor": {
+        "identity": "Product Owner",
+        "role": "reviewer"
+      },
+      "recorded_by": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "occurred_at": "2026-12-07T01:54:23Z",
+      "reason": "Aplicación autorizada del lifecycle canónico S000, transición active -> review, con evidencia vigente.",
+      "plan_revision": 3,
+      "scope_revision": "SCOPE-r1",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+      "evidence_refs": [],
+      "approval_reference": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "event_id": "EVT-S000-SPRINT-ACCEPTED",
+      "entity_type": "sprint",
+      "entity_id": "S000",
+      "sprint_id": "S000",
+      "sequence": 5,
+      "from_state": "review",
+      "to_state": "accepted",
+      "actor": {
+        "identity": "Product Owner",
+        "role": "reviewer"
+      },
+      "recorded_by": {
+        "identity": "Codex",
+        "role": "implementer"
+      },
+      "occurred_at": "2026-12-07T01:54:24Z",
+      "reason": "Aplicación autorizada del lifecycle canónico S000, transición review -> accepted, con evidencia vigente.",
+      "plan_revision": 3,
+      "scope_revision": "SCOPE-r1",
+      "project": {
+        "id": "pipelineforge",
+        "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+      },
+      "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+      "evidence_refs": [
+        {
+          "id": "EVD-S000-DISCOVERY",
+          "revision": 1
+        },
+        {
+          "id": "REV-S000-DISCOVERY-PO",
+          "revision": 1
+        },
+        {
+          "id": "EVD-S000-ARCHITECTURE",
+          "revision": 2
+        },
+        {
+          "id": "REV-S000-ARCHITECTURE-PO",
+          "revision": 1
+        }
+      ],
+      "approval_reference": null
+    }
+  ],
   "scope_revisions": [],
   "resource_records": [],
   "blockers": [],

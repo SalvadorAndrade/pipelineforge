@@ -1,0 +1,38 @@
+{
+  "actor": {
+    "identity": "Product Owner",
+    "role": "reviewer"
+  },
+  "approval_reference": null,
+  "entity_id": "TASK-S000-ARCHITECTURE",
+  "entity_type": "task",
+  "event_id": "EVT-TASK-S000-ARCHITECTURE-ACCEPTED",
+  "evidence_refs": [
+    {
+      "id": "EVD-S000-ARCHITECTURE",
+      "revision": 2
+    },
+    {
+      "id": "REV-S000-ARCHITECTURE-PO",
+      "revision": 1
+    }
+  ],
+  "from_state": "review",
+  "occurred_at": "2026-12-07T01:54:22Z",
+  "plan_revision": 3,
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "reason": "Aplicación autorizada del lifecycle canónico S000, transición review -> accepted, con evidencia vigente.",
+  "recorded_by": {
+    "identity": "Codex",
+    "role": "implementer"
+  },
+  "schema_version": "1.0.0",
+  "scope_revision": "SCOPE-r1",
+  "sequence": 4,
+  "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+  "sprint_id": "S000",
+  "to_state": "accepted"
+}

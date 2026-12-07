@@ -1,0 +1,34 @@
+{
+  "actor": {
+    "identity": "Codex",
+    "role": "implementer"
+  },
+  "approval_reference": null,
+  "entity_id": "TASK-S000-DISCOVERY",
+  "entity_type": "task",
+  "event_id": "EVT-TASK-S000-DISCOVERY-REVIEW",
+  "evidence_refs": [
+    {
+      "id": "EVD-S000-DISCOVERY",
+      "revision": 1
+    }
+  ],
+  "from_state": "in_progress",
+  "occurred_at": "2026-12-07T01:54:17Z",
+  "plan_revision": 3,
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "reason": "Aplicación autorizada del lifecycle canónico S000, transición in_progress -> review, con evidencia vigente.",
+  "recorded_by": {
+    "identity": "Codex",
+    "role": "implementer"
+  },
+  "schema_version": "1.0.0",
+  "scope_revision": "SCOPE-r1",
+  "sequence": 3,
+  "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+  "sprint_id": "S000",
+  "to_state": "review"
+}

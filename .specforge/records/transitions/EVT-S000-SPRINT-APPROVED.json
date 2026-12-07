@@ -1,0 +1,29 @@
+{
+  "actor": {
+    "identity": "Product Owner",
+    "role": "product_owner"
+  },
+  "approval_reference": "docs/operations/authorization-sprint-000.json",
+  "entity_id": "S000",
+  "entity_type": "sprint",
+  "event_id": "EVT-S000-SPRINT-APPROVED",
+  "evidence_refs": [],
+  "from_state": "planned",
+  "occurred_at": "2026-12-07T01:54:09Z",
+  "plan_revision": 3,
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "reason": "Aplicación autorizada del lifecycle canónico S000, transición planned -> approved, con evidencia vigente.",
+  "recorded_by": {
+    "identity": "Codex",
+    "role": "implementer"
+  },
+  "schema_version": "1.0.0",
+  "scope_revision": "SCOPE-r1",
+  "sequence": 2,
+  "source_commit": "0bc76f93fcf1ed171acc8931ccb740e75f8ffb8d",
+  "sprint_id": "S000",
+  "to_state": "approved"
+}
