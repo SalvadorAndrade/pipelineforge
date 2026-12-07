@@ -1,0 +1,214 @@
+{
+  "checkpoint_id": "chk-eeaf74b5c8f2",
+  "schema_version": "1.0",
+  "created_at": "2026-12-07T19:09:36Z",
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "session": {
+    "session_id": "pipelineforge-s004-draft-pr",
+    "actor_role": "implementer"
+  },
+  "sprint": {
+    "id": "S004",
+    "task_id": null
+  },
+  "objective": "Persist the published S004 Draft PR state for independent architectural review.",
+  "authorized_scope": [
+    "Implement S004 project configuration and publish the branch in an independent Draft PR.",
+    "No merge, tag/release, S005, workflows, deployment, infrastructure, new providers, or additional spend.",
+    "Do not change SpecForge, G3, or historical canonical sprint transitions."
+  ],
+  "decision_refs": [
+    "docs/operations/sprint-004-authorization.json",
+    "docs/operations/sprint-003-product-owner-integration-decision.json"
+  ],
+  "acceptance_refs": [
+    "docs/planning/sprint-004-project-configuration.md",
+    "docs/operations/sprint-004-validation.json"
+  ],
+  "constraints": [
+    "Budget USD 0.",
+    "S003 CA-S003-03 remains partial; stable v0.2.0 is blocked pending empirical host discovery and invocation.",
+    "DEF-001/DEF-002 and G3 historical state remain unchanged.",
+    "Analysis and proposal remain read-only against target repositories; no proposals applied.",
+    "Do not merge, tag/release, or start S005."
+  ],
+  "git": {
+    "branch": "feature/sprint-004-project-configuration",
+    "context_commit": "ebe93308c668a13455499efa30f21ce1d95e0bac",
+    "remote_head_at_checkpoint": "ebe93308c668a13455499efa30f21ce1d95e0bac",
+    "base": "main at c590c5b102f19a70253f9e1f0422b569cd9187a4",
+    "detached": false,
+    "working_tree": "clean before this CACCP update",
+    "unpersisted_paths": []
+  },
+  "changes": [
+    {
+      "path": "docs/operations/sprint-004-validation.json",
+      "summary": "Records acceptance criteria and validation results; wheel build limitation is disclosed."
+    },
+    {
+      "path": ".specforge/context/handoffs/hof-a77d86a5dfce.json",
+      "summary": "Architect handoff points to the open Draft PR #3 and outstanding review/limitations."
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "pull_request",
+      "path": "https://github.com/SalvadorAndrade/pipelineforge/pull/3",
+      "result": "open_draft",
+      "summary": "PR #3 is open as Draft, base main, head feature/sprint-004-project-configuration at ebe93308c668a13455499efa30f21ce1d95e0bac."
+    },
+    {
+      "kind": "command",
+      "path": "docs/operations/sprint-004-validation.json",
+      "result": "passed",
+      "summary": "32 tests passed, synthetic independent repository smoke passed, no configured Actions workflows, and no workflow execution."
+    },
+    {
+      "kind": "security",
+      "path": "docs/operations/sprint-004-validation.json",
+      "result": "passed",
+      "summary": "Changed files passed the credential-pattern scan."
+    }
+  ],
+  "blockers": [
+    {
+      "id": "SPEC-FORGE-CLI-UNAVAILABLE",
+      "owner": "Environment",
+      "summary": "SpecForge CLI is unavailable in this environment; repository CACCP record shape is preserved but no canonical transition was attempted."
+    },
+    {
+      "id": "DEF-001/DEF-002",
+      "owner": "SpecForge maintainer",
+      "summary": "Administrative defects remain pending official repair."
+    },
+    {
+      "id": "S003-CA-S003-03",
+      "owner": "Authorized Codex/Claude host validation",
+      "summary": "Live Skill discovery/invocation remains unverified."
+    },
+    {
+      "id": "S004-WHEEL-EMPIRICAL",
+      "owner": "Release preparation",
+      "summary": "Wheel contents were not inspected because setuptools.build_meta is unavailable; verify before any package release."
+    }
+  ],
+  "pending": [
+    {
+      "owner": "Independent architect",
+      "phase": "PR #3 review",
+      "summary": "Review architecture and implementation; this handoff does not claim S004 acceptance or authorize merge."
+    },
+    {
+      "owner": "Release preparation",
+      "phase": "before distribution",
+      "summary": "Build and inspect wheel contents in a controlled environment with the approved build backend."
+    },
+    {
+      "owner": "SpecForge maintainer",
+      "phase": "future administrative reconciliation",
+      "summary": "Reconcile DEF-001/DEF-002 via official append-only transitions without rewriting history."
+    }
+  ],
+  "non_persisted_information": [],
+  "next_action": "Conduct independent review on Draft PR #3; keep it Draft and do not merge, release, or start S005.",
+  "references": [
+    {
+      "path": "docs/planning/sprint-004-project-configuration.md",
+      "purpose": "S004 source, acceptance evidence, authorization, or preceding CACCP state",
+      "sha256": "9fb0a2b862d7f8d859a01e7ae48daf835f9d7b69e730c6c449a8d1b7cbf0740f"
+    },
+    {
+      "path": "docs/operations/sprint-004-authorization.json",
+      "purpose": "S004 source, acceptance evidence, authorization, or preceding CACCP state",
+      "sha256": "1430d79c0dc94a6192c41f3948945fee5f0b2eec7a23a21a0e7d077a26496973"
+    },
+    {
+      "path": "docs/operations/sprint-004-validation.json",
+      "purpose": "S004 source, acceptance evidence, authorization, or preceding CACCP state",
+      "sha256": "619083e3eadc32e5eba207de727d4f235c2e1f0900c60245e732daab943eb052"
+    },
+    {
+      "path": "docs/configuration.md",
+      "purpose": "S004 source, acceptance evidence, authorization, or preceding CACCP state",
+      "sha256": "c8e4ee45dc7badb67a0fb6d7be69133a0c5416c57ad2984190a9e226dc8a4607"
+    },
+    {
+      "path": "docs/configuration.en.md",
+      "purpose": "S004 source, acceptance evidence, authorization, or preceding CACCP state",
+      "sha256": "c857005735f5722f75e9e3a153594d00e965cbb39c8f38cbe2be43342ab5a0ce"
+    },
+    {
+      "path": "examples/pipelineforge.yaml",
+      "purpose": "S004 source, acceptance evidence, authorization, or preceding CACCP state",
+      "sha256": "9837b3e9b95608580c19a2f57b00cbff51772472ed87768f9c5d75cd9f7a859d"
+    },
+    {
+      "path": "README.md",
+      "purpose": "S004 source, acceptance evidence, authorization, or preceding CACCP state",
+      "sha256": "7c4d17cc78ab6ca11f081c52e26cd9121ab52ac4cf744ac344d6d0df6e34388d"
+    },
+    {
+      "path": "README.en.md",
+      "purpose": "S004 source, acceptance evidence, authorization, or preceding CACCP state",
+      "sha256": "801c7eeb2d5fdc299a0874a6f9ccddb73176b10b306f820fc0ddcd30415ab086"
+    },
+    {
+      "path": "skills/pipelineforge/SKILL.md",
+      "purpose": "S004 source, acceptance evidence, authorization, or preceding CACCP state",
+      "sha256": "71b80123b5cde8f6f790d27d6484e03007d756be50e667c3a0a2d59b40db9506"
+    },
+    {
+      "path": "src/pipelineforge/project_config.py",
+      "purpose": "S004 source, acceptance evidence, authorization, or preceding CACCP state",
+      "sha256": "de80208bf024c9548a12b9a64736b350ec69faa1ebc0dad3aa6af06ed033a805"
+    },
+    {
+      "path": "src/pipelineforge/data/config/pipelineforge.schema.v1.json",
+      "purpose": "S004 source, acceptance evidence, authorization, or preceding CACCP state",
+      "sha256": "767ad0722aa211059f5ea0d4ed5c498a270da28123f0f4f86e92b8998954c5b3"
+    },
+    {
+      "path": "src/pipelineforge/cli.py",
+      "purpose": "S004 source, acceptance evidence, authorization, or preceding CACCP state",
+      "sha256": "76e173c3bdc51d9bd00c9be9f2c5e63a25dbb72a1ea01848cbbb8f4661d02046"
+    },
+    {
+      "path": "src/pipelineforge/analysis.py",
+      "purpose": "S004 source, acceptance evidence, authorization, or preceding CACCP state",
+      "sha256": "6e7b589cdf692426cfa36ac68ce534e377d8a6a812c0c850b601ceab820c30e2"
+    },
+    {
+      "path": "src/pipelineforge/management.py",
+      "purpose": "S004 source, acceptance evidence, authorization, or preceding CACCP state",
+      "sha256": "15a2c4f8b9c831fb295d563fd4d52a1c14d64c24468fd6c3c95c21ba5c205961"
+    },
+    {
+      "path": "tests/test_project_config.py",
+      "purpose": "S004 source, acceptance evidence, authorization, or preceding CACCP state",
+      "sha256": "76b1752f94d41926719d04cc3e2afe420d2eeea6034523528ab67527e0a2f66e"
+    },
+    {
+      "path": "pyproject.toml",
+      "purpose": "S004 source, acceptance evidence, authorization, or preceding CACCP state",
+      "sha256": "638adef7199eee3551579d75ccd39be22bcd1e69dde0dd50d409039308e81a0f"
+    },
+    {
+      "path": ".specforge/context/checkpoints/chk-6a72f43992ca.json",
+      "purpose": "S004 source, acceptance evidence, authorization, or preceding CACCP state",
+      "sha256": "63dd25ed9552acc61f65639dcf4f8f75ef9918797ac12b058960c82b862ece4f"
+    },
+    {
+      "path": ".specforge/context/handoffs/hof-51640ad29576.json",
+      "purpose": "S004 source, acceptance evidence, authorization, or preceding CACCP state",
+      "sha256": "6caec3c17924ff9030130547c66534fa882c1fa9577c38d820c4caa7bcaa0147"
+    }
+  ],
+  "persistence": {
+    "state": "remote",
+    "revision": 1
+  }
+}
