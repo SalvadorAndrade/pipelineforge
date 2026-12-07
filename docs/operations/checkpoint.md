@@ -4,11 +4,11 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Identity and Git
 
-- Checkpoint: `chk-2940442d3506` (schema 1.0).
-- Created (UTC): `2026-12-07T07:00:54Z`.
+- Checkpoint: `chk-624d657909c4` (schema 1.0).
+- Created (UTC): `2026-12-07T07:02:57Z`.
 - Project: `pipelineforge`; repository: `https://github.com/SalvadorAndrade/pipelineforge.git`.
-- Branch: `main`; context commit: `0bb40a4b87197994167edad8c2000b6ca24ced7a`.
-- Working tree at capture: `dirty`.
+- Branch: `main`; context commit: `d03466439ad5fe2422043ffc9a7dc54986603c90`.
+- Working tree at capture: `clean`.
 - Commit containing this checkpoint is derived from Git after the artifact is committed; it is not embedded here.
 - Persistence: `local`; local revision `1`.
 
@@ -42,7 +42,6 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 - `docs/releases/v0.1.0.md` — Actualizadas las notas desde draft al release publicado, SHA, tag, asset y estado administrativo.
 - `docs/operations/release-checklist.md` — Registrados merge, reviews, excepción, release y reconciliación todavía pendiente.
 - `.specforge/records/reviews` — Tres reviews canónicas accepted para los 15 vínculos task/criterio.
-- At capture, unpersisted paths: `docs/operations/release-checklist.md`, `docs/releases/v0.1.0.md`.
 
 ## Blockers and pending work
 

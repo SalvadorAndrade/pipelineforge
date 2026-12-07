@@ -1,0 +1,81 @@
+{
+  "allowed_operations": [],
+  "authorized_scope": [
+    "Registrar las decisiones accepted del Product Owner para los 15 vínculos task/criterio S001 mediante reviews canónicas append-only.",
+    "Squash-mergear PR #1 y publicar tag/release PipelineForge Foundation v0.1.0 con el wheel verificado.",
+    "Actualizar main local y remoto, verificar README bilingüe, recursos visuales, tag y bytes del asset publicado.",
+    "Actualizar documentación de release y CACCP con el resultado real. No modificar funcionalidad, G3 ni transiciones; no iniciar Professional Edition.",
+    "Presupuesto adicional USD 0; no ejecutar GitHub Actions."
+  ],
+  "blockers": [
+    "La reconciliación administrativa S001 permanece pendiente hasta que SpecForge corrija oficialmente DEF-001 y DEF-002."
+  ],
+  "completed": [
+    "Reviews canónicas del Product Owner accepted para CORE, OUTPUTS y VALIDATION; 15 vínculos task/criterio.",
+    "PR #1 squash-merged: 0bb40a4b87197994167edad8c2000b6ca24ced7a.",
+    "Local main y origin/main avanzados al commit de squash antes del registro final; README bilingual y 26 recursos verificados.",
+    "Tag v0.1.0 apunta al merge commit; GitHub Release estable publicado con el wheel verificado de 34,691 bytes y SHA-256 documentado.",
+    "No se ejecutaron GitHub Actions ni pruebas nuevas de producto; documentación de release y checklist actualizadas."
+  ],
+  "constraints": [
+    "S001 no se declara cerrado; G3 permanece BLOCKED.",
+    "No alterar las transiciones/evidencias históricas ni ejecutar Actions.",
+    "No modificar SpecForge ni iniciar Professional Edition."
+  ],
+  "created_at": "2026-12-07T07:03:04Z",
+  "evidence": [
+    {
+      "reference": "https://github.com/SalvadorAndrade/pipelineforge/pull/1",
+      "summary": "PR #1 merged por squash; merge commit 0bb40a4b87197994167edad8c2000b6ca24ced7a."
+    },
+    {
+      "reference": "https://github.com/SalvadorAndrade/pipelineforge/releases/tag/v0.1.0",
+      "summary": "GitHub Release estable v0.1.0; asset wheel descargado de nuevo y SHA-256 coincide."
+    },
+    {
+      "reference": ".specforge/records/reviews/REV-S001-CORE-PO-r1.json; .specforge/records/reviews/REV-S001-OUTPUTS-PO-r1.json; .specforge/records/reviews/REV-S001-VALIDATION-PO-r1.json",
+      "summary": "Reviews canónicas accepted para las 15 decisiones técnicas task/criterio."
+    },
+    {
+      "reference": "docs/operations/sprint-001-g3-preclose-result.json",
+      "summary": "G3 original sigue BLOCKED y no fue alterado por la excepción."
+    },
+    {
+      "reference": "docs/releases/v0.1.0.md; docs/operations/release-checklist.md",
+      "summary": "Publicación y limitaciones documentadas en main."
+    }
+  ],
+  "expires_at": null,
+  "git": {
+    "branch": "main",
+    "context_commit": "d03466439ad5fe2422043ffc9a7dc54986603c90"
+  },
+  "handoff_id": "hof-eca13bcfc166",
+  "integrity": {
+    "algorithm": "sha256",
+    "digest": "ed0fb7521152c6858fac6861403414de06e54c394de656cd22f5f324f1f97dd6"
+  },
+  "next_action": "Conservar el estado de publicación. Tras una corrección oficial de SpecForge, recuperar CACCP y reconciliar S001 mediante transiciones append-only. No iniciar Professional Edition hasta autorización separada.",
+  "pending": [
+    "DEF-001/DEF-002 y la transición/cierre administrativo S001 siguen pendientes de una corrección oficial de SpecForge.",
+    "Professional Edition no está iniciada."
+  ],
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "recipient": {
+    "logical_id": "Product-Owner",
+    "role": "product_owner"
+  },
+  "schema_version": "1.1",
+  "sender": {
+    "logical_id": "Codex-PipelineForge-Foundation",
+    "role": "implementer"
+  },
+  "source_checkpoint": {
+    "checkpoint_id": "chk-624d657909c4",
+    "sha256": "5722c4352bb9686ae881603f3ee4c185b0aa691b4adc3a8af74027cfbcf81263"
+  },
+  "task": "Recuperación posterior a la publicación de PipelineForge Foundation v0.1.0; mantener abierta la reconciliación administrativa S001."
+}
