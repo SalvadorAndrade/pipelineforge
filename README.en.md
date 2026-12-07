@@ -18,7 +18,7 @@ Foundation v0.1.0 is published. Professional distribution is prepared in Sprint 
 
 ## Contents
 
-[Problem](#the-problem) · [Demo](#demo) · [Workflow](#how-it-works) · [Install](#installation) · [CLI](#cli) · [Agents](#use-with-agents) · [Costs](#costs-and-strategies) · [Security](#security-and-privacy) · [Method](#spec-driven-development) · [Limits](#known-limitations)
+[Problem](#the-problem) · [Demo](#demo) · [Workflow](#how-it-works) · [Install](#installation) · [CLI](#cli) · [Configuration](docs/configuration.en.md) · [Agents](#use-with-agents) · [Costs](#costs-and-strategies) · [Security](#security-and-privacy) · [Method](#spec-driven-development) · [Limits](#known-limitations)
 
 ## The problem
 
@@ -124,6 +124,16 @@ pipelineforge --version
 pipelineforge doctor
 pipelineforge doctor --json
 ```
+
+Initialize and validate optional persistent project configuration:
+
+```sh
+pipelineforge init --profile startup
+pipelineforge config validate
+pipelineforge config show
+```
+
+Profiles only offer suggestions; unknown values stay unknown. See the [configuration guide](docs/configuration.en.md) and [Spanish version](docs/configuration.md).
 
 Proposals are never applied. Review runtimes, commands, and project policy before use.
 

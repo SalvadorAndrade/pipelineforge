@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pipelineforge.dev/schemas/pipelineforge.schema.v1.json",
+  "title": "PipelineForge project configuration v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "profile", "project", "team", "criticality", "budget", "cicd", "infrastructure", "runners", "environments", "testing", "security", "optimization", "authorization"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "profile": {"enum": ["personal-open-source", "startup", "small-business", "enterprise", "high-criticality", "custom"]},
+    "project": {
+      "type": "object", "additionalProperties": false, "required": ["identity", "stack"],
+      "properties": {"identity": {"type": ["string", "null"], "minLength": 1}, "stack": {"type": ["array", "null"], "items": {"type": "string", "minLength": 1}, "uniqueItems": true}}
+    },
+    "team": {"type": "object", "additionalProperties": false, "required": ["size"], "properties": {"size": {"type": ["integer", "null"], "minimum": 0}}},
+    "criticality": {"enum": ["low", "medium", "high", "critical", null]},
+    "budget": {
+      "type": "object", "additionalProperties": false, "required": ["monthly_ci_cd", "currency"],
+      "properties": {"monthly_ci_cd": {"type": ["number", "null"], "minimum": 0}, "currency": {"type": ["string", "null"], "pattern": "^[A-Z]{3}$"}}
+    },
+    "cicd": {
+      "type": "object", "additionalProperties": false, "required": ["provider", "runs_per_month", "deployments_per_month"],
+      "properties": {"provider": {"type": ["string", "null"], "minLength": 1}, "runs_per_month": {"type": ["number", "null"], "minimum": 0}, "deployments_per_month": {"type": ["number", "null"], "minimum": 0}}
+    },
+    "infrastructure": {
+      "type": "object", "additionalProperties": false, "required": ["cloud_available", "self_hosted_available"],
+      "properties": {"cloud_available": {"type": ["boolean", "null"]}, "self_hosted_available": {"type": ["boolean", "null"]}}
+    },
+    "runners": {
+      "type": "object", "additionalProperties": false, "required": ["managed", "self_hosted"],
+      "properties": {"managed": {"type": ["array", "null"], "items": {"type": "string", "minLength": 1}}, "self_hosted": {"type": ["array", "null"], "items": {"type": "string", "minLength": 1}}}
+    },
+    "environments": {"type": ["array", "null"], "items": {"type": "string", "minLength": 1}},
+    "testing": {"type": "object", "additionalProperties": false, "required": ["strategies"], "properties": {"strategies": {"type": ["array", "null"], "items": {"type": "string", "minLength": 1}}}},
+    "security": {"type": "object", "additionalProperties": false, "required": ["requirements"], "properties": {"requirements": {"type": ["array", "null"], "items": {"type": "string", "minLength": 1}}}},
+    "optimization": {"type": "object", "additionalProperties": false, "required": ["policies"], "properties": {"policies": {"type": ["array", "null"], "items": {"type": "string", "minLength": 1}}}},
+    "authorization": {"type": "object", "additionalProperties": false, "required": ["constraints"], "properties": {"constraints": {"type": ["array", "null"], "items": {"type": "string", "minLength": 1}}}}
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "project": "pipelineforge",
+  "sprint": "S004",
+  "date": "2026-12-07",
+  "decision_maker": {"identity": "Salvador Martínez Andrade", "role": "Product Owner"},
+  "source": "Product Owner authorization in the conversation: PipelineForge — S003 Integration & S004 Project Configuration.",
+  "authorized_branch": "feature/sprint-004-project-configuration",
+  "authorization": "Plan and implement project configuration after successful S003 squash integration; publish an independent Draft PR.",
+  "constraints": [
+    "USD 0; no Actions, deployments, infrastructure, new CI/CD providers, release, tag, or S005.",
+    "Do not modify SpecForge, G3, or historical canonical sprint states.",
+    "Do not declare S003 complete or canonically closed; CA-S003-03 remains partial until live Skill discovery and invocation are observed.",
+    "Keep analyze/propose read-only against the target project and never apply generated proposals.",
+    "Refuse config overwrite, symlinks, unknown keys, and credentials/secrets."
+  ],
+  "budget_additional_usd": 0,
+  "canonical_specforge_transition_recorded": false
+}

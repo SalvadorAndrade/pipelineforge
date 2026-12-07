@@ -16,7 +16,7 @@ Está pensado para desarrolladores, arquitectos de software, DevOps Engineers, I
 
 ## Navegación
 
-[Qué resuelve](#qué-problema-resuelve) · [Demostración](#demostración) · [Cómo funciona](#cómo-funciona) · [Instalación](#instalación) · [CLI](#cli) · [Agentes](#uso-con-agentes) · [Costos](#costos-y-estrategias) · [Seguridad](#seguridad-y-privacidad) · [Metodología](#metodología-spec-driven-development) · [Limitaciones](#limitaciones)
+[Qué resuelve](#qué-problema-resuelve) · [Demostración](#demostración) · [Cómo funciona](#cómo-funciona) · [Instalación](#instalación) · [CLI](#cli) · [Configuración](docs/configuration.md) · [Agentes](#uso-con-agentes) · [Costos](#costos-y-estrategias) · [Seguridad](#seguridad-y-privacidad) · [Metodología](#metodología-spec-driven-development) · [Limitaciones](#limitaciones)
 
 ## Qué problema resuelve
 
@@ -122,6 +122,16 @@ pipelineforge --version
 pipelineforge doctor
 pipelineforge doctor --json
 ```
+
+Inicializa y valida la configuración persistente opcional del proyecto:
+
+```sh
+pipelineforge init --profile startup
+pipelineforge config validate
+pipelineforge config show
+```
+
+Los perfiles solo ofrecen sugerencias; los valores desconocidos permanecen desconocidos. Consulta la [guía de configuración](docs/configuration.md) y [su versión en inglés](docs/configuration.en.md).
 
 Las propuestas no se aplican. Revisa runtimes, comandos y política del proyecto antes de usarlas.
 
