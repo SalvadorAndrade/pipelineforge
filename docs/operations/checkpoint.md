@@ -4,65 +4,64 @@ This file is generated from the structured checkpoint; JSON is authoritative.
 
 ## Identity and Git
 
-- Checkpoint: `chk-d73449c8f9fb` (schema 1.0).
-- Created (UTC): `2026-12-07T07:48:16Z`.
+- Checkpoint: `chk-604fa08c42e3` (schema 1.0).
+- Created (UTC): `2026-12-07T08:11:02Z`.
 - Project: `pipelineforge`; repository: `https://github.com/SalvadorAndrade/pipelineforge.git`.
-- Branch: `feature/sprint-003-professional-distribution`; context commit: `a62e01ab469c23e18162a0f0d514a3707862a8e8`.
+- Branch: `feature/sprint-003-professional-distribution`; context commit: `649f675196b24ea3e924ef2faf27d2f6282edb0d`.
 - Working tree at capture: `clean`.
 - Commit containing this checkpoint is derived from Git after the artifact is committed; it is not embedded here.
 - Persistence: `local`; local revision `1`.
 
 ## Session and goal
 
-- Session: `pipelineforge-s003-professional-distribution`; role: `implementer`.
+- Session: `pipelineforge-s003-targeted-validation`; role: `implementer`.
 - Sprint/task: `S003` / `unspecified`.
-- Objective: Preparar y publicar para revisión la distribución profesional de PipelineForge Foundation sin modificar su alcance funcional ni alterar estados administrativos de SpecForge.
+- Objective: Completar validación empírica focalizada de distribución S003 en entornos aislados y dejar el Draft PR #2 actualizado sin alterar la gobernanza canónica.
 
 ## Authorized scope and references
 
-- Implementación S003 en rama independiente bajo la excepción administrativa explícitamente autorizada por el Product Owner.
-- Publicar exclusivamente feature/sprint-003-professional-distribution y abrir un Draft PR contra main; no merge, tag, release, Actions ni S004.
-- Mantener S001 abierto y G3 BLOCKED; no registrar S003 como sprint canónico activo ni modificar SpecForge.
-- Presupuesto USD 0; conservar Foundation v0.1.0.
+- Validar pipx, Skills y compatibilidad solicitadas exclusivamente en entornos temporales y sin gastos.
+- Corregir defectos de instalación, actualización, desinstalación, Doctor, Skills o seguridad de archivos administrados observados en esas validaciones.
+- Actualizar evidencia, matriz de compatibilidad y guías bilingües; commit/push a feature/sprint-003-professional-distribution y actualizar PR #2.
+- No merge, tag, release, Actions, cambios SpecForge/S001/G3, ni S004; presupuesto USD 0.
 - Decisions: (none recorded).
 - Acceptance: (none recorded).
 
 ## Evidence
 
-- [passed/test] 11 focused distribution tests passed; wheel built and installed; POSIX installer tested in a separate temporary project; analyze/propose/verify smoke passed. (`docs/operations/sprint-003-validation.json`)
-- [passed/decision] Product Owner exception recorded; S001/G3 unchanged and S003 remains non-canonical until DEF-001/DEF-002 are fixed officially. (`docs/planning/sprint-003-professional-distribution.md`)
-- [passed/artifact] Branch published at a62e01ab469c23e18162a0f0d514a3707862a8e8; Draft PR #2: https://github.com/SalvadorAndrade/pipelineforge/pull/2. (`docs/operations/sprint-003-validation.json`)
-- [passed/command] No configured GitHub Actions workflows were found; none were executed. (`docs/operations/sprint-003-validation.json`)
+- [passed/test] pipx 1.19.3 en venv aislado: instalación Foundation v0.1.0, rechazo SHA erróneo, actualización a 0.2.0.dev0, doctor, repetición idempotente y eliminación efectiva; archivos ajenos preservados. (`docs/operations/sprint-003-validation.json`)
+- [informational/test] Skills Codex/Claude copiadas e íntegras en rutas de usuario y proyecto con HOME aislado. No se iniciaron sesiones de agente por no usar servicios/credenciales sin autorización; discovery/invocación permanece pendiente. (`docs/operations/sprint-003-validation.json`)
+- [passed/test] Auditoría de repo sintético generó JSON/HTML/YAML; target_repository_modified=false y git status quedó limpio. (`docs/operations/sprint-003-validation.json`)
+- [passed/test] Regresión focalizada del help de CLI aprobada; se reconstruyó e instaló el wheel final tras corregir el texto de Doctor. (`docs/operations/sprint-003-validation.json`)
+- [passed/artifact] Validación final documentada; actualización pendiente de publicación remota en PR #2. (`docs/operations/sprint-003-validation.json`)
+- [passed/command] No hay GitHub Actions configurados; no se ejecutó ningún workflow. (`docs/operations/sprint-003-validation.json`)
 
 ## Changes and unpersisted information
 
-- `src/pipelineforge/management.py` — Added explicit Skill management, Doctor, verified wheel upgrade, and guarded pipx uninstall helpers.
-- `src/pipelineforge/cli.py` — Added doctor, install-skill, upgrade, and uninstall management commands; preserved existing analyze/propose/verify.
-- `install.sh` — Added POSIX checkout/wheel installer with digest and identity checks.
-- `install.ps1` — Added PowerShell checkout/wheel installer with digest and identity checks.
-- `uninstall.sh` — Added selective POSIX uninstall wrapper.
-- `uninstall.ps1` — Added selective PowerShell uninstall wrapper.
-- `skills/pipelineforge/SKILL.md` — Expanded the canonical shared Skill with install maintenance, examples, result interpretation, errors, and authorization limits.
-- `docs/operations/sprint-003-validation.json` — Recorded criterion-level evidence, compatibility limits, and unverified surfaces.
+- `src/pipelineforge/cli.py` — Doctor --check-updates ahora identifica en help la consulta anónima optativa.
+- `docs/upgrade.md` — Explica bootstrap seguro de Foundation v0.1.0 con install.sh porque esa versión no incorpora doctor/upgrade.
+- `docs/upgrade.en.md` — Documents Foundation v0.1.0 bootstrap using install.sh; upgrade subcommand is available in 0.2.0.dev0+.
+- `docs/compatibility.md` — Registra validación macOS/pipx y mantiene Skills, Linux y Windows con sus límites empíricos.
+- `docs/compatibility.en.md` — Records macOS/pipx validation and explicit live Skill/platform limitations.
+- `docs/operations/sprint-003-validation.json` — Evidencia V-S003-09..12 y estados de aceptación CA-S003-01..10 actualizados.
 
 ## Blockers and pending work
 
-- DEF-001/DEF-002 — SpecForge v0.1.0 still blocks canonical S001 reconciliation; S001 remains open, G3 remains BLOCKED, and S003 was not registered as canonically active. (owner: SpecForge maintainer / Product Owner; recovery: Use an official SpecForge correction and append valid S001 reconciliation records; keep historical evidence and G3 unchanged.)
-- Empirical end-to-end pipx installation, upgrade, and CLI uninstall were not run because pipx is unavailable in the environment. (owner: Architecture reviewer / validation environment; phase: before accepting distribution compatibility)
-- Windows PowerShell and Linux installation were not empirically run; Codex/Claude Skill discovery and invocation were not observed in live sessions. (owner: Independent reviewer; phase: platform/host acceptance)
-- Canonical S003 activation, S001 closure, and G3 reconciliation remain dependent on official SpecForge DEF-001/DEF-002 correction. (owner: SpecForge maintainer / Product Owner; phase: administrative reconciliation)
+- DEF-001/DEF-002 — Los defectos administrativos oficiales permanecen; S001/G3 no se modificaron y S003 no se declara canónico. (owner: SpecForge maintainer / Product Owner; recovery: Esperar corrección oficial de SpecForge y reconciliar con registros append-only, preservando la historia.)
+- Discovery e invocación de Skills en nuevas sesiones Codex/Claude no probadas porque requerirían posible uso de servicios autenticados/de pago sin autorización. (owner: Authorized agent session / Product Owner; phase: before empirical host acceptance)
+- Windows PowerShell y Linux no disponibles localmente; permanecen experimentales. (owner: Validation environment; phase: before cross-platform acceptance)
+- Revisar actualización focalizada en PR #2; CA-S003-03 sigue pendiente de discovery empírico. (owner: Architecture reviewer; phase: PR #2 review)
 
 ## Constraints
 
-- USD 0; no telemetry, paid service, permanent service, infrastructure, or workflow execution.
-- No merge, tag, release, PyPI publication, feature expansion, or S004.
-- Do not change SpecForge, historical S001/G3 state, or the v0.1.0 tag.
-- Do not claim Windows/Linux empirical compatibility or agent Skill discovery without observation.
-- No modifications are applied to repositories analyzed by PipelineForge.
+- Presupuesto adicional USD 0; no servicios con pago, credenciales, despliegues, infraestructura ni telemetría.
+- No ejecutar GitHub Actions, no merge, tags, release, PyPI ni inicio S004.
+- No alterar SpecForge, G3, estados históricos o transiciones canónicas.
+- No afirmar discovery de Skills ni compatibilidad empírica Windows/Linux sin observación.
 
 ## Next action
 
-Independent architecture review of Draft PR #2; retain S001/G3 and S003 canonical status unchanged, and address review feedback only within authorized S003 scope.
+Recuperar el checkpoint/handoff y completar revisión independiente de PR #2; obtener autorización y entornos apropiados antes de cerrar discovery de hosts o compatibilidad multiplataforma.
 
 ## Integrity and recovery
 

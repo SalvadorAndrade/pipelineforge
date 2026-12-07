@@ -1,0 +1,83 @@
+{
+  "allowed_operations": [],
+  "authorized_scope": [
+    "Validar pipx, Skills y compatibilidad solicitadas exclusivamente en entornos temporales y sin gastos.",
+    "Corregir defectos de instalación, actualización, desinstalación, Doctor, Skills o seguridad de archivos administrados observados en esas validaciones.",
+    "Actualizar evidencia, matriz de compatibilidad y guías bilingües; commit/push a feature/sprint-003-professional-distribution y actualizar PR #2.",
+    "No merge, tag, release, Actions, cambios SpecForge/S001/G3, ni S004; presupuesto USD 0."
+  ],
+  "blockers": [
+    "CA-S003-03: la copia de Skill en rutas oficiales y su integridad están verificadas; el descubrimiento/invocación por sesiones nuevas de Codex/Claude no está observado.",
+    "No hay entorno Linux ni Windows disponible para pruebas empíricas.",
+    "DEF-001/DEF-002 siguen siendo el bloqueo administrativo heredado; S001/G3 no se modificaron y S003 no se declara canónico."
+  ],
+  "completed": [
+    "Validación empírica pipx 1.19.3 aislado sobre macOS arm64: instalar Foundation v0.1.0, verificar CLI, rechazo de SHA incorrecto, upgrade a 0.2.0.dev0, Doctor JSON/texto, reinstalación idempotente, CLI upgrade y uninstall con preservación de archivos ajenos.",
+    "Instalación de Skills Codex/Claude en rutas user/project aisladas y ejecución de CLI con repositorio sintético; análisis, propuesta y verify no alteraron el repo objetivo.",
+    "Corregida la documentación de bootstrap de upgrade desde Foundation v0.1.0 y el texto inexacto del help de doctor --check-updates; ejecutada solo la regresión afectada.",
+    "Actualizados docs bilingües, matriz CA-S003-01..10 y evidencia V-S003-09..12; checkpoint chk-604fa08c42e3 preparado."
+  ],
+  "constraints": [
+    "No usar sesiones/modelos con credenciales o costo, no ejecutar Actions y no publicar infraestructura.",
+    "No merge, tag, release, PyPI ni Sprint 004.",
+    "No modificar SpecForge ni transiciones históricas de S001/G3.",
+    "No afirmar descubrimiento real de Skills o soporte Windows/Linux sin pruebas observadas."
+  ],
+  "created_at": "2026-12-07T08:11:23Z",
+  "evidence": [
+    {
+      "reference": "docs/operations/sprint-003-validation.json",
+      "summary": "Evidencia focalizada, hashes de wheel y límites empíricos para la matriz S003."
+    },
+    {
+      "reference": "docs/compatibility.md; docs/compatibility.en.md",
+      "summary": "Compatibilidad macOS probada; Linux/Windows experimentales; Codex/Claude Skill discovery pendiente."
+    },
+    {
+      "reference": "docs/upgrade.md; docs/upgrade.en.md",
+      "summary": "Instrucciones de bootstrap verificadas desde Foundation v0.1.0."
+    },
+    {
+      "reference": "https://github.com/SalvadorAndrade/pipelineforge/pull/2",
+      "summary": "Draft PR S003 que recibirá commit de validación y CACCP."
+    },
+    {
+      "reference": ".specforge/context/checkpoints/chk-604fa08c42e3.json",
+      "summary": "Checkpoint CACCP vigente; DEF-001/002 siguen sin alteración."
+    }
+  ],
+  "expires_at": null,
+  "git": {
+    "branch": "feature/sprint-003-professional-distribution",
+    "context_commit": "649f675196b24ea3e924ef2faf27d2f6282edb0d"
+  },
+  "handoff_id": "hof-cddbf205c31d",
+  "integrity": {
+    "algorithm": "sha256",
+    "digest": "ecece00df55a9a0a7c9d8a87416cf84bc963e245b2c58c0f28fae72b116437e9"
+  },
+  "next_action": "Revisar independientemente PR #2 y solicitar sesiones/entornos sin costo o con autorización expresa si se requiere completar CA-S003-03 y aceptación multiplataforma.",
+  "pending": [
+    "Discovery/invocación real desde una sesión nueva de Codex o Claude Code; no ejecutada porque podría utilizar servicios autenticados/de pago y no se autorizó su uso.",
+    "Instalación validada en Linux o Windows; esos entornos no están disponibles y siguen experimentales.",
+    "Revisión arquitectónica independiente del Draft PR #2; no declarar aceptación completa mientras CA-S003-03 siga sin discovery empírico."
+  ],
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "recipient": {
+    "logical_id": "PipelineForge-Architect",
+    "role": "architect"
+  },
+  "schema_version": "1.1",
+  "sender": {
+    "logical_id": "Codex-PipelineForge-S003",
+    "role": "implementer"
+  },
+  "source_checkpoint": {
+    "checkpoint_id": "chk-604fa08c42e3",
+    "sha256": "7535815d28f25574093bb304c0df500a2191707092fcde39d01a82e20f8d12d1"
+  },
+  "task": "Revisión independiente de la validación focalizada de Sprint 003 y del Draft PR #2"
+}
