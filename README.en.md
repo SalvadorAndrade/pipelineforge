@@ -137,6 +137,20 @@ Profiles only offer suggestions; unknown values stay unknown. See the [configura
 
 Proposals are never applied. Review runtimes, commands, and project policy before use.
 
+### Discovery and CI/CD architecture design
+
+```sh
+pipelineforge discover /path/to/project --json-out /tmp/discovery.json
+pipelineforge design /path/to/project --json-out /tmp/design.json --html-out /tmp/design.html
+pipelineforge design /path/to/project --strategy economy
+pipelineforge design /path/to/project --strategy balanced
+pipelineforge design /path/to/project --strategy high-assurance
+```
+
+Design output distinguishes declared commands from executed commands (none are executed), unknown inputs from estimates, and conceptual proposals from production-ready workflows. Without `pipelineforge.yaml`, missing inputs stay unknown. Output files are written outside the inspected project.
+
+See the [discovery and design guide](docs/pipeline-design.en.md), [testing strategies](docs/testing-strategies.en.md), and [infrastructure advisor](docs/infrastructure-advisor.en.md).
+
 ## Use with agents
 
 The canonical content lives in skills/pipelineforge/SKILL.md. Both agents use the same installed CLI:

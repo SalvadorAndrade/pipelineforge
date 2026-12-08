@@ -17,6 +17,7 @@ from .project_config import (
     CONFIG_FILENAME, PROFILES, effective_inputs, empty_config, interactive_config,
     load_config, profile_suggestions, render_config, write_new_config,
 )
+from .pipeline_design import design_pipeline
 from .report import html_report, json_text
 
 
@@ -59,6 +60,25 @@ def parser() -> argparse.ArgumentParser:
     a.add_argument("--config", type=Path, help="project config; defaults to REPOSITORY/pipelineforge.yaml when present")
     for name in ("monthly-hardware-usd", "electricity-kwh", "electricity-usd-per-kwh", "maintenance-hours", "self-hosted-hourly-rate-usd", "self-hosted-developer-wait-hours", "storage-gb-month", "storage-usd-per-gb-month", "developer-wait-hours", "developer-hourly-rate-usd"):
         a.add_argument(f"--{name}", type=_nonnegative)
+    ds = commands.add_parser("discover", help="inventory repository evidence without executing repository code")
+    ds.add_argument("repository", type=Path)
+    ds.add_argument("--json-out")
+    dp = commands.add_parser("design", help="create a deterministic, read-only pipeline design")
+    dp.add_argument("repository", type=Path)
+    dp.add_argument("--strategy", choices=["economy", "balanced", "high-assurance"])
+    dp.add_argument("--config", type=Path)
+    dp.add_argument("--json-out")
+    dp.add_argument("--html-out")
+    dp.add_argument("--runs-per-month", type=_nonnegative)
+    dp.add_argument("--minutes-per-job", type=_nonnegative)
+    dp.add_argument("--runner", choices=["ubuntu-latest", "ubuntu-24.04", "windows-latest", "windows-2025", "macos-latest", "macos-15"])
+    dp.add_argument("--visibility", choices=["public", "private"])
+    dp.add_argument("--jobs-per-run", type=int, default=1)
+    dp.add_argument("--included-usd", type=_nonnegative)
+    dp.add_argument("--monthly-budget-usd", type=_nonnegative)
+    dp.add_argument("--criticality", choices=["low", "medium", "high", "critical"])
+    for name in ("storage-gb-month", "storage-usd-per-gb-month", "developer-wait-hours", "developer-hourly-rate-usd", "monthly-hardware-usd", "electricity-kwh", "electricity-usd-per-kwh", "maintenance-hours", "self-hosted-hourly-rate-usd", "self-hosted-developer-wait-hours"):
+        dp.add_argument(f"--{name}", type=_nonnegative)
     p = commands.add_parser("propose", help="write one reviewable workflow proposal outside the target repository")
     p.add_argument("repository", type=Path)
     p.add_argument("--output", required=True, help="proposal file path outside the analyzed repository")
@@ -162,6 +182,47 @@ def main(argv: list[str] | None = None) -> int:
                              criticality=resolved["criticality"], monthly_budget_usd=resolved["monthly_budget_usd"], own_costs=own,
                              use_github_metrics=args.github_metrics, repository=args.github_repository,
                              project_config=project_config, config_input_sources=input_sources)
+            serialized = json_text(report)
+            if args.json_out:
+                _output_path(args.json_out, root).write_text(serialized + "\n", encoding="utf-8")
+            if args.html_out:
+                _output_path(args.html_out, root).write_text(html_report(report), encoding="utf-8")
+            if not args.json_out and not args.html_out:
+                print(serialized)
+            else:
+                print(json.dumps({"status": "complete", "json": args.json_out, "html": args.html_out, "target_repository_modified": False}))
+            return 0
+        if args.command == "discover":
+            root = args.repository.resolve(strict=True)
+            if not root.is_dir():
+                raise ValueError("repository path must be a directory")
+            report = {"schema_version": "1.0", "mode": "static_discovery", "discovery": discover(root),
+                      "write_policy": {"target_repository_modified": False, "target_code_executed": False}}
+            serialized = json_text(report)
+            if args.json_out:
+                _output_path(args.json_out, root).write_text(serialized + "\n", encoding="utf-8")
+                print(json.dumps({"status": "complete", "json": args.json_out, "target_repository_modified": False}))
+            else:
+                print(serialized)
+            return 0
+        if args.command == "design":
+            if args.jobs_per_run < 1:
+                raise ValueError("jobs-per-run must be at least 1")
+            root = args.repository.resolve(strict=True)
+            report = design_pipeline(root, strategy=args.strategy, config_path=args.config,
+                                     runs_per_month=args.runs_per_month, minutes_per_job=args.minutes_per_job,
+                                     runner=args.runner, visibility=args.visibility, jobs_per_run=args.jobs_per_run,
+                                     included_usd=args.included_usd, monthly_budget_usd=args.monthly_budget_usd,
+                                     criticality=args.criticality, storage_gb_month=args.storage_gb_month,
+                                     storage_usd_per_gb_month=args.storage_usd_per_gb_month,
+                                     developer_wait_hours=args.developer_wait_hours,
+                                     developer_hourly_rate_usd=args.developer_hourly_rate_usd,
+                                     own_costs={"monthly_hardware_usd": args.monthly_hardware_usd,
+                                                "electricity_kwh": args.electricity_kwh,
+                                                "electricity_usd_per_kwh": args.electricity_usd_per_kwh,
+                                                "maintenance_hours": args.maintenance_hours,
+                                                "hourly_rate_usd": args.self_hosted_hourly_rate_usd,
+                                                "developer_wait_hours": args.self_hosted_developer_wait_hours})
             serialized = json_text(report)
             if args.json_out:
                 _output_path(args.json_out, root).write_text(serialized + "\n", encoding="utf-8")

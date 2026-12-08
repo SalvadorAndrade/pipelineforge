@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "sprint": "S005",
+  "evidence_date": "2026-12-07",
+  "branch": "feature/sprint-005-intelligent-cicd",
+  "base_commit": "0807e96c7210148f31adac0c2ed990f203175ca8",
+  "scope_status": "implemented_and_technically_validated; independent_acceptance_pending",
+  "criteria": [
+    {"id":"CA-S005-01","status":"passed","evidence":["test_discovery_evidence_and_read_only_node_fixture","test_multiservice_infrastructure_and_declared_environments_are_explicit"]},
+    {"id":"CA-S005-02","status":"passed","evidence":["test_unknown_cost_is_not_zero_and_strategy_is_deterministic","installed wheel design CLI smoke"]},
+    {"id":"CA-S005-03","status":"passed","evidence":["tests/test_pipeline_design.py synthetic Node.js, Python and multi-service cases"]},
+    {"id":"CA-S005-04","status":"passed","evidence":["test_multiservice_infrastructure_and_declared_environments_are_explicit","test_budget_zero_and_high_assurance_do_not_remove_controls"]},
+    {"id":"CA-S005-05","status":"passed","evidence":["test_unknown_cost_is_not_zero_and_strategy_is_deterministic","test_budget_zero_and_high_assurance_do_not_remove_controls"]},
+    {"id":"CA-S005-06","status":"passed","evidence":["test_multiservice_infrastructure_and_declared_environments_are_explicit"]},
+    {"id":"CA-S005-07","status":"passed","evidence":["test_budget_zero_and_high_assurance_do_not_remove_controls"]},
+    {"id":"CA-S005-08","status":"passed","evidence":["deterministic economy/balanced/high-assurance design generation"]},
+    {"id":"CA-S005-09","status":"passed","evidence":["test_existing_config_and_cli_write_outputs_only_outside_target","test_html_output_escapes_repository_controlled_markup","installed wheel design JSON and HTML smoke"]},
+    {"id":"CA-S005-10","status":"passed","evidence":["S004 config CLI test","no-config deterministic design tests"]},
+    {"id":"CA-S005-11","status":"passed","evidence":["read-only before/after fixture comparison","test_cli_refuses_outputs_inside_target","workflow execution false by procedure"]},
+    {"id":"CA-S005-12","status":"passed","evidence":["paired Spanish/English docs","local Markdown link check","wheel member inspection"]}
+  ],
+  "validation_runs": [
+    {"command":"PYTHONPATH=src /tmp/pipelineforge-s005-venv/bin/python -m unittest discover -s tests -v","result":"passed","summary":"39 tests passed; suite rerun once after S005 implementation."},
+    {"command":"/tmp/pipelineforge-s005-venv/bin/python -m compileall -q src tests","result":"passed","summary":"Source and tests compile on Python 3.12."},
+    {"command":"git diff --check","result":"passed","summary":"No whitespace errors."},
+    {"command":"Synthetic discovery/design CLI smoke","result":"passed","summary":"JSON and offline HTML generated outside the fixture; target_repository_modified=false; unknown costs retained; YAML structurally parsed but remains conceptual."},
+    {"command":"pip wheel . --no-deps --no-build-isolation","result":"passed","summary":"pipelineforge-0.2.0.dev0-py3-none-any.whl; 59,879 bytes; SHA-256 3ec599a61cad16a54ac606ea1309e538c6434e5190041bfffccaa656d8fac11e."},
+    {"command":"Inspect and install final wheel in isolated Python 3.12 venv; run --version, discover and design","result":"passed","summary":"23 members; S005 modules, S004 schema and pricing snapshot present; version and installed CLI discovery/design JSON/HTML smoke passed, including the ten security controls in HTML."}
+  ],
+  "limitations": [
+    "No GitHub Actions, deployments, or target repository scripts were run.",
+    "CLI/host credential permissions and deployment contracts are intentionally unknown; executable deploy proposals are withheld.",
+    "Live Skill discovery in fresh Codex/Claude sessions remains an existing S003 limitation before stable v0.2.0.",
+    "This is technical validation only; independent acceptance and merge are pending PR review."
+  ],
+  "safety": {"target_repository_modified_by_design":false,"target_code_executed":false,"github_actions_executed":false,"external_services_used_for_product_validation":false,"additional_budget_usd":0,"wheel_build_isolated":true}
+}
