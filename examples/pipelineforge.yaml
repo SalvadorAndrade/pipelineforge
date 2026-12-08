@@ -1,0 +1,31 @@
+# Template only: unknown project facts remain null until confirmed by the owner.
+schema_version: 1
+profile: startup
+project:
+  identity: null
+  stack: null
+team:
+  size: null
+criticality: null
+budget:
+  monthly_ci_cd: null
+  currency: null
+cicd:
+  provider: null
+  runs_per_month: null
+  deployments_per_month: null
+infrastructure:
+  cloud_available: null
+  self_hosted_available: null
+runners:
+  managed: null
+  self_hosted: null
+environments: null
+testing:
+  strategies: null
+security:
+  requirements: null
+optimization:
+  policies: null
+authorization:
+  constraints: null

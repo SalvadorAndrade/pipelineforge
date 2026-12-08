@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "decision_id": "PO-ACCEPT-S004-2026-12-07",
+  "project": "pipelineforge",
+  "sprint": "S004",
+  "decision_date": "2026-12-07",
+  "decision_maker": {
+    "identity": "Salvador Martínez Andrade",
+    "role": "Product Owner"
+  },
+  "source": "Explicit Product Owner authorization in the attached instruction PipelineForge — Explicit Authorization: S004 Merge & S005 Execution.",
+  "decision": "accepted_condition_met",
+  "condition": "Empirical build, wheel content inspection, installation and S004 config CLI smoke pass before PR #3 merge.",
+  "condition_evidence": [
+    "docs/operations/package-build.json#current_build",
+    "docs/operations/sprint-004-validation.json#validation_runs"
+  ],
+  "criteria": [
+    {
+      "id": "CA-S004-01",
+      "decision": "accepted",
+      "evidence": [
+        "docs/operations/sprint-004-validation.json",
+        "docs/operations/package-build.json"
+      ]
+    },
+    {
+      "id": "CA-S004-02",
+      "decision": "accepted",
+      "evidence": [
+        "docs/operations/sprint-004-validation.json",
+        "docs/operations/package-build.json"
+      ]
+    },
+    {
+      "id": "CA-S004-03",
+      "decision": "accepted",
+      "evidence": [
+        "docs/operations/sprint-004-validation.json",
+        "docs/operations/package-build.json"
+      ]
+    },
+    {
+      "id": "CA-S004-04",
+      "decision": "accepted",
+      "evidence": [
+        "docs/operations/sprint-004-validation.json",
+        "docs/operations/package-build.json"
+      ]
+    },
+    {
+      "id": "CA-S004-05",
+      "decision": "accepted",
+      "evidence": [
+        "docs/operations/sprint-004-validation.json",
+        "docs/operations/package-build.json"
+      ]
+    },
+    {
+      "id": "CA-S004-06",
+      "decision": "accepted",
+      "evidence": [
+        "docs/operations/sprint-004-validation.json",
+        "docs/operations/package-build.json"
+      ]
+    },
+    {
+      "id": "CA-S004-07",
+      "decision": "accepted",
+      "evidence": [
+        "docs/operations/sprint-004-validation.json",
+        "docs/operations/package-build.json"
+      ]
+    },
+    {
+      "id": "CA-S004-08",
+      "decision": "accepted",
+      "evidence": [
+        "docs/operations/sprint-004-validation.json",
+        "docs/operations/package-build.json"
+      ]
+    },
+    {
+      "id": "CA-S004-09",
+      "decision": "accepted",
+      "evidence": [
+        "docs/operations/sprint-004-validation.json",
+        "docs/operations/package-build.json"
+      ]
+    },
+    {
+      "id": "CA-S004-10",
+      "decision": "accepted",
+      "evidence": [
+        "docs/operations/sprint-004-validation.json",
+        "docs/operations/package-build.json"
+      ]
+    }
+  ],
+  "architect_review_scope": "Documentary review reported by the Product Owner; no independent tests are attributed to the architect.",
+  "additional_budget_usd": 0
+}

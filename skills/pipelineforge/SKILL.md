@@ -14,6 +14,7 @@ Use the PipelineForge CLI as the only analysis implementation. Do not recreate i
 3. For a report, write outputs outside the analyzed repository, for example `pipelineforge analyze REPOSITORY --json-out /path/outside/repository/pipelineforge-report.json --html-out /path/outside/repository/pipelineforge-report.html`.
 4. For authorized GitHub run metrics, explain that the command makes one read-only GitHub CLI API request and run `pipelineforge analyze REPOSITORY --github-metrics` only when the user explicitly asks and has access. Never print or copy authentication material.
 5. To create a workflow proposal, use `pipelineforge propose REPOSITORY --output PATH`, where `PATH` is outside the target repository. Proposals contain placeholders that require review. Never apply them.
+6. When the user asks to establish reusable project context, run `pipelineforge init` from that project's directory. Explain profile suggestions, preserve unknown values, and do not fill values without confirmation. `pipelineforge config validate` and `pipelineforge config show` inspect the file; `analyze` and `propose` can consume it. Never write configuration into a repository without the user's request.
 6. Review findings with their evidence, confidence and trade-offs. Keep facts, inferences and estimates separate. If run history, plan quota, runner rates or infrastructure inputs are missing, state that they are unknown.
 
 ## Boundaries

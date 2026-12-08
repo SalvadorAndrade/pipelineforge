@@ -1,19 +1,76 @@
 {
-  "schema_version": "1.0.0",
-  "status": "passed",
-  "command": "/opt/homebrew/bin/python3.12 -m pip wheel --no-deps --wheel-dir /tmp/pipelineforge-v0.1.0-dist .",
-  "python": "3.12.13",
-  "distribution": "pipelineforge",
-  "version": "0.1.0",
-  "file_name": "pipelineforge-0.1.0-py3-none-any.whl",
-  "bytes": 34691,
-  "sha256": "5b668042c54c8743afa222bdd013adb95f6a7df25be7b82f906730c56ad60d64",
-  "build_isolation": true,
-  "dependencies_installed": false,
-  "actions_executed": false,
-  "notes": [
-    "Local wheel build succeeded from pyproject.toml.",
-    "The wheel is retained in /tmp and is not a published release artifact.",
-    "No GitHub Actions, tag, or GitHub Release was run or created."
+  "schema_version": "1.1.0",
+  "current_build": {
+    "sprint": "S004",
+    "status": "passed",
+    "source_branch": "feature/sprint-004-project-configuration",
+    "source_commit": "6220afb8a4f0c7065892f6ae72d1a6503ab084a8",
+    "python": "3.12.13",
+    "build_command": "python -m build --wheel --no-isolation --outdir <temporary-build-root>/dist .",
+    "build_tools": {
+      "build": "1.6.1",
+      "setuptools": "84.2.1",
+      "wheel": "0.48.0"
+    },
+    "distribution": "pipelineforge",
+    "version": "0.2.0.dev0",
+    "file_name": "pipelineforge-0.2.0.dev0-py3-none-any.whl",
+    "bytes": 51199,
+    "sha256": "88d1b29d6a0eeffed9b139ea7e373d758947b2c38ada3802c4124668020a5b39",
+    "build_isolation": false,
+    "build_environment_isolated": true,
+    "runtime_dependencies_installed_from_wheel": true,
+    "wheel_members": 22,
+    "content_verification": {
+      "schema_json": true,
+      "canonical_skill": true,
+      "cli_module": true,
+      "project_config_module": true,
+      "core_engine_modules": [
+        "analysis.py",
+        "costs.py",
+        "design.py",
+        "discovery.py",
+        "management.py",
+        "report.py",
+        "safety.py"
+      ]
+    },
+    "installed_smoke": {
+      "environment": "fresh temporary Python 3.12 venv",
+      "dependency": "PyYAML 6.0.4 installed from wheel metadata",
+      "pipelineforge_version": "passed",
+      "init": "passed",
+      "config_validate": "passed",
+      "config_show_json": "passed"
+    },
+    "artifact_retained_in_temporary_directory": true,
+    "artifact_published": false,
+    "actions_executed": false,
+    "additional_budget_usd": 0,
+    "warnings": [
+      "Setuptools emitted a deprecation warning for the existing license table syntax; build succeeded. No unrelated change was made."
+    ]
+  },
+  "build_history": [
+    {
+      "schema_version": "1.0.0",
+      "status": "passed",
+      "command": "/opt/homebrew/bin/python3.12 -m pip wheel --no-deps --wheel-dir /tmp/pipelineforge-v0.1.0-dist .",
+      "python": "3.12.13",
+      "distribution": "pipelineforge",
+      "version": "0.1.0",
+      "file_name": "pipelineforge-0.1.0-py3-none-any.whl",
+      "bytes": 34691,
+      "sha256": "5b668042c54c8743afa222bdd013adb95f6a7df25be7b82f906730c56ad60d64",
+      "build_isolation": true,
+      "dependencies_installed": false,
+      "actions_executed": false,
+      "notes": [
+        "Local wheel build succeeded from pyproject.toml.",
+        "The wheel is retained in /tmp and is not a published release artifact.",
+        "No GitHub Actions, tag, or GitHub Release was run or created."
+      ]
+    }
   ]
 }

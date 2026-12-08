@@ -18,6 +18,8 @@ import zipfile
 from pathlib import Path
 from typing import Any
 
+from .project_config import CONFIG_FILENAME, load_config
+
 APP = "pipelineforge"
 SKILL_RELATIVE = Path("skills") / APP / "SKILL.md"
 
@@ -247,7 +249,7 @@ def _dependency_detail() -> str:
         return "PyYAML unavailable"
 
 
-def doctor(as_json: bool = False, check_updates: bool = False) -> tuple[int, dict[str, Any]]:
+def doctor(as_json: bool = False, check_updates: bool = False, config_file: Path | None = None) -> tuple[int, dict[str, Any]]:
     checks: list[dict[str, str]] = []
 
     def add(name: str, status: str, detail: str) -> None:
@@ -312,6 +314,13 @@ def doctor(as_json: bool = False, check_updates: bool = False) -> tuple[int, dic
         except (OSError, ValueError, json.JSONDecodeError):
             project_integrity = "error"
         add("project_managed_file_integrity", project_integrity, str(project_manifest))
+    project_config = Path(config_file).expanduser() if config_file is not None else Path.cwd() / CONFIG_FILENAME
+    if config_file is not None or project_config.exists() or project_config.is_symlink():
+        try:
+            loaded = load_config(project_config)
+            add("project_config", "ok", f"valid schema v{loaded['schema_version']}: {project_config}")
+        except (OSError, ValueError) as exc:
+            add("project_config", "error", str(exc))
     result: dict[str, Any] = {"tool": APP, "version": version,
                               "status": "ok" if not any(c["status"] == "error" for c in checks) else "needs_attention",
                               "checks": checks, "update_check": {"status": "not_requested"}}

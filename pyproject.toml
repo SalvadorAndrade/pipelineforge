@@ -19,7 +19,7 @@ pipelineforge = "pipelineforge.cli:main"
 package-dir = {"" = "src"}
 
 [tool.setuptools.package-data]
-pipelineforge = ["assets/*.html", "data/pricing/*.json"]
+pipelineforge = ["assets/*.html", "data/pricing/*.json", "data/config/*.json"]
 
 [tool.setuptools.data-files]
 "share/pipelineforge/skills/pipelineforge" = ["skills/pipelineforge/SKILL.md"]

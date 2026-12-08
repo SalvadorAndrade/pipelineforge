@@ -67,7 +67,8 @@ def analyze(root: Path, *, runs_per_month: float | None = None, minutes_per_job:
             developer_hourly_rate_usd: float | None = None,
             criticality: str | None = None, monthly_budget_usd: float | None = None,
             own_costs: dict | None = None,
-            use_github_metrics: bool = False, repository: str | None = None) -> dict:
+            use_github_metrics: bool = False, repository: str | None = None,
+            project_config: dict | None = None, config_input_sources: dict[str, str] | None = None) -> dict:
     root = root.resolve(strict=True)
     inventory = discover(root)
     findings, workflows = audit_workflows(root, inventory["workflows"], inventory["has_tests"])
@@ -77,7 +78,7 @@ def analyze(root: Path, *, runs_per_month: float | None = None, minutes_per_job:
     own = self_hosted_cost(**(own_costs or {}))
     metrics = github_metrics(root, repository) if use_github_metrics else {"status": "not_requested"}
     proposed = workflow_proposal(inventory["stacks"], inventory["has_tests"])
-    return sanitize({
+    report = {
         "schema_version": "1.0",
         "tool": {"name": "PipelineForge", "version": __version__},
         "mode": "static_local_analysis",
@@ -109,4 +110,21 @@ def analyze(root: Path, *, runs_per_month: float | None = None, minutes_per_job:
             "Rule findings are advisory; validate context before changing a pipeline."
         ],
         "write_policy": {"target_repository_modified": False, "implement_mode": "proposal_only"},
-    })
+    }
+    if project_config is not None:
+        from .project_config import profile_suggestions
+        provider = project_config["cicd"]["provider"]
+        report["project_configuration"] = {
+            "schema_version": project_config["schema_version"],
+            "profile": project_config["profile"],
+            "provider": provider,
+            "provider_support": "native_github_actions" if provider == "github-actions" else (
+                "configuration_only" if provider else "unknown"
+            ),
+            "declared": project_config,
+            "profile_suggestions": profile_suggestions(project_config["profile"]),
+            "profile_suggestions_applied": False,
+            "input_sources": config_input_sources or {},
+            "usage_label": "configured estimates are owner declarations, not observed usage",
+        }
+    return sanitize(report)
