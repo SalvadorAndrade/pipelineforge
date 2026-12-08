@@ -1,12 +1,11 @@
-# Checkpoint — S004 Draft PR for architectural review
+# Checkpoint — S004 integración completada; S005 espera especificación
 
-- Checkpoint: `chk-eeaf74b5c8f2` (schema 1.0); SHA-256: `91c7b649fd78abc0a2775013aa148462c167f65fdb42e833d55d0e30cd5e1e89`.
-- Handoff: `hof-a77d86a5dfce` (schema 1.1), addressed to the PipelineForge architect.
-- Branch: `feature/sprint-004-project-configuration`; remote HEAD at capture: `ebe93308c668a13455499efa30f21ce1d95e0bac`.
-- Draft PR: https://github.com/SalvadorAndrade/pipelineforge/pull/3 (base `main`; state `OPEN`, Draft).
-- S003 PR #2 was squash-merged at `c590c5b102f19a70253f9e1f0422b569cd9187a4`; S003 canonical closure is not claimed and CA-S003-03 remains partial.
-- S004 implementation and criteria evidence: `docs/planning/sprint-004-project-configuration.md` and `docs/operations/sprint-004-validation.json` (32 tests passed; isolated smoke passed).
-- Pending: independent review, wheel content inspection before packaging, empirical S003 Skill discovery, and official SpecForge reconciliation of DEF-001/DEF-002.
-- No workflow ran; zero workflows are configured. Additional budget: USD 0.
-
-The SpecForge CLI is unavailable in this environment. CACCP files preserve the repository's versioned record shape and checkpoint SHA pointer; no SpecForge transition, G3 update, or historical record was authored.
+- Checkpoint: `chk-1e070a79e2d3`; SHA-256 `9c98ce85bdd82ff15b865dfb24664779c5e1255a835ed8808f29ca3f49c6dc78`.
+- Handoff: `hof-1b096e0b491a`; dirigido al Product Owner.
+- Rama: `main`; HEAD local/remoto al capturar: `279a3c1a2aff531c0ed0799e88dc24320f375c94`.
+- PR #3: MERGED por squash; merge commit `279a3c1a2aff531c0ed0799e88dc24320f375c94`.
+- S004: wheel `pipelineforge-0.2.0.dev0-py3-none-any.whl` construido e instalado en entornos temporales; esquema, Skill y módulos presentes; `--version`, `init`, `config validate` y `config show` pasaron. SHA-256 `88d1b29d6a0eeffed9b139ea7e373d758947b2c38ada3802c4124668020a5b39`.
+- S004 CA-S004-01..10 aceptados por PO después de cumplir el empaquetado. Fundación v0.1.0 se conserva como registro histórico en `package-build.json`.
+- S005 está autorizado, pero no iniciado: falta recuperar su especificación completa y CA-S005-01..CA-S005-12.
+- DEF-001/DEF-002, G3 y transiciones históricas de SpecForge no fueron alterados. Sin Actions, tag, release ni gasto adicional.
+- SpecForge CLI no está instalado en este entorno; CACCP se actualizó preservando el formato de checkpoint/handoff y verificando digests, sin efectuar transiciones canónicas.

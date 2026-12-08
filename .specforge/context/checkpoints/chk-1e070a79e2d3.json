@@ -1,0 +1,161 @@
+{
+  "acceptance_refs": [
+    "docs/operations/sprint-004-validation.json",
+    "docs/operations/package-build.json"
+  ],
+  "authorized_scope": [
+    "Build and validate the S004 development wheel in an isolated temporary environment.",
+    "Record the new PO authorization and S004 acceptance without altering historical records.",
+    "Convert PR #3 to Ready and squash-merge it after wheel validation.",
+    "Prepare CACCP context after integration.",
+    "Implement S005 only from the complete prior specification and its CA-S005-01..CA-S005-12."
+  ],
+  "blockers": [
+    {
+      "id": "S005-SPEC-MISSING",
+      "owner": "Product Owner",
+      "recovery": "Provide the complete approved S005 specification document; do not infer requirements from the short summary.",
+      "summary": "The full prior S005 specification and CA-S005-01..CA-S005-12 were not recoverable from the checkout, Git history, local attachments, or repository issues/PRs."
+    },
+    {
+      "id": "SPEC-FORGE-ADMIN",
+      "owner": "SpecForge maintainer",
+      "recovery": "Use the official future SpecForge repair/reconciliation process without rewriting history.",
+      "summary": "DEF-001/DEF-002 and historical canonical sprint reconciliation remain outside this change; no canonical transition was authored."
+    },
+    {
+      "id": "S003-CA-S003-03",
+      "owner": "Authorized Codex/Claude host validation",
+      "recovery": "Validate live discovery/invocation in authorized new host sessions before any stable v0.2.0 release.",
+      "summary": "Live Skill discovery/invocation remains pending; S003 remains subject to its recorded limitation."
+    }
+  ],
+  "changes": [
+    {
+      "path": "docs/operations/package-build.json",
+      "summary": "Records the validated S004 0.2.0.dev0 wheel and retains Foundation v0.1.0 build as historical data."
+    },
+    {
+      "path": "docs/operations/sprint-004-validation.json",
+      "summary": "Adds empirical wheel build, inspection and installed CLI smoke evidence."
+    },
+    {
+      "path": "docs/operations/sprint-004-product-owner-acceptance.json",
+      "summary": "Records PO acceptance of CA-S004-01..CA-S004-10 after the packaging condition passed."
+    },
+    {
+      "path": "docs/operations/po-authorization-s004-merge-s005.json",
+      "summary": "Records new explicit authorization and its boundaries without editing earlier authorization records."
+    }
+  ],
+  "checkpoint_id": "chk-1e070a79e2d3",
+  "constraints": [
+    "USD 0.",
+    "No GitHub Actions, tags, releases, or S006.",
+    "Do not modify Foundation v0.1.0, SpecForge Core, G3, or historical sprint records.",
+    "Do not invent missing S005 specification or criteria."
+  ],
+  "created_at": "2026-12-08T04:27:28Z",
+  "decision_refs": [
+    "docs/operations/po-authorization-s004-merge-s005.json",
+    "docs/operations/sprint-004-product-owner-acceptance.json"
+  ],
+  "evidence": [
+    {
+      "kind": "command",
+      "path": "docs/operations/package-build.json",
+      "result": "passed",
+      "summary": "S004 wheel built, inspected, installed in a fresh venv, and init/config validate/config show smoke passed; SHA-256 recorded."
+    },
+    {
+      "kind": "pull_request",
+      "path": "https://github.com/SalvadorAndrade/pipelineforge/pull/3",
+      "result": "merged",
+      "summary": "PR #3 was marked Ready and squash-merged to main at 279a3c1a2aff531c0ed0799e88dc24320f375c94."
+    },
+    {
+      "kind": "command",
+      "path": "docs/operations/sprint-004-validation.json",
+      "result": "passed",
+      "summary": "Previously successful 32-test suite reused; only wheel-specific validations were newly executed; no Actions ran."
+    }
+  ],
+  "git": {
+    "base": "main after squash merge PR #3",
+    "branch": "main",
+    "context_commit": "279a3c1a2aff531c0ed0799e88dc24320f375c94",
+    "detached": false,
+    "remote_head_at_checkpoint": "279a3c1a2aff531c0ed0799e88dc24320f375c94",
+    "unpersisted_paths": [],
+    "working_tree": "clean before CACCP update"
+  },
+  "next_action": "Request only the complete approved S005 specification with CA-S005-01..CA-S005-12; then start the authorized branch and implement within that scope.",
+  "non_persisted_information": [],
+  "objective": "Persist S004 wheel validation and squash integration; preserve S005 authorization while awaiting the complete approved specification.",
+  "pending": [
+    {
+      "owner": "Product Owner",
+      "phase": "S005 specification",
+      "summary": "Provide the complete approved S005 spec including all twelve criteria, detailed scope, exclusions, constraints, deliverables and validation requirements."
+    },
+    {
+      "owner": "SpecForge maintainer",
+      "phase": "administrative reconciliation",
+      "summary": "Reconcile DEF-001/DEF-002 through the official process; do not alter G3 or historical records."
+    },
+    {
+      "owner": "Host validation",
+      "phase": "S003 limitation",
+      "summary": "Live Skill discovery/invocation remains unverified."
+    }
+  ],
+  "persistence": {
+    "revision": 1,
+    "state": "local"
+  },
+  "project": {
+    "id": "pipelineforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/pipelineforge.git"
+  },
+  "references": [
+    {
+      "path": "docs/operations/package-build.json",
+      "purpose": "S004 development wheel build, contents, install smoke and SHA-256",
+      "sha256": "c1e0968ba4126c7223516cb752e2575823d1fe98b094d85e7b948aa36f1bf957"
+    },
+    {
+      "path": "docs/operations/sprint-004-validation.json",
+      "purpose": "S004 validation history including wheel validation",
+      "sha256": "1158a428002d50da3be7e8208e8760c61989dec1b3803f72a91be6460ba1c0de"
+    },
+    {
+      "path": "docs/operations/sprint-004-product-owner-acceptance.json",
+      "purpose": "Product Owner acceptance of CA-S004-01..10 after wheel condition passed",
+      "sha256": "c38e0bd80bcea1127a40935add9870b4439c123332c87f92494c11100495b5f8"
+    },
+    {
+      "path": "docs/operations/po-authorization-s004-merge-s005.json",
+      "purpose": "New scoped Product Owner authorization; historical records preserved",
+      "sha256": "b8f43e2ca8c03e78d7fc5fae32e6b282a0938084e4ed8c0fab30aa95b96a7fe6"
+    },
+    {
+      "path": "docs/planning/sprint-004-project-configuration.md",
+      "purpose": "S004 scope, criteria and boundaries",
+      "sha256": "9fb0a2b862d7f8d859a01e7ae48daf835f9d7b69e730c6c449a8d1b7cbf0740f"
+    },
+    {
+      "path": "docs/operations/sprint-003-product-owner-integration-decision.json",
+      "purpose": "S003 integration decision and remaining CA-S003-03 limitation",
+      "sha256": "6b4409fbd9408ee5d5fbe5f3c5f9c5ec336dc48b7abdf1351b70df63bc435765"
+    }
+  ],
+  "schema_version": "1.0",
+  "session": {
+    "actor_role": "implementer",
+    "session_id": "pipelineforge-s004-merge-s005-handoff"
+  },
+  "sprint": {
+    "id": "S004",
+    "task_id": null
+  }
+}
