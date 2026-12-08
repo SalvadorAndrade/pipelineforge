@@ -23,10 +23,12 @@
     {"command": "Isolated CLI smoke against a temporary synthetic Git repository", "result": "passed", "summary": "init, config validate/show, doctor, analyze and propose succeeded; report/dashboard/proposal were outside target and the target Git status was unchanged."},
     {"command": "JSON Schema parse and local Markdown link check", "result": "passed", "summary": "Schema v1 parses and local links in both READMEs and configuration guides resolve."},
     {"command": "pip wheel . --no-deps --no-build-isolation", "result": "not_run_environment_dependency_missing", "summary": "The isolated regression environment has no setuptools.build_meta; no package was installed to satisfy the build backend. pyproject.toml declares the schema JSON as package data and the canonical Skill as data-files."},
-    {"command": "GitHub Actions workflow inventory", "result": "passed", "summary": "Repository reports zero configured workflows; no workflow was run."}
+    {"command": "GitHub Actions workflow inventory", "result": "passed", "summary": "Repository reports zero configured workflows; no workflow was run."},
+    {"command": "python -m build --wheel --no-isolation --outdir <temporary-build-root>/dist .", "result": "passed", "summary": "Built pipelineforge-0.2.0.dev0-py3-none-any.whl (51,199 bytes); SHA-256 88d1b29d6a0eeffed9b139ea7e373d758947b2c38ada3802c4124668020a5b39."},
+    {"command": "Inspect wheel members, install in a fresh Python 3.12 venv, run --version, init, config validate and config show --json.", "result": "passed", "summary": "22 members; schema JSON, canonical Skill and Python modules present; version/init/validate/show passed on a temporary project."}
   ],
   "limitations": [
-    "The distribution wheel was not built in this environment because setuptools is absent; the package inclusion declaration is present but wheel contents were not empirically inspected.",
+    "An earlier wheel attempt lacked setuptools.build_meta; a later isolated S004 development wheel was successfully built, inspected and smoke-tested. It is retained only in a temporary directory, not published.",
     "Live Codex/Claude Skill discovery remains pending under the S003 CA-S003-03 partial status; this S004 change only updates canonical Skill instructions.",
     "S003 is integrated but is not declared canonically complete; SpecForge DEF-001 and DEF-002 and G3 history remain unchanged."
   ],
@@ -34,6 +36,7 @@
     "target_repository_writes_by_analyze_or_propose": false,
     "workflow_execution": false,
     "external_services_used": false,
-    "additional_budget_usd": 0
+    "additional_budget_usd": 0,
+    "wheel_build_isolated": true
   }
 }

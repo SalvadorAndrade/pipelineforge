@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "record_id": "PO-AUTH-S004-MERGE-S005-2026-12-07",
+  "project": "pipelineforge",
+  "recorded_date": "2026-12-07",
+  "decision_maker": {
+    "identity": "Salvador Martínez Andrade",
+    "role": "Product Owner"
+  },
+  "source": "Explicit Product Owner authorization in the attached instruction PipelineForge — Explicit Authorization: S004 Merge & S005 Execution.",
+  "authenticity": "reported_in_session",
+  "effective_permission": "not_verified_by_record",
+  "preserves_historical_records": true,
+  "supersedes_operational_restrictions_for": [
+    "S004 wheel build and validation",
+    "PR #3 Ready conversion and squash merge after wheel validation",
+    "S005 start, implementation and Draft PR after its complete specification is recovered"
+  ],
+  "authorized_scope": {
+    "s004": {
+      "branch": "feature/sprint-004-project-configuration",
+      "head_at_authorization": "6220afb8a4f0c7065892f6ae72d1a6503ab084a8",
+      "pull_request": 3,
+      "criteria": [
+        "CA-S004-01",
+        "CA-S004-02",
+        "CA-S004-03",
+        "CA-S004-04",
+        "CA-S004-05",
+        "CA-S004-06",
+        "CA-S004-07",
+        "CA-S004-08",
+        "CA-S004-09",
+        "CA-S004-10"
+      ],
+      "merge": "squash after empirical wheel validation"
+    },
+    "s005": {
+      "branch": "feature/sprint-005-intelligent-cicd",
+      "implementation_authorized": true,
+      "required_specification": "Complete prior S005 specification and CA-S005-01..CA-S005-12",
+      "specification_recovered": false,
+      "condition": "Do not invent the missing specification; request only that document if unrecoverable."
+    }
+  },
+  "constraints": [
+    "USD 0",
+    "Do not execute GitHub Actions",
+    "No tags or releases",
+    "Do not initiate S006",
+    "Do not modify Foundation v0.1.0",
+    "Do not modify SpecForge, G3 or historical canonical records",
+    "No permanent services"
+  ]
+}
