@@ -1,0 +1,158 @@
+{
+  "acceptance_refs": [
+    "docs/operations/sprint-005-acceptance-matrix.md"
+  ],
+  "authorized_scope": [
+    "Persist and implement complete S005 specification and criteria",
+    "Build, inspect and smoke-test the 0.2.0.dev0 wheel in isolated Python 3.12 environments",
+    "Push only feature/sprint-005-intelligent-cicd and create Draft PR #4 against main"
+  ],
+  "blockers": [
+    {
+      "id": "INDEPENDENT_REVIEW_PENDING",
+      "owner": "Product Owner / architect",
+      "summary": "Technical validation is complete; independent architectural review and acceptance are pending in Draft PR #4."
+    },
+    {
+      "id": "S003-SKILL-HOST-VALIDATION",
+      "owner": "Codex/Claude host validation",
+      "summary": "Fresh-session Skill discovery/invocation remains unverified before stable v0.2.0."
+    },
+    {
+      "id": "SPEC-FORGE-ADMIN",
+      "owner": "SpecForge maintainer",
+      "summary": "DEF-001/DEF-002 and G3 historical reconciliation are untouched and remain outside S005."
+    }
+  ],
+  "budget": {
+    "additional_usd": 0
+  },
+  "changes": [
+    {
+      "path": "src/pipelineforge",
+      "summary": "Added evidence-based discovery, deterministic event/job, tests, runner, cost, environment and security planning; new discover/design CLI and dashboard summary."
+    },
+    {
+      "path": "docs/planning/sprint-005-intelligent-cicd.md",
+      "summary": "Persisted complete approved S005 specification."
+    },
+    {
+      "path": "docs/operations/sprint-005-acceptance-matrix.md",
+      "summary": "Mapped all twelve criteria to implementation and validation evidence; does not claim PO acceptance."
+    },
+    {
+      "path": "docs/operations/sprint-005-validation.json",
+      "summary": "Recorded 39 passing tests and final isolated wheel build/install smoke evidence."
+    },
+    {
+      "path": "README.md, README.en.md, docs/",
+      "summary": "Added bilingual CLI and architecture guides."
+    }
+  ],
+  "checkpoint_id": "chk-s005-3ec599a61cad",
+  "constraints": [
+    "USD 0",
+    "No GitHub Actions, deployments, tags, releases, merge or S006",
+    "Do not modify SpecForge Core, G3, Foundation v0.1.0 or historical canonical sprint records",
+    "No target repository code execution; design reports stay read-only"
+  ],
+  "created_at": "2026-12-08T04:51:00Z",
+  "decision_refs": [
+    "docs/operations/sprint-005-authorization.json"
+  ],
+  "evidence": [
+    {
+      "kind": "test_suite",
+      "path": "docs/operations/sprint-005-validation.json",
+      "result": "passed",
+      "summary": "39 tests passed in isolated Python 3.12 environment; no target scripts/workflows executed."
+    },
+    {
+      "kind": "wheel",
+      "path": "docs/operations/sprint-005-validation.json",
+      "result": "passed",
+      "summary": "pipelineforge-0.2.0.dev0-py3-none-any.whl; 59,879 bytes; SHA-256 3ec599a61cad16a54ac606ea1309e538c6434e5190041bfffccaa656d8fac11e; installed CLI discover/design smoke passed."
+    },
+    {
+      "kind": "pull_request",
+      "path": "https://github.com/SalvadorAndrade/pipelineforge/pull/4",
+      "result": "draft_open",
+      "summary": "Draft PR #4 targets main; no merge."
+    },
+    {
+      "kind": "security_review",
+      "path": "docs/operations/sprint-005-validation.json",
+      "result": "passed",
+      "summary": "Changed files secret scan clear; report escaping test passed; repository is public authorized destination; Actions workflow inventory returned zero."
+    }
+  ],
+  "git": {
+    "base": "main",
+    "branch": "feature/sprint-005-intelligent-cicd",
+    "context_commit": "4c6239db3e21f3928a31ad6cd22ae958270e8caf",
+    "remote_head_at_checkpoint": "4c6239db3e21f3928a31ad6cd22ae958270e8caf",
+    "unpersisted_paths": [
+      ".specforge/context/checkpoints/chk-s005-3ec599a61cad.json",
+      ".specforge/context/handoffs/hof-s005-4c6239db3e21.json",
+      "docs/operations/checkpoint.md",
+      ".specforge/context/current.json"
+    ],
+    "working_tree": "clean before CACCP metadata commit"
+  },
+  "handoff_id": "hof-s005-4c6239db3e21",
+  "next_action": "Architect/Product Owner: review implementation, evidence and limitations in Draft PR #4; keep the PR draft until review decision.",
+  "objective": "Implement and technically validate authorized S005 intelligent CI/CD design without altering canonical SpecForge sprint transitions.",
+  "pending": [
+    "Independent review and acceptance of Draft PR #4.",
+    "No merge, stable v0.2.0 tag/release or S006 is authorized by this S005 request."
+  ],
+  "pull_request": {
+    "base": "main",
+    "draft": true,
+    "number": 4,
+    "state": "OPEN",
+    "url": "https://github.com/SalvadorAndrade/pipelineforge/pull/4"
+  },
+  "references": [
+    {
+      "path": "docs/planning/sprint-005-intelligent-cicd.md",
+      "purpose": "Full approved S005 specification and CA-S005-01..12",
+      "sha256": "d78d9eadd687cad30f771c6744494d384146cf0fcb59ea429ccfb6581f947827"
+    },
+    {
+      "path": "docs/operations/sprint-005-authorization.json",
+      "purpose": "Product Owner authorization for S005 implementation and Draft PR",
+      "sha256": "ef05db8d5534b2073f79f21da110d12e764ccf56b00f50b7c0ebcea50d52bd52"
+    },
+    {
+      "path": "docs/operations/sprint-005-acceptance-matrix.md",
+      "purpose": "Criterion-to-implementation and validation matrix; technical validation only",
+      "sha256": "5694dbee8a95c4053e960480aaaa1a1aa736d551a343e7562dd91aa02b0c6548"
+    },
+    {
+      "path": "docs/operations/sprint-005-validation.json",
+      "purpose": "39-test suite, installed wheel smoke, safety and packaging evidence",
+      "sha256": "2a46e40ae5e602f1e1c52d8e6e94745e134f971d7e14c12374794470a4299663"
+    },
+    {
+      "path": "docs/architecture/overview.md",
+      "purpose": "S005 architectural decision while preserving Foundation history",
+      "sha256": "c13b178543074cf34ef53e07163377f54da264efb5cbb27f42a5033e8f3ec806"
+    },
+    {
+      "path": "README.md",
+      "purpose": "Spanish product and CLI documentation",
+      "sha256": "f9b0ad51b453db89fb2f43cf014ed0086018939c85d9d4f6741fea2bbfc29729"
+    },
+    {
+      "path": "README.en.md",
+      "purpose": "English product and CLI documentation",
+      "sha256": "684039eaf7d76a014530ad58b0f4af16a9c4646c166fcd6ada6ba1a48ae7ed7e"
+    }
+  ],
+  "schema_version": "1.0",
+  "sprint": {
+    "id": "S005",
+    "state": "implementation_and_technical_validation_complete; independent_acceptance_pending"
+  }
+}

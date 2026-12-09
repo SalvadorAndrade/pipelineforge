@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "record_id": "PO-AUTH-S005-2026-12-08",
+  "project": "pipelineforge",
+  "recorded_date": "2026-12-08",
+  "decision_maker": {"identity": "Salvador Martínez Andrade", "role": "Product Owner"},
+  "source": "Explicit authorization and complete criteria in docs/planning/sprint-005-intelligent-cicd.md",
+  "authenticity": "reported_in_session",
+  "effective_permission": "reported_by_product_owner; remote permissions to be checked at publication",
+  "branch": "feature/sprint-005-intelligent-cicd",
+  "version_target": "0.2.0",
+  "authorized_scope": ["Plan, implement and validate CA-S005-01 through CA-S005-12", "Commit and push S005 deliverables", "Open a Draft PR against main"],
+  "constraints": ["USD 0", "No GitHub Actions", "No deploys, tags, releases or S006", "Do not modify SpecForge, G3, Foundation v0.1.0 or canonical historical records", "Keep outputs read-only and outside inspected repositories by default", "Preserve pending empirical Skill host validation before stable v0.2.0"],
+  "specification_path": "docs/planning/sprint-005-intelligent-cicd.md"
+}

@@ -31,6 +31,12 @@
 | Offline y sin servicios | Costo cero y control local de datos | Métricas de cuenta son una opción explícita |
 | Público desde el inicio | Decisión autorizada por Product Owner para distribución open source/portafolio | Todo commit debe superar revisión de privacidad y secretos |
 
+## Decisión S005 — motor de diseño profesional
+
+S005 extiende el mismo monolito modular y el reporte existente con `pipeline_design.py`; Discovery sigue siendo inventario estático y la CLI es su única interfaz ejecutable. No se agrega servicio, API de IA, base de datos ni dependencia de runtime. El diseño usa la configuración S004 si existe y conserva unknowns cuando falten datos. Los jobs, ambientes y workflows son propuestas; no se ejecuta código del objetivo ni se generan despliegues ejecutables sin contratos confirmados. El HTML reutiliza el dashboard existente y escapa los datos mediante su serializador seguro. Los tres arquetipos son comparaciones deterministas; presupuesto insuficiente no elimina controles obligatorios.
+
+La matriz técnica de S005 y su evidencia están en [sprint-005-acceptance-matrix.md](../operations/sprint-005-acceptance-matrix.md) y [sprint-005-validation.json](../operations/sprint-005-validation.json). La sección de roadmap anterior se conserva como registro histórico de Foundation.
+
 ## Amenazas y controles esenciales
 
 El repositorio inspeccionado puede contener YAML malicioso, rutas engañosas y cadenas que parezcan secretos. El analizador no evalúa expresiones, shell, acciones ni workflows; confina paths, limita input, no escribe en el objetivo, escapa HTML y no copia valores secretos al reporte. Las reglas de permisos, eventos no confiables y runners propios son recomendaciones con evidencia y límites, nunca cambios automáticos. Las propuestas incluyen trade-offs y no sacrifican validaciones críticas solo para ahorrar.

@@ -135,6 +135,20 @@ Los perfiles solo ofrecen sugerencias; los valores desconocidos permanecen desco
 
 Las propuestas no se aplican. Revisa runtimes, comandos y política del proyecto antes de usarlas.
 
+### Discovery y diseño de arquitectura CI/CD
+
+```sh
+pipelineforge discover /ruta/al/proyecto --json-out /tmp/discovery.json
+pipelineforge design /ruta/al/proyecto --json-out /tmp/design.json --html-out /tmp/design.html
+pipelineforge design /ruta/al/proyecto --strategy economy
+pipelineforge design /ruta/al/proyecto --strategy balanced
+pipelineforge design /ruta/al/proyecto --strategy high-assurance
+```
+
+El diseño distingue comandos declarados de comandos ejecutados (no se ejecutan), datos desconocidos de estimaciones y propuestas conceptuales de workflows listos para producción. Sin `pipelineforge.yaml`, los datos no provistos permanecen desconocidos. Los archivos resultantes se guardan fuera del proyecto inspeccionado.
+
+Consulta la [guía de discovery y diseño](docs/pipeline-design.md), [estrategias de pruebas](docs/testing-strategies.md) y [asesor de infraestructura](docs/infrastructure-advisor.md).
+
 ## Uso con agentes
 
 El contenido canónico está en skills/pipelineforge/SKILL.md. Ambos agentes usan la misma CLI instalada:
